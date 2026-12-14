@@ -148,6 +148,10 @@ def merge(data, patch, tab_ids):
     for t in incoming:
         tid = t.get("id")
         if tid in tab_ids and tid in by_id:
+            # 模型给了 groups 就整体替换，不能只 update：update 只覆盖同名 key，
+            # 模型漏掉 groups 时旧条目会一直留着（2026-12 头条组连续多期不更新的根因）。
+            if "groups" in t:
+                by_id[tid]["groups"] = t.get("groups") or []
             by_id[tid].update(t)
 
 
