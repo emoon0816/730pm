@@ -1,0 +1,11 @@
+import json
+a=json.load(open('/home/admin/newspaper/data.json.bak-1227-reading'))
+b=json.load(open('/home/admin/newspaper/data.json'))
+ra=[t for t in a['tabs'] if t['id']=='reading'][0].pop('reading')
+rb=[t for t in b['tabs'] if t['id']=='reading'][0].pop('reading')
+print('rest identical:', a==b)
+print('keys:', sorted(rb.keys()))
+print('body/trans:', len(rb['body']), len(rb['trans']))
+print('title:', rb['title'], '|', rb['byline'])
+print('u:', rb['u'], '|', rb['book']['u'])
+print('date:', b['date'], b['weekday'])
