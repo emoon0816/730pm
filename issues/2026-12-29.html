@@ -1,0 +1,2131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>730pm · 2026年12月29日</title>
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=3">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png?v=3">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<meta name="theme-color" content="#F4EFE6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face {
+  font-family: 'ChillRound';
+  src: url('../fonts/ChillRoundGothic_Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'BarlowCond';
+  src: url('../fonts/BarlowCondensed-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JinghuaSong';
+  src: url('../fonts/KingHwa_OldSong.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  --bg: #F4EFE6;
+  --ink: #2A2521;
+  --accent: #6C2F36;
+  --muted: #7A6E62;
+  --line: #DCD3C4;
+  --card: #FBF7F0;
+  --tabbar: rgba(244,239,230,.93);
+  --soft: rgba(108,47,54,.10);
+  --body-font: 'ChillRound';
+  --fs: 15px;
+}
+html[data-theme="night"] {
+  --bg: #17140F;
+  --ink: #C8BFB2;
+  --accent: #C6ACDC;
+  --muted: #8A8074;
+  --line: #332C24;
+  --card: #1F1B15;
+  --tabbar: rgba(23,20,15,.93);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+html, body { background: var(--bg); }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* iOS：输入框小于 16px，点进去会自己放大一屏 */
+@supports (-webkit-touch-callout: none) {
+  @media (max-width: 560px) { .searchbx input { font-size: 16px; } }
+}
+body {
+  margin: 0; color: var(--ink);
+  font-family: var(--body-font, 'ChillRound'), -apple-system, 'PingFang SC', 'Noto Sans CJK SC', sans-serif;
+  font-size: var(--fs, 15px); line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  transition: background .25s ease, color .25s ease;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 70px; position: relative; }
+
+/* 报头 */
+header { padding: 22px 0 12px; position: relative; }
+.masthead { display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+h1 { font-size: 34px; margin:0; letter-spacing:.5px; font-weight:700;
+     font-family:'BarlowCond','ChillRound',sans-serif; line-height:1; }
+h1 .dot { color: var(--accent); }
+.dateline { font-size: 11.5px; color: var(--muted); letter-spacing:.4px; margin-top:7px;
+  display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+.dateline .pick { border-bottom: 1px dotted var(--line); padding-bottom: 1px; }
+.dateline .cv { font-size: 9px; opacity:.75; }
+.dateline.act { color: var(--accent); }
+.dateline.act .cv, .dateline.act .pick { color: var(--accent); }
+.dateline.act .pick { border-bottom: 1px solid var(--accent); }
+#setBtn {
+  background:transparent; border:1px solid var(--line); color:var(--muted);
+  border-radius:999px; padding:4px 12px; font-size:12px; font-family:inherit; cursor:pointer;
+  align-self:center;
+}
+#setBtn:active { opacity:.6; }
+
+/* 顶部一行：两个栏目 + 全部 + 搜索 */
+.navrow {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; gap: 7px; align-items: center;
+  margin: 0 -16px; padding: 9px 16px;
+  background: var(--tabbar);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.chip {
+  flex: 0 0 auto; border: 1px solid var(--line); background: transparent;
+  color: var(--muted); font-family: inherit; font-size: 13px;
+  padding: 6px 13px; border-radius: 999px; cursor: pointer;
+  transition: all .16s ease; white-space: nowrap;
+}
+.chip.on { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.chip.act { border-color: var(--accent); color: var(--accent); }
+.searchbx {
+  flex: 1; min-width: 0; display: flex; align-items: center; gap: 6px;
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px;
+  transition: border-color .16s ease;
+}
+.searchbx input {
+  flex: 1; min-width: 0; border: none; background: transparent; outline: none;
+  font-family: inherit; font-size: 12.5px; color: var(--ink);
+}
+.searchbx input::placeholder { color: var(--muted); opacity: .85; }
+.searchbx input::-webkit-search-cancel-button,
+.searchbx input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; display: none; }
+.searchbx .mag { flex: 0 0 auto; color: var(--muted); display: block; }
+.searchbx .clr {
+  display: none; border: none; background: transparent; color: var(--muted);
+  font-size: 13px; line-height: 1; cursor: pointer; padding: 0 1px;
+}
+.searchbx.has .clr { display: block; }
+body.searching .navrow .chip { display: none; }
+body.searching .searchbx { border-color: var(--accent); }
+
+/* 下拉：只包住触发物，圆角小 */
+.dd {
+  display: none; position: absolute; z-index: 40;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,.045); overflow: hidden;
+}
+.dd.on { display: block; }
+#allPanel { left: 0; top: 0; width: 262px; }
+#allPanel .grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 5px; padding: 9px; }
+.cell {
+  text-align: center; font-size: 12px; padding: 8px 0; border-radius: 6px;
+  background: transparent; border: 1px solid var(--line); color: var(--ink);
+  font-family: inherit; cursor: pointer;
+}
+.cell.on { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.cell.fn { color: var(--muted); border-style: dashed; }
+
+#datePanel { left: 0; top: 0; width: 236px; }
+#datePanel .dh { padding: 5px 12px 6px; border-bottom: 1px solid var(--line); }
+#datePanel .dh .l1 { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+#datePanel .dh .d { font-size: 12px; color: var(--accent); }
+#datePanel .dh .l2 { font-size: 10.5px; color: var(--muted); margin-top: 1px; }
+#datePanel .cv { font-size: 9px; color: var(--accent); }
+.srow {
+  display: flex; align-items: center; gap: 7px; padding: 8px 12px;
+  font-size: 12.5px; border-bottom: 1px solid var(--line); cursor: pointer;
+}
+.srow:last-child { border-bottom: none; }
+.srow .no { color: var(--accent); font-size: 11.5px; min-width: 24px; }
+.srow .dt { flex: 1; }
+.srow .ct { font-size: 10.5px; color: var(--muted); }
+.srow.cur { background: rgba(108,47,54,.05); }
+.smore { font-size: 10.5px; color: var(--muted); text-align: center; padding: 7px; }
+
+/* 搜索结果 */
+.scount { font-size: 11.5px; color: var(--muted); letter-spacing: .5px; margin: 14px 0 2px; }
+.scount b { color: var(--accent); font-weight: 500; }
+.sitem { padding: 12px 0 13px; border-bottom: 1px dashed var(--line); }
+.sitem .where { font-size: 10.5px; letter-spacing: 1.2px; color: var(--muted); margin-bottom: 3px; }
+.sitem h3 { font-size: calc(var(--fs) * 1.1); margin: 0 0 5px; font-weight: 500; line-height: 1.55; }
+.sitem p { margin: 0; font-size: calc(var(--fs) * .93); line-height: 1.78; opacity: .88;
+  display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+mark { background: rgba(108,47,54,.14); color: var(--accent); font-weight: 500; border-radius:2px; padding:0 1.5px; }
+html[data-theme="night"] mark { background: rgba(198,172,220,.20); }
+
+/* 面板 */
+.panel { display: none; animation: fade .22s ease; }
+.panel.on { display: block; }
+@keyframes fade { from { opacity:0; transform: translateY(4px); } to { opacity:1; transform:none; } }
+
+/* 头条 */
+.lead {
+  margin: 18px 0 6px; padding: 16px 17px;
+  background: var(--card); border-left: 3px solid var(--accent);
+}
+.kicker { font-size: 11px; letter-spacing:1.6px; color: var(--accent); margin-bottom:5px; }
+.lead h2 { font-size: calc(var(--fs) * 1.27); margin:0 0 8px; line-height:1.5; font-weight:500; }
+.lead p { margin:0; font-size: calc(var(--fs) * .93); }
+.lead .src { font-size:11.5px; color:var(--muted); margin-top:8px; }
+.lead .src a { color:var(--accent); text-decoration:none; }
+
+/* 分组 */
+.group { margin: 22px 0 0; }
+.gname {
+  font-size: 12.5px; letter-spacing:1.4px; color: var(--accent);
+  border-bottom: 1px solid var(--line); padding-bottom: 5px; margin-bottom: 12px;
+}
+.item { padding: 12px 0 13px; border-bottom: 1px dashed var(--line); }
+.item:last-child { border-bottom: none; }
+.item h3 { font-size: var(--fs); margin:0 0 5px; font-weight:500; line-height:1.55; }
+.item p { margin:0; font-size: calc(var(--fs) * .9); opacity:.86; }
+.item .more {
+  display:inline-block; margin-top:7px; font-size:12px; color:var(--accent);
+  text-decoration:none; letter-spacing:.3px;
+}
+.note {
+  margin-top:9px; padding:8px 11px;
+  border-left:2px solid var(--accent);
+  background: var(--card);
+  font-size:12.5px; line-height:1.68; color:var(--muted);
+}
+.note b { color:var(--accent); font-weight:500; }
+.item .more:active { opacity:.6; }
+.irow { display:flex; align-items:center; gap:10px; margin-top:7px; }
+.irow .more { margin-top:0; }
+.save, .del, .share {
+  background:transparent; border:1px solid var(--line); color:var(--muted);
+  font-family:inherit; font-size:11.5px; padding:2px 10px; border-radius:999px; cursor:pointer;
+  transition: all .16s ease;
+}
+.save.on { border-color:var(--accent); color:var(--accent); }
+
+/* ===== 分享弹窗 ===== */
+.shwrap { position:fixed; inset:0; z-index:70; display:none; }
+.shwrap.on { display:flex; align-items:center; justify-content:center; padding:20px; }
+.shmask { position:absolute; inset:0; background:rgba(18,12,8,.44); }
+.shbox { position:relative; width:100%; max-width:430px; max-height:82vh;
+  background:var(--card); border:1px solid var(--line); border-radius:8px;
+  display:flex; flex-direction:column; box-shadow:0 12px 36px rgba(0,0,0,.22); }
+.shhead { display:flex; align-items:center; justify-content:space-between;
+  padding:12px 15px; border-bottom:1px solid var(--line);
+  font-size:11px; letter-spacing:1.6px; color:var(--muted); }
+.shhead .x { width:24px; height:24px; border:1px solid var(--line); background:transparent;
+  color:var(--muted); border-radius:999px; font-size:11px; line-height:1; font-family:inherit; cursor:pointer; }
+.shtext { margin:0; padding:14px 15px; overflow:auto; overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch; white-space:pre-wrap; word-break:break-word;
+  font-family:inherit; font-size:calc(var(--fs) * .9); line-height:1.82; color:var(--ink);
+  -webkit-user-select:text; user-select:text; }
+.shacts { padding:11px 15px 14px; border-top:1px solid var(--line); display:flex; }
+.shacts button { flex:1; border:1px solid var(--accent); background:var(--accent); color:var(--bg);
+  border-radius:6px; padding:9px 0; font-family:inherit; font-size:13px; letter-spacing:1px; cursor:pointer; }
+.shacts button:active { opacity:.75; }
+.save:active, .del:active { opacity:.55; }
+.del { }
+.sdate { font-size:11px; color:var(--muted); margin-left:auto; }
+.empty { color:var(--muted); font-size:13.5px; padding:26px 0; text-align:center; }
+
+/* 阅读 */
+.reading { margin-top: 22px; }
+.rtitle { font-size: calc(var(--fs) * 1.67); margin:0 0 5px; font-weight:500; letter-spacing:1px; line-height:1.4; }
+.rby { font-size: 11.5px; color: var(--accent); letter-spacing:2px; margin-bottom: 20px; }
+.rwhy { margin:0 0 26px; padding:12px 15px; background:var(--card); border-left:2px solid var(--accent); }
+.rwhy p { margin:0 0 9px; font-size: calc(var(--fs) * .85); line-height:1.88; opacity:.92; }
+.rwhy p:last-child { margin-bottom:0; }
+.rwhy b { color:var(--accent); font-weight:500; margin-right:7px; letter-spacing:1px; }
+.rbody p { margin:0 0 15px; font-size: calc(var(--fs) * 1.03); line-height:2.05; text-indent:2em; }
+.rtrans { margin:24px 0 0; padding:14px 16px; background:var(--card); border-left:2px solid var(--line); }
+.rlabel { font-size:10.5px; letter-spacing:2.4px; color:var(--accent); margin-bottom:9px; }
+.rtrans p { margin:0 0 11px; font-size: calc(var(--fs) * .87); line-height:1.95; color:var(--muted); text-indent:2em; }
+.rtrans p:last-child { margin-bottom:0; }
+.rfoot { margin-top:26px; padding-top:15px; border-top:1px solid var(--line);
+  font-size:12px; color:var(--muted); line-height:1.9; }
+.rfoot p { margin:0 0 6px; }
+.rfoot b { color:var(--accent); font-weight:500; margin-right:7px; letter-spacing:1px; }
+
+footer {
+  margin-top: 40px; padding-top: 13px; border-top: 1px solid var(--line);
+  font-size: 11px; color: var(--muted); text-align:center; letter-spacing:.4px;
+}
+
+/* ===== 设置抽屉 ===== */
+.scrim {
+  position:fixed; inset:0; z-index:60; background:rgba(20,16,12,.30);
+  opacity:0; pointer-events:none; transition:opacity .22s ease;
+}
+.scrim.on { opacity:1; pointer-events:auto; }
+.drawer {
+  position:fixed; top:0; right:0; bottom:0; z-index:61; width:320px; max-width:88vw; overflow:hidden;
+  background:var(--card); border-left:1px solid var(--line);
+  box-shadow:-6px 0 24px rgba(40,30,20,.12);
+  display:flex; flex-direction:column;
+  transform:translateX(102%); transition:transform .26s cubic-bezier(.3,.8,.3,1);
+}
+.drawer.on { transform:translateX(0); }
+.drawer .dh { display:flex; align-items:center; justify-content:space-between;
+  padding:16px 18px 13px; border-bottom:1px solid var(--line); }
+.drawer .dh b { font-size:15px; font-weight:500; letter-spacing:.5px; }
+.drawer .dh .dhx { display:flex; align-items:center; gap:8px; }
+.drawer .dh .x { width:26px; height:26px; border:1px solid var(--line); background:transparent;
+  color:var(--muted); border-radius:999px; font-size:12px; line-height:1; font-family:inherit; cursor:pointer; }
+.drawer .dh .rst { border:1px solid var(--line); background:transparent; color:var(--muted);
+  border-radius:999px; padding:3px 10px; font-size:11.5px; font-family:inherit; cursor:pointer; letter-spacing:.5px; }
+.drawer .dh .rst:active { background:var(--soft); color:var(--accent); border-color:var(--accent); }
+.drawer .toast { position:absolute; left:50%; top:58px; transform:translate(-50%,-6px);
+  background:var(--accent); color:var(--bg); font-size:11.5px; padding:5px 13px; border-radius:999px;
+  opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:2; white-space:nowrap; }
+.drawer .toast.on { opacity:.95; transform:translate(-50%,0); }
+.drawer .dbody { flex:1; overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch;
+  padding:4px 18px 22px; display:flex; flex-direction:column; }
+.drawer section { padding:16px 0; border-bottom:1px solid var(--line); }
+.drawer section:last-of-type { border-bottom:none; }
+.drawer .cap { display:flex; justify-content:space-between; align-items:baseline;
+  font-size:10.5px; letter-spacing:1.6px; color:var(--muted); margin-bottom:9px; }
+.drawer .cap .r { letter-spacing:.4px; font-family:'BarlowCond',ui-monospace,monospace; font-size:11px; color:var(--accent); }
+
+.drawer .sel { width:100%; display:flex; align-items:center; justify-content:space-between; gap:8px;
+  border:1px solid var(--line); background:transparent; color:var(--ink);
+  font-family:inherit; font-size:13px; padding:9px 11px; border-radius:6px; cursor:pointer; text-align:left; }
+.drawer .sel.open { border-color:var(--accent); }
+.drawer .sel .cv { font-size:9px; color:var(--muted); transition:transform .15s; }
+.drawer .sel.open .cv { transform:rotate(180deg); }
+.drawer .menu { display:none; margin-top:7px; border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+.drawer .menu.show { display:block; }
+.drawer .fi { width:100%; display:flex; align-items:center; gap:9px; border:none;
+  border-bottom:1px solid var(--line); background:transparent; color:var(--ink);
+  font-family:inherit; font-size:12.5px; padding:8px 11px; cursor:pointer; text-align:left; }
+.drawer .fi:last-child { border-bottom:none; }
+.drawer .fi .g { font-size:16px; line-height:1; width:18px; text-align:center; opacity:.9; }
+.drawer .fi .nm { flex:1; }
+.drawer .fi .ck { display:none; font-size:12px; color:var(--accent); }
+.drawer .fi.on .ck { display:inline; }
+.drawer .fi .tag { font-size:9.5px; color:var(--muted); border:1px solid var(--line);
+  border-radius:999px; padding:1px 6px; letter-spacing:.3px; }
+.drawer .fi.on { background:var(--soft); color:var(--accent); }
+.drawer .fi.on .tag { border-color:var(--accent); color:var(--accent); }
+.drawer .now { font-size:11px; color:var(--muted); margin-top:8px; }
+.drawer .now em { font-style:normal; color:var(--accent); }
+.drawer .prev { margin-top:10px; border:1px solid var(--line); border-radius:6px;
+  background:var(--bg); padding:10px 12px; white-space:pre; overflow-x:auto;
+  line-height:1.9; font-size:15px; }
+
+.drawer .sizerow { display:flex; align-items:center; gap:10px; }
+.drawer .pm { width:30px; height:30px; flex:0 0 auto; border:1px solid var(--line); background:transparent;
+  color:var(--ink); border-radius:6px; font-family:inherit; font-size:15px; line-height:1; cursor:pointer; }
+.drawer .pm:active { background:var(--soft); }
+.drawer input[type=range] { -webkit-appearance:none; appearance:none; flex:1; height:2px;
+  background:var(--line); border-radius:2px; outline:none; margin:0; }
+.drawer input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:16px; height:16px;
+  border-radius:50%; background:var(--accent); box-shadow:0 1px 3px rgba(0,0,0,.22); cursor:pointer; }
+.drawer .sizes { display:flex; gap:6px; margin-top:11px; }
+.drawer .sz { flex:1; border:1px solid var(--line); background:transparent; color:var(--muted);
+  font-family:inherit; border-radius:6px; padding:6px 0 5px; font-size:12.5px; cursor:pointer; line-height:1.35; }
+.drawer .sz .px { display:block; font-size:9.5px; opacity:.75;
+  font-family:'BarlowCond',monospace; letter-spacing:.3px; }
+.drawer .sz.on { border-color:var(--accent); color:var(--accent); background:var(--soft); }
+
+.drawer .choc { display:grid; grid-template-columns:repeat(4,1fr); gap:7px; }
+.drawer .ch { border:none; padding:0; background:transparent; cursor:pointer; }
+.drawer .ch .sq { height:50px; border-radius:5px; border:1px solid rgba(0,0,0,.10);
+  overflow:hidden; display:flex; flex-direction:column; }
+.drawer .ch .sq .b { flex:1; background:var(--b); }
+.drawer .ch .sq .a { height:13px; background:var(--a); }
+.drawer .ch .nm { display:block; font-size:10.5px; color:var(--muted); margin-top:4px; letter-spacing:.3px; }
+.drawer .ch.on .sq { outline:1.5px solid var(--accent); outline-offset:1.5px; }
+.drawer .ch.on .nm { color:var(--accent); }
+html[data-theme="night"] .drawer .ch .sq .b { background:var(--nb); }
+html[data-theme="night"] .drawer .ch .sq .a { background:var(--na); }
+.drawer .detail { margin-top:10px; display:flex; align-items:center; gap:7px;
+  font-size:11px; color:var(--muted); font-family:'BarlowCond',ui-monospace,monospace; letter-spacing:.4px; }
+.drawer .detail .sw2 { width:11px; height:11px; border-radius:2px; border:1px solid rgba(0,0,0,.12); }
+
+.drawer .row { display:flex; align-items:center; justify-content:space-between; padding:9px 0; font-size:13.5px; }
+.drawer .sw { position:relative; width:40px; height:23px; border-radius:999px; background:var(--line);
+  flex:0 0 auto; cursor:pointer; transition:background .2s; }
+.drawer .sw i { position:absolute; top:2.5px; left:2.5px; width:18px; height:18px; border-radius:999px;
+  background:#fff; box-shadow:0 1px 2px rgba(0,0,0,.18); transition:.2s; }
+.drawer .sw.on { background:var(--accent); }
+.drawer .sw.on i { left:19.5px; }
+.drawer .row.dis { opacity:.4; }
+.drawer .row.dis .sw { cursor:default; }
+.drawer .note { font-size:11px; color:var(--muted); opacity:.9; padding-top:2px; }
+.drawer .foot { margin-top:auto; font-size:10.5px; color:var(--muted); opacity:.75;
+  letter-spacing:.4px; border-top:1px solid var(--line); padding:13px 0 2px; }
+
+/* ===== 油价 ===== */
+.oil { display:flex; flex-wrap:wrap; align-items:baseline; gap:14px; margin:14px 0 0;
+  padding-top:10px; border-top:1px solid var(--line); font-size:12.5px; color:var(--muted); }
+.oil .olab { font-size:10.5px; letter-spacing:2.2px; color:var(--accent); }
+.oil .oi b { color:var(--ink); font-weight:500; margin-right:3px; letter-spacing:.3px; }
+.oil .od { font-size:11.5px; }
+.oil em { font-style:normal; }
+.oil em.up { color:#B0463F; }
+.oil em.dn { color:#3F7A57; }
+html[data-theme="night"] .oil em.up { color:#D98A82; }
+html[data-theme="night"] .oil em.dn { color:#8FBF9F; }
+
+/* ===== 另荐一本 ===== */
+.book { margin:34px 0 0; padding:18px 0 2px; border-top:1px solid var(--line); }
+.book .blabel { font-size:11px; font-weight:500; letter-spacing:3px; color:var(--accent); margin-bottom:11px; }
+.book .btitle { font-size:calc(var(--fs) * 1.13); margin:0 0 6px; font-weight:500; line-height:1.5; }
+.book .bmeta { font-size:11.5px; color:var(--muted); letter-spacing:.3px; margin-bottom:9px; }
+.book .bintro { margin:0; font-size:calc(var(--fs) * .93); line-height:1.82; }
+.book .bmore { display:inline-block; margin-top:10px; font-size:12px; color:var(--accent); text-decoration:none; }
+
+/* ===== 朗读 ===== */
+.tts { display:flex; align-items:center; gap:9px; margin:13px 0 18px; }
+.tts .tbtn { flex:0 0 auto; width:30px; height:30px; border-radius:50%; border:1px solid var(--line);
+  background:transparent; color:var(--ink); display:flex; align-items:center; justify-content:center;
+  padding:0; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+.tts .tbtn svg { width:13px; height:13px; display:block; }
+.tts .tbtn:disabled { opacity:.3; cursor:default; }
+.tts .tplay { border-color:var(--accent); color:var(--accent); }
+.tts .tplay.gen svg { animation:tg .9s linear infinite; transform-origin:center; }
+@keyframes tg { to { transform:rotate(360deg); } }
+.tts .tbar { position:relative; flex:1 1 auto; height:20px; display:flex; align-items:center; }
+.tts .track { position:absolute; left:0; right:0; height:2px; background:var(--line); border-radius:2px; }
+.tts .tfill { position:absolute; left:0; height:2px; width:0; background:var(--accent); border-radius:2px; }
+.tts .knot { position:absolute; left:0; width:8px; height:8px; margin-left:-4px; border-radius:50%;
+  background:var(--accent); opacity:0; transition:opacity .15s; }
+.tts[data-st="ready"] .tbar { cursor:pointer; }
+.tts[data-st="ready"] .knot { opacity:1; }
+.tts .ttime { flex:0 0 auto; font-size:10.5px; color:var(--muted); letter-spacing:.3px;
+  font-variant-numeric:tabular-nums; min-width:62px; text-align:right; }
+
+.drawer .tin { width:100%; box-sizing:border-box; margin:0 0 7px; padding:8px 10px; border:1px solid var(--line);
+  border-radius:5px; background:transparent; color:var(--ink); font-family:inherit; font-size:12.5px; }
+.drawer .tin::placeholder { color:var(--muted); opacity:.75; }
+.drawer .tsel { border:1px solid var(--line); border-radius:5px; background:transparent; color:var(--ink);
+  font-family:inherit; font-size:12.5px; padding:5px 8px; }
+.drawer #ttsSpeed, .drawer #ttsRate { width:100%; margin:2px 0 4px; accent-color:var(--accent); }
+.drawer .note2 { font-size:11px; line-height:1.6; color:var(--muted); margin:2px 0 10px; }
+.ttsw { margin:13px 0 18px; }
+.ttsw .tts { margin:0 0 6px; }
+.tthint { margin:0 0 20px; font-size:11px; line-height:1.5; letter-spacing:.2px; color:var(--muted); opacity:.95; }
+.drawer .mrow { position:relative; display:flex; gap:6px; align-items:center; margin:0 0 7px; }
+.drawer .mrow .tin { margin:0; flex:1 1 auto; min-width:0; }
+.drawer .tmBtn { flex:0 0 auto; width:30px; height:33px; border:1px solid var(--line); border-radius:5px;
+  background:transparent; color:var(--ink); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0; }
+.drawer .tmBtn svg { width:13px; height:13px; }
+.drawer .tTry { width:34px; font-size:12px; letter-spacing:1px; font-family:inherit; }
+.drawer .tTry.busy { opacity:.45; }
+.drawer .tmList { position:absolute; top:100%; left:0; right:36px; z-index:6; margin-top:3px; display:none;
+  background:var(--bg); border:1px solid var(--line); border-radius:6px; max-height:186px; overflow:auto;
+  box-shadow:0 8px 22px rgba(0,0,0,.14); }
+.drawer .tmList.on { display:block; }
+.drawer .tmList b { display:block; padding:8px 10px; font-weight:400; font-size:12px; cursor:pointer; }
+.drawer .tmList b:hover { background:rgba(120,90,70,.08); }
+.drawer .mnow { font-size:11px; line-height:1.5; color:var(--muted); margin:0 0 9px; }
+/* ===== 朗读：弹窗与提示 ===== */
+.ttsd { position:fixed; inset:0; z-index:70; display:none; }
+.ttsd.on { display:block; }
+.ttsd .ttsdm { position:absolute; inset:0; background:rgba(18,14,10,.34); }
+.ttsd .ttsbx { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:280px;
+  background:var(--bg); color:var(--ink); border-radius:8px; padding:20px 18px 14px;
+  box-shadow:0 12px 40px rgba(0,0,0,.22); }
+.ttsd .ttst { margin:0 0 8px; font-size:15px; font-weight:500; }
+.ttsd .ttsdsc { margin:0 0 18px; font-size:13px; line-height:1.7; color:var(--muted); }
+.ttsd .ttsact { display:flex; gap:8px; justify-content:flex-end; }
+.ttsd .ttsact button { border:1px solid var(--line); background:transparent; color:var(--ink);
+  font-family:inherit; font-size:13px; padding:7px 15px; border-radius:5px; cursor:pointer; }
+.ttsd .ttsact .pri { border-color:var(--accent); color:#fff; background:var(--accent); }
+.ttoast { position:fixed; left:50%; bottom:34px; transform:translate(-50%,10px); z-index:80;
+  background:rgba(28,22,17,.92); color:#F3EDE3; font-size:12.5px; letter-spacing:.5px;
+  padding:9px 16px; border-radius:6px; opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; }
+.ttoast.on { opacity:1; transform:translate(-50%,0); }
+
+/* ===== 今日 ===== */
+.tnote { margin:20px 0 2px; padding:14px 0 2px; border-top:1px solid var(--line); }
+.tnote .tlab { font-size:10.5px; letter-spacing:2.6px; color:var(--accent); margin-bottom:9px; }
+.tnote .tlist { margin:0; }
+.tnote.t1 { display:flex; align-items:baseline; gap:12px; padding:11px 0 3px; }
+.tnote.t1 .tlab { margin:0; }
+.tnote.t1 .tv { font-size:calc(var(--fs) * .93); color:var(--muted); }
+.tnote .tr { display:flex; gap:12px; align-items:baseline; padding:3.5px 0; }
+.tnote dt { flex:0 0 5.2em; font-size:11.5px; color:var(--muted); letter-spacing:.6px; }
+.tnote dd { margin:0; font-size:calc(var(--fs) * .95); line-height:1.6; }
+
+/* ===== 每日识物 ===== */
+.thing { margin:6px 0 0; }
+.thing .tempty { color:var(--muted); font-size:calc(var(--fs) * .93); padding:26px 0; }
+.thing .tkicker { font-size:11px; letter-spacing:1.4px; color:var(--accent); margin-bottom:8px; }
+.thing .ttitle { font-size:calc(var(--fs) * 1.6); line-height:1.45; margin:0 0 14px; font-weight:500; }
+.thing .tbody p { margin:0 0 15px; font-size:calc(var(--fs) * 1.02); line-height:1.9; }
+.thing .tfl { margin:18px 0 0; padding:12px 14px; border-left:2px solid var(--accent);
+  background:var(--soft); border-radius:0 4px 4px 0; display:flex; flex-direction:column; gap:6px; }
+.thing .tfl-lab { font-size:10px; letter-spacing:2.4px; color:var(--accent); margin-bottom:3px; }
+.thing .tf { font-size:calc(var(--fs) * .88); color:var(--muted); line-height:1.6; }
+.thing .tf b { color:var(--ink); font-weight:500; margin-right:8px; letter-spacing:.5px; }
+.thing .tmore { display:inline-block; margin-top:14px; font-size:12px; color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">
+      <h1>730pm<span class="dot">.</span></h1>
+      <button id="setBtn" aria-label="设置">设置</button>
+    </div>
+    <div class="dateline" id="dateBtn"><span class="pick">2026年12月29日 · 星期二 · 第 069 期</span><span class="cv">▾</span></div>
+  </header>
+
+  <nav class="navrow" id="navrow">
+    <button class="chip" type="button" data-id="head">头条</button>
+    <button class="chip" type="button" data-id="reading">今日阅读</button>
+    <button class="chip" type="button" id="allBtn">全部 <span class="cv">▾</span></button>
+    <label class="searchbx" id="searchbx"><svg class="mag" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.6"></circle><path d="M10.5 10.5 L14 14"></path></svg><input id="q" type="text" inputmode="search" placeholder="搜索本期" autocomplete="off"><button class="clr" id="qclr" type="button">✕</button></label>
+  </nav>
+
+  <div class="dd" id="allPanel"></div>
+  <div class="dd" id="datePanel"></div>
+
+  <main id="main">
+    <section class="panel" data-id="head">
+    <div class="lead">
+      <div class="kicker">临门拒签</div>
+      <h2>特朗普拒签《出口管制现代化法案》：不签字也不否决，美联社称 1 月 1 日自动生效</h2>
+      <p>美国总统特朗普 12 月 27 日在真实社交发文，称不会签署国会送来的《2026 年出口管制现代化法案》，理由是它「没有必要」，会严重损害美中关系，还会伤及美国农产品出口。他没有动用否决权，而是让法案依宪法默认机制在无签名情况下自动生效，美联社称其将于 1 月 1 日成为法律。该法案 12 月 20 日在参议院一致通过，次日众议院以 331 票赞成、0 票反对通过，核心是收紧先进 AI 芯片对华出口：英伟达 Blackwell 等型号被列入严格限制，商务部须通过位置验证、审计和库存核查追踪芯片去向，并为云端算力出口制定监管规则，同时推动盟友在 150 天内跟进设备管制。特朗普称「几乎所有芯片都是在中国台湾制造的」，中方此前警告若立法程序不停，将采取坚决反制措施。</p>
+      <div class="src">IT之家 · <a href="https://www.ithome.com/1/048/283.htm" target="_blank" rel="noopener">原文 ↗</a>
+          <button class="share" type="button" data-si="0">分享</button></div>
+    </div>
+      <div class="tnote"><div class="tlab">今 日</div><dl class="tlist"><div class="tr"><dt>节气数九</dt><dd>一九 第 8 天</dd></div><div class="tr"><dt>月相</dt><dd>亏凸月</dd></div></dl></div>
+      <div class="oil"><span class="olab">油价</span><span class="oi"><b>92#</b> 7.79</span><span class="oi"><b>95#</b> 8.23</span><span class="oi"><b>0#柴油</b> 7.46</span><span class="od">12月29日 · 下次调价 1月8日 <em class="dn">跌 0.22</em></span> <a href="https://gas.chahuo.com/hebei/index.html" target="_blank" rel="noopener">来源</a></div>
+      <div class="group">
+        <div class="gname">我觉得你该知道的</div>
+        <div class="item">
+          <h3>官方预警：我国境内发现针对 AI 开发环境的复合型木马，GPU 被拿来挖矿还偷编程助手凭据</h3>
+          <p>国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室 12 月 28 日发布预警：境内发现针对 Windows 平台 AI 开发环境的木马，伪装成系统服务长期驻留后台，既调用本机 CPU、GPU 算力恶意挖矿，也试图窃取流行 AI 编程助手、即时通信软件和 18 款主流浏览器的登录凭据。该病毒内置 7 款挖矿程序，可挖 30 余种虚拟货币，并通过加密 WebSocket 维持隐蔽通信。官方建议开发终端自查，发现感染先隔离主机并更换可能泄露的凭据。</p>
+          <div class="irow">
+          <a class="more" href="http://news.china.com.cn/2026-12/28/content_118830107.shtml" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="1">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>路透：工行、农行、建行拟把 2027 年网络安全预算提高约 10%—15%，应对 AI 辅助攻击</h3>
+          <p>路透社 12 月 28 日援引三名知情人士报道，工商银行、农业银行和建设银行计划把 2027 年网络安全支出提高约 10% 至 15%，用于升级系统、收紧身份验证，并扩大抗量子加密技术试验；其中一家计划提高约 15%，而该行今年增幅不到 5%。另一家全国性股份制银行计划把 AI 相关安全预算提高 50% 以上。知情人士称，本月一起涉第三方软件的攻击事件后，一家大型国有银行可能还要花至少 1000 万元整改。</p>
+          <div class="irow">
+          <a class="more" href="https://tech.ifeng.com/c/8zEB4HwgDyX" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="2">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>美国防部将长鑫存储移出「中国军事企业」名单，依据禾赛案判决</h3>
+          <p>美国国防部 12 月 28 日发布公告，将中国最大 DRAM 制造商长鑫存储（CXMT）移出「中国军事企业」名单，并于 12 月 29 日刊登在《联邦公报》。五角大楼称此举是为执行哥伦比亚特区巡回上诉法院 8 月 18 日在禾赛科技诉国防部一案中的裁决，即列名须给予企业申辩机会；同时保留依其他理由重新列名的权利。长鑫存储 2025 年 1 月首次被列入该名单，2026 年 8 月起诉国防部。被移出也不代表出口管制解除，先进设备与 HBM 相关管制仍独立生效。</p>
+          <div class="irow">
+          <a class="more" href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="3">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>OpenAI 给 Codex Cloud 加上 iPhone、iPad 应用实时预览：手机上写入需求就能边聊边试玩</h3>
+          <p>OpenAI 12 月 28 日宣布，Codex Cloud 新增 iPhone 和 iPad 应用的实时交互预览。用户在 ChatGPT 手机端或桌面端用自然语言说明想做的应用，聊天窗口旁就会出现可操作的预览，可当场试玩、继续提修改要求，不必配置 Xcode，也不用让 Mac 保持开机。该功能面向有 Codex Cloud 权限的 Plus、Pro 和 Business 用户，暂不支持 Android 和 Apple Watch；要装到真机或上架，最终仍需 Mac 和 Xcode 编译签名。</p>
+          <div class="irow">
+          <a class="more" href="https://www.ithome.com/1/048/818.htm" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="4">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>蚂蚁灵波完成 60 亿元 A 轮融资，蚂蚁集团继续跟投，押具身智能「通用大脑」</h3>
+          <p>12 月 29 日，蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成 60 亿元 A 轮融资，20 余家产业与财务投资机构参投，包括中国电信人工智能基金、汇川产投、蓝思科技、深创投、君联资本、北京机器人基金等，蚂蚁集团继续参投。本轮资金主要用于具身原生基础模型研发和商业化落地；公司称已与钛虎、乐聚等机器人本体厂商及系统集成商合作，在工业上下料、线束整理、物流包裹分拣和生活服务等场景落地。蚂蚁灵波成立于 2024 年 12 月。</p>
+          <div class="irow">
+          <a class="more" href="https://thepaper.cn/newsDetail_forward_34806506" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="5">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="politics">
+      <div class="group">
+        <div class="gname">国际时政</div>
+        <div class="item">
+          <h3>古巴宣布与美国断交，安理会应中俄要求召开紧急会议</h3>
+          <p>美国 12 月 28 日凌晨打击古巴哈瓦那军事设施后，古巴外长罗德里格斯当天宣布与美国断绝外交关系，要求美外交人员立即撤离，称袭击发生在人口稠密地区、约 6000 人受威胁，并否认双方进行过任何谈判。古巴国家主席迪亚斯-卡内尔谴责美方「卑鄙的军事袭击」。特朗普称行动目标已达成，但「并不是结束」，警告古巴若报复将遭「毁灭性」打击。联合国秘书长古特雷斯谴责袭击违反国际法；安理会定于美东时间 29 日 10 时应中俄要求举行紧急会议。</p>
+          <div class="irow">
+          <a class="more" href="https://www.xinhuanet.com/20261229/23c00dda2eb44ff8b84d92345f4a03bf/c.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="6">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>泽连斯基：俄军准备约 70 枚导弹，拟在第二轮节日停火前再袭乌克兰</h3>
+          <p>乌克兰总统泽连斯基 12 月 28 日晚表示，情报部门汇报称俄军正准备在第二阶段新年停火生效前发动新一轮大规模打击，可能动用约 70 枚各型导弹，主要目标是能源设施、关键基础设施和供水系统。他称俄方意图与破坏圣诞节停火时一样，是要破坏第二轮停火的信誉，并已指示外交和国防团队向美欧伙伴预警。泽连斯基同时称防空拦截弹交付受阻，尤其是一大批已获批准、此前已承诺的 NASAMS 导弹至今没有交付。据乌方公布的时间表，第二阶段停火为 12 月 30 日 23 时 01 分至 1 月 1 日 23 时 01 分。</p>
+          <div class="irow">
+          <a class="more" href="https://ua4.news/zh/news/2026/12/zelensky-russia-preparing-massive-strike-70-missiles" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="7">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>伊朗：美国不先解除制裁和海上封锁就不谈，美方密信未获回应</h3>
+          <p>伊朗外交部发言人巴加埃 12 月 28 日表示，除非美国解除全部制裁、结束对伊朗的海上封锁并停止各条战线战事，否则伊朗不会与美国谈判；他批评美方提出直接对话却把制裁和封锁排除在议题外，「这根本不是外交」。此前 Axios 披露，美国副总统万斯和财政部长贝森特本月初联名致信伊朗，提议数日内启动直接谈判，信中明确不会在谈判前放松制裁或封锁，伊朗方面没有回应。伊朗安全官员称，若美方满足包括解冻资产、赔偿损失在内的七项条件，伊方愿谈并重开霍尔木兹海峡。</p>
+          <div class="irow">
+          <a class="more" href="https://www.zaobao.com.sg/news/world/story20261228-10215140" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="8">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>哈西娜试图从印度回国被拦，孟加拉国冲突至少 7 死、60 余人伤</h3>
+          <p>12 月 28 日，孟加拉国前总理哈西娜从印度一侧抵达印孟边境贝纳波尔口岸，试图经陆路回国，因被孟方吊销护照、无有效证件遭拒入境，孟当局称若强行入境将立即逮捕并执行缺席判处的死刑。她的支持者当天在戈巴尔甘杰等地与警方、对立派系爆发冲突，警方和医院方面称至少 7 人死亡、60 多人受伤；达卡的人民联盟办公室也遇袭。哈西娜 2024 年因镇压学生抗议引发大规模起义后流亡印度，其人民联盟已被边缘化。</p>
+          <div class="irow">
+          <a class="more" href="https://www.zaobao.com.sg/news/world/story20261228-10213674" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="9">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>以色列国防军新设「机器人」军种，计划 2028 年底前采购约 100 万架无人机</h3>
+          <p>以色列国防军 12 月 28 日宣布，将负责跨境作战的原纵深司令部改组为「机器人、自主与纵深」军种，简称「机器人」军种，成为继陆军、空军和海军之后的第四个军种，由原纵深司令部司令丹·戈德富斯少将任司令。据以色列时报报道，新军种将负责研发和采购各军种的机器人系统并推动整合；以军已定下目标，计划在 2028 年底前采购约 100 万架无人机、1 万台地面机器人和 1000 艘自主无人舰艇。</p>
+          <div class="irow">
+          <a class="more" href="https://sputniknews.cn/20261229/1074873496.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="10">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="tech">
+      <div class="group">
+        <div class="gname">模型更新</div>
+        <div class="item">
+          <h3>Sand.ai 开源 MAGI-2：总参 4820 亿、每 token 激活约 270 亿，直接出 540p/720p 有声视频</h3>
+          <p>12 月 29 日，三呆科技（Sand.ai）宣布向全球开发者开放视频生成模型 MAGI-2 的基础模型权重和推理代码。模型为原生音画生成模型，自研 MagiMoE 混合专家架构，总参数 4820 亿、每 token 激活约 270 亿，预训练数据 4 万亿 token，11 月 25 日发布。开源版采用全注意力机制，支持文生视频、首帧图生视频，以及以图片、视频、音频为参考生成，16 步采样直接输出 540p 或 720p、25 或 12.5 fps 的有声视频，不单独做超分和插帧。bf16 权重 41 个分片约 965 GB，官方参考配置要 8 张约 240 GB 显存 GPU；推理代码用纯 PyTorch 和 FlashAttention。许可为 MAGI Model Community License，商用需另获书面许可。开源首日 vLLM、SGLang、华为昇腾、沐曦、摩尔线程、海光信息、智源、硅基流动等社区和厂商表态适配。</p>
+          <div class="irow">
+          <a class="more" href="https://m.ithome.com/html/1048891.htm" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="11">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>智平方开源类脑具身模型 AlphaBrain 2.0：整体错误率降 40%，称 RoboDojo 成功率是英伟达 GR00T N1.7 的 36 倍</h3>
+          <p>12 月 29 日，智平方（AI² Robotics）发布新一代类脑架构具身大模型 AlphaBrain 2.0 的技术报告并同步开源。官方称相较上一代整体错误率下降 40%，在 RoboDojo 和 RoboTwin 2.0 两个榜单刷新同类模型纪录；RoboDojo 仿真评测中平均成功率是英伟达 GR00T N1.7 的 36 倍。该模型既能与 GPT 等通用大模型协同，也能脱离外部大模型独立作业。今年上半年智平方推出的 NeuroVLA 同走类脑路线，把人脑「皮层—小脑—脊髓」协同机制引入机器人控制，实验称运动抖动降低 75% 以上、碰撞后 20 毫秒内完成反射响应。</p>
+          <div class="irow">
+          <a class="more" href="https://www.jiemian.com/article/15500292.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="12">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>蚂蚁数科开源 DT-OCR-1.0：0.8B 文档解析模型，OmniDocBench v1.6 综合分 97.83 排第一</h3>
+          <p>12 月 28 日，蚂蚁数科把文档解析模型 DT-OCR-1.0 的权重发到 Hugging Face，代码同步开放在 GitHub，均为 Apache 2.0 协议。模型由通义千问 3.5 微调而来，参数 0.8B；配合版面分析模型 PP-DocLayoutV4 做两阶段解析，先定位文本、表格、公式区域，再逐块识别，按阅读顺序输出 Markdown（公式转 LaTeX、表格用 HTML 保留结构）。团队公布在 1651 页的 OmniDocBench v1.6 上综合分 97.83、排名第一（公式 CDM 98.90、表格 TEDS 97.11），Real5-OmniDocBench 上 94.07；单张 A800、并发 160 时吞吐每秒 4.09 页。模型只做中英文，模型卡提示可能漏识别字符或排错阅读顺序。</p>
+          <div class="irow">
+          <a class="more" href="https://github.com/ant-research/DT-OCR" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="13">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">手机新品</div>
+        <div class="item">
+          <h3>华为 nova 17 四款配色揭晓、今天 12:08 开启预订：定档 2027 年 1 月 5 日 14:30</h3>
+          <p>12 月 29 日上午，华为终端官微放出 nova 17 四款配色预热视频，宣传语「肆意出彩」，四款为幻彩蓝、幻彩粉、幻彩白、幻夜黑。新机中午 12:08 在华为商城开启预订，页面显示暂时只有 12GB+256GB、12GB+512GB 两档，价格与详细参数未公布；发布会定在 2027 年 1 月 5 日 14:30。系列共三款：nova 17、nova 17 超能版和阔直板 nova 17 View，标准版和超能版爆料搭载麒麟 9010S，View 疑首发麒麟 9015S，已在 12 月 24 日 12:08 开始预订。数码闲聊站爆料 View 为 7000mAh+66W 有线+50W 无线、2 亿像素红枫三摄、5000 万 3.7 倍潜望长焦、6.68mm/199g，属爆料未获官方确认。</p>
+          <div class="irow">
+          <a class="more" href="https://m.ithome.com/html/1048848.htm" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="14">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>魅族 AI 小方块定档 1 月 6 日：3000 万定制 4 英寸柔性 AMOLED 方屏，120Hz 多档高刷</h3>
+          <p>12 月 29 日，魅族公布 AI 小方块屏幕规格：斥资 3000 万元独家定制一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。新机已开启预约，定档 2027 年 1 月 6 日 14:30 发布，官方定位「手机之外的第二随身设备」：正面 4 英寸四边等宽小方屏，背面 Unibody 一体式设计，整机重 99g，正面左上角有挖孔摄像头。概念机曾在 9 月 2 日腾讯 WorkBuddy 生态发布会上亮相，博主爆料或搭载紫光展锐 T8200。</p>
+          <div class="irow">
+          <a class="more" href="https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfuexn9914235.shtml" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="15">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>摩托罗拉预热宽折叠 Razr Flex 27：折叠尺寸 110.8×76.25×12.59mm，1 月 6 日 CES 亮相</h3>
+          <p>12 月 29 日，摩托罗拉日本 X 账号放出预热海报，用一颗标着「世界一」品种的巨型苹果（三围 120×126×125mm）对比即将推出的宽折叠 Razr Flex 27，被外媒解读为暗讽苹果折叠屏 iPhone Duo。官方首次确认折叠状态尺寸：Razr Flex 27 为 110.8×76.25×12.59mm，iPhone Duo 为 117.8×84.1×11.3mm，前者投影面积小约 14.7%，但厚约 1.29mm。机型将于 1 月 6 日 CES 期间亮相，爆料称配 6.92 英寸 165Hz 内屏、4.97 英寸外屏、骁龙 8 系列、5000mAh 电池并支持无线充电与手写笔，影像为 5000 万主摄加 5000 万超广角，参数待发布确认。</p>
+          <div class="irow">
+          <a class="more" href="https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkftyrs5733570.shtml" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="16">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="science">
+      <div class="group">
+        <div class="gname">近期论文速览</div>
+        <div class="item">
+          <h3>《自然》：40 个数据集、2175 名成年人，前额叶活动预测不了谁更能调节情绪</h3>
+          <p>国际 NIDER 联盟汇总 32 个研究组、40 套 fMRI 数据集、2175 名成年人，样本量约为此前同类工作的 20 倍，论文发表于《自然》。团队比对三种常用指标：日常使用认知重评的问卷、实验任务里自评的负面情绪下降、杏仁核活动下降——三者彼此重合很少，没有出现「前额叶越活跃、调节越好」的关联，唯一显著的配对关系是任务自评与杏仁核下降，相关也只有 r=0.08。逐试次的任务自评里 92% 至 93% 的方差在个体之内。作者结论是：不该用某个脑区活跃度推断一个人的情绪调节能力，也不该把调节困难解释成「前额叶控制不足」；样本只含健康成年人，未评估心理治疗效果。</p>
+          <div class="irow">
+          <a class="more" href="https://www.nature.com/articles/s41586-026-11203-1" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="17">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>《自然》：片上无调制稳频激光器，封装后线宽只有约 160 赫兹</h3>
+          <p>12 月 23 日在线发表于《自然》的研究把超稳激光器连同参考腔集成到一块芯片上：激光器与稳频部件用氮化硅制作，采用不需要调制器的稳频架构，省掉原来摆满一桌的反射镜和滤波器。封装后的器件把光的展宽压在约 160 赫兹，对光来说极窄；作者称另一款用同一设计的激光器表现更好。超稳激光是光钟、量子实验和部分传感器的心脏，集成化后有望让精密时钟和传感器离开实验室，做成便携、可量产的产品。</p>
+          <div class="irow">
+          <a class="more" href="https://www.nature.com/articles/s41586-026-11487-3" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="18">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>《科学》：细菌的 CRISPR 自毁开关——Csx29 切开 CahL，碎片在膜上凿出 20 纳米 Craspore 孔道</h3>
+          <p>《科学》12 月刊出的研究补上了 III-E 型 CRISPR 识别之后怎么执行防御的一环：病毒 RNA 被识别后，Cas7-11 复合体里的 Csx29 蛋白酶精准切开一种原本无害的溶血素样蛋白 CahL；碎片并不散架，冷冻电镜显示 18 至 21 个 CahL 片段聚成环状结构嵌入细胞膜，形成直径约 20 纳米的孔道，团队命名为 Craspore。孔道让被感染的细菌直接死亡，从而减少噬菌体扩散；实验在重构的细菌体系里完成，不是人体。团队还称这条 DbCas7-11:Csx29-CahL 通路可被编程去击杀特定目标。</p>
+          <div class="irow">
+          <a class="more" href="https://www.science.org/doi/10.1126/science.aej0732" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="19">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>《自然》：光镊里的氟化钙分子挤出自旋压缩态，测量精度提升最多 2.2 分贝</h3>
+          <p>《自然》刊出的研究把氟化钙分子排在激光陷阱阵列里，靠分子之间天然的电阻抗吸引与排斥把它们连起来，造出分子的自旋压缩态——共享的不确定度被压低，因此比同数量各自独立的粒子测得更准。压缩把测量精度最多提升 2.2 分贝，随后团队把分子转入更安静的状态，这一优势最长维持约十分之一秒。作者称这是重要一步，还不是成品传感器；分子对电场和可能存在的新物理响应强，适合做场传感与基础物理检验。</p>
+          <div class="irow">
+          <a class="more" href="https://www.nature.com/articles/s41586-026-11481-9" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="20">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="ent">
+      <div class="group">
+        <div class="gname">内娱</div>
+        <div class="item">
+          <h3>《王牌对王牌10》官宣阵容并定档元旦：关晓彤、宋亚轩、岳云鹏、沙溢、林一、沈涛</h3>
+          <p>12 月 29 日，浙江卫视《王牌对王牌》第十季官宣阵容：关晓彤、时代少年团宋亚轩、岳云鹏、沙溢、林一、沈涛。节目 1 月 1 日起每周五 20:20 在浙江卫视播出，20:50 Z 视介同步上线。官方当天依次放出概念海报、集体主视觉和单人海报，主打十周年；关晓彤与节目合作已六年，宋亚轩从「王牌师弟」做到家族主海报 C 位。</p>
+          <div class="irow">
+          <a class="more" href="https://www.sina.cn/news/detail/5381408081577205.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="21">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>东方卫视跨年全阵容 12 月 29 日公布：肖战压轴官宣加盟，杨紫、龚俊、白敬亭等在列</h3>
+          <p>12 月 29 日，东方卫视公布《梦圆东方·2027 东方卫视跨年盛典》全阵容：肖战、杨紫、宋雨琦、刘雨昕、田曦薇、白敬亭、何与、龚俊、陈伟霆、吴克群、王玉雯、于适、张新成、阿云嘎等。肖战是最后一位官宣的嘉宾（东方卫视称连续 2 年压轴官宣），他 12 月 29 日发文确认 12 月 31 日 19:30 见。杨紫在 12 月 28 日第三波阵容里确认加盟，同批还有于适、王玉雯、吴克群、魏翔、熊梓淇。各人表演曲目尚未公布。</p>
+          <div class="irow">
+          <a class="more" href="https://www.sina.cn/news/detail/5381463417815792.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="22">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>《士兵荣耀》今日腾讯视频开播：张彤执导，陈永胜、李昀锐演新型合成战斗群</h3>
+          <p>军旅剧《士兵荣耀》12 月 29 日起在腾讯视频全网独播，极光 TV 同步上线。张彤执导，陈永胜、李昀锐、周放、黄雯雯领衔主演，冯满、张宇、李泽、周政杰、周觜朝、鹿骐、虞祎杰特别出演；腾讯视频、启玲传媒、东部时代、宁波文旅会展集团、开场影业、乐呈影业出品。剧集以一支新型合成战斗群的组建与成长为切口，写军改一线不同兵种从互相磨合到深度融合。</p>
+          <div class="irow">
+          <a class="more" href="https://www.thepaper.cn/newsDetail_forward_34777654" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="23">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>《女子推理社3》今日起正片每周二、周三双更：戚薇、陈昊宇、李雪琴、田曦薇、张艺凡常驻</h3>
+          <p>芒果 TV《女子推理社3》12 月 22 日中午 12:00 先上「案件引入」，23 日放「开播见面礼」，12 月 29 日起正片每周二、周三中午 12:00 双更。常驻五人组为戚薇、陈昊宇、李雪琴、田曦薇、张艺凡，组合名「好好好推理社」，陈昊宇是本季唯一新加入的常驻；本季故事搬进「斯安·30000 天社区」。</p>
+          <div class="irow">
+          <a class="more" href="https://k.sina.com.cn/article_7879923021_1d5ae154d06801ruzy.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="24">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>单独查了陶昕然：今天没有新剧新综艺官宣，待播仍是《瓦猫》《绿水青山红日子》</h3>
+          <p>今天没查到陶昕然的新剧定档或新综艺官宣。她在 12 月 1 日于云南石屏开机的 18 集电视剧《瓦猫》里特别出演——该剧改编自葛亮同名小说，倪妮、窦骁领衔，赖声川任艺术总监，尚未定档；另有待播剧《绿水青山红日子》。最近已播的是 7 月 11 日的网络剧《雀骨》（饰何太后），以及 4 月 3 日开播、她在二公被淘汰的《乘风2026》。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/zh-hans/%E9%99%B6%E6%98%95%E7%84%B6" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="25">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>单独查了刘琳：今天没有新剧新综艺官宣，昨天刚在苏州开机的电影《规则弄》里演亡母</h3>
+          <p>今天没查到刘琳的新剧定档或新综艺官宣。最近的新活是 12 月 28 日在苏州相城高铁新城开机的电影《规则弄》：徐艺真饰脱口秀演员戴梦琳，回老宅接受催眠寻找被封存十五年的记忆，困进怪谈空间后遇见亡母方秀丽（刘琳饰）与成年模样的弟弟，追查母亲死亡真相；制片人林麟、导演汪涛，苏州恒如影业等出品。她还有待播剧《峨眉》（特别出演，计划在优酷播出）、《她们的秘密》，以及 9 月 3 日开播的《生逢其时》。</p>
+          <div class="irow">
+          <a class="more" href="https://feng.ifeng.com/c/8zELR5FJyPE" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="26">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">韩娱</div>
+        <div class="item">
+          <h3>赵震雄《第二个信号》最终回 7.4% 创自身最高收官，仍不及第一季 12.5%</h3>
+          <p>尼尔森韩国 12 月 29 日数据：28 日播出的 tvN 月火剧《第二个信号》第 8 集（最终回）全国付费家庭收视 7.4%，比第 7 集的 5.0% 涨 2.4 个百分点，创自身最高，但比 2016 年第一季最终回的 12.5% 低 5.1 个百分点。最终回里车秀贤（金惠秀）、朴海英（李帝勋）、李在汉（赵震雄）联手扳倒李教信（赵宇镇），裴金株（安宰弘）以极端选择留下关键证据，三人重逢并预告重组长期未结案专案组。该剧原为 tvN 开台 20 周年企划，因赵震雄 2025 年 12 月被曝高中时期少年犯前科、本人宣布退圈而无限期推迟，最终保留其戏份于 12 月 7 日首播，是他退圈前的最后一部作品。</p>
+          <div class="irow">
+          <a class="more" href="https://www.newsis.com/view/NISX20261229_0003927121" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="27">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>2026 SBS 演艺大赏 30 日直播：Rescene、BESTIE 上祝贺舞台，宋智孝与金度贤颁奖重聚</h3>
+          <p>SBS 12 月 29 日公布 12 月 30 日晚 8:50 直播的 2026 SBS 演艺大赏阵容：女团 Rescene 与 BESTIE 登祝贺舞台。Rescene 今年靠「巨济呀呼」流行语带火 2024 年发行的《Love Attack》，逆行进音源榜并拿到音乐节目一位，将翻唱 KARA 的《Pretty Girl》；BESTIE 凭 2013 年《恋爱条件》13 年后逆转，是三大台年末演艺大赏中唯一登台的组合。《我们的抒情歌谣2》郑承焕与冠军金素妍带来二重唱，前六名全部出演，项目组合阿门塔乐队表演。颁奖嘉宾有《100 日的谎言》宋智孝与金度贤重聚，以及徐仁英、金元勋、崔美娜秀、美浓吉彩香等。</p>
+          <div class="irow">
+          <a class="more" href="https://www.starnewskorea.com/zh/broadcast-show/2026/12/29/2026122913573972469" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="28">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>TOURS 智勋确诊甲型流感，缺席 MBC 歌谣大祭典预录</h3>
+          <p>Pledis 娱乐 12 月 29 日在 Weverse 公告：男团 TOURS 成员智勋近日因高烧伴感冒症状就医，确诊甲型流感，医嘱需要充分休息，因此缺席当天在日山 MBC Dream Center 的 2026 MBC 歌谣大祭典预录；之后年底行程是否参加要看恢复情况。除智勋外的 TOURS 成员按原计划出演 12 月 31 日晚 8:50 直播的歌谣大祭典。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.edaily.co.kr/news/eda202612295366/" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="29">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>Netflix《黑白厨师》第三季 1 月 5 日首公开，安成宰、白钟元同台现场照放出</h3>
+          <p>Netflix 韩国 12 月 29 日在社交平台放出《黑白厨师：烹饪阶级战争》第三季拍摄现场照，宣布 2027 年 1 月 5 日首次公开；照片里安成宰与白钟元西装同台看着参赛者。两人此前都卷入争议：安成宰 4 月承认对自己名下餐厅换酒质疑回应不当并道歉；白钟元在去年 TheBorn Korea 产地标示、食品卫生法违规等质疑接连出现后暂停节目活动一段时间。</p>
+          <div class="irow">
+          <a class="more" href="https://www.fnnews.com/news/202612291801197420" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="30">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="sport">
+      <div class="group">
+        <div class="gname">斯诺克</div>
+        <div class="item">
+          <h3>元老英国公开赛决赛：佩里7比5力克奥沙利文，二连冠</h3>
+          <p>当地时间12月28日晚，2026年元老斯诺克英国公开赛在德比Vaillant Live结束决赛，卫冕冠军乔·佩里7比5战胜奥沙利文，连续第二年夺冠，拿到1.7万英镑冠军奖金。奥沙利文第8局打出单杆109分，双方一路战至5比5；第11局佩里单杆83分拿到赛点，第12局顶住压力锁定胜局。佩里此前对奥沙利文2胜18负，今年世界元老锦标赛决赛还以4比10输给过对手；本届半决赛他4比2淘汰吉米·怀特，奥沙利文4比2胜马克·戴维斯。</p>
+          <div class="irow">
+          <a class="more" href="https://www.wpbsa.com/perry-stuns-osullivan-to-retain-british-seniors-snooker-open-title" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="31">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">国际象棋</div>
+        <div class="item">
+          <h3>雷挺婕11轮9分夺女子快棋世界冠军</h3>
+          <p>当地时间12月28日，2026国际棋联快棋和超快棋世锦赛在土耳其结束女子快棋赛：中国棋手雷挺婕在第9至11轮接连战胜小穆兹丘克、扎格尼泽和领头羊拉诺，11轮8胜2和1负积9分夺冠，成为继居文君、谭中怡之后又一位拿到女子快棋世界冠军的中国棋手。</p>
+          <div class="irow">
+          <a class="more" href="http://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="32">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">象棋</div>
+        <div class="item">
+          <h3>芳庄杯象棋国际名手赛：孟繁睿、尹昇、程宇东包揽前三</h3>
+          <p>12月28日，第八届芳庄杯象棋国际名手赛在越南岘港落幕，中国棋手包揽冠亚季军：孟繁睿决赛加赛超快棋战胜尹昇夺冠，尹昇亚军；程宇东在季军战加赛超快棋击败越南棋手武国达。半决赛尹昇淘汰武国达、孟繁睿战胜程宇东。本届赛事恰逢芳庄杯创办20周年，中国象棋协会共派3名棋手参赛，预赛阶段就锁定前三。</p>
+          <div class="irow">
+          <a class="more" href="https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30270987/content.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="33">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="hot">
+      <div class="group">
+        <div class="gname">微博热搜</div>
+        <div class="item">
+          <h3>微博热搜：网传南大碎尸案告破，南京警方回应仍在盯办</h3>
+          <p>12月29日，“南大碎尸案”登上微博热搜，有网友称案件告破、一名91岁扬州男子被捕。当天下午，南京市公安局鼓楼分局华侨路派出所回应媒体称以官方通报为准、不信谣不传谣；南京警方另称该案仍在持续盯办中。被害人家属委托的代理律师对媒体表示“疑凶落网”一说不实，案件仍在侦办。</p>
+          <div class="irow">
+          <a class="more" href="https://weibo.com/a/hot/937a3aed757d5153_0.html?type=grab" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="34">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>微博热搜：谭秦东去世，鸿茅药酒多平台紧急下架商品链接</h3>
+          <p>12月29日，鸿茅药酒事件当事人谭秦东的妻子刘璇发讣告：谭秦东12月28日凌晨1点30分突发心脏骤停，抢救8小时后于当日上午9点去世，终年47岁；12月上旬他因心衰引发多器官衰竭在ICU治疗半个多月。消息发出后不久，鸿茅多个线上官方店铺陆续下架商品链接：抖音官方旗舰店原有4个链接在16时30分左右清空，淘宝、京东链接显示无货无法下单；淘宝客服称“暂时没有货”，对是否与谭秦东去世有关“不做相关讨论”。</p>
+          <div class="irow">
+          <a class="more" href="https://finance.eastmoney.com/a/202612293966882984.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="35">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>微博热搜：2027总台春晚分会场官宣，太原、南昌、广州、敦煌入选</h3>
+          <p>12月29日15时，中央广播电视总台《2027年春节联欢晚会》举办分会场发布活动，宣布山西太原、江西南昌、广东广州、甘肃敦煌四地将与北京主会场联动。发布会上四地分别带来融合节目《晋韵流芳》、情景歌舞《滚烫的敬意》、舞蹈《腾跃》和《舞动敦煌》。2027年为羊年，春晚将继续坚持“欢乐吉祥、喜气洋洋”的主基调。</p>
+          <div class="irow">
+          <a class="more" href="https://news.cctv.com/2026/12/29/ARTIcUwK8DA4x7iUcGF7ZWDX261229.shtml" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="36">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">X趋势</div>
+        <div class="item">
+          <h3>X全球趋势：設営完了上午登顶，傍晚东京大赏典等日本赛马词条包揽前四</h3>
+          <p>X全球趋势12月29日逐时榜：北京时间8点前三为古巴、特朗普、設営完了，10点設営完了登顶（#C109 同榜），11点至14点《高达SEED FREEDOM》相关词条占据前排（#SEEDFREEDOM 一度第一，アスラン 一度第二）；18点最新一批，日本赛马词条包揽前四——フォーエバーヤング、フィンガー、エバヤン、東京大賞典。第72回东京大赏典当天在大井赛马场举行，3岁马フィンガー夺冠，头号热门フォーエバーヤング只列第四。NFL的Giants、Nabers以及#WWERaw 白天也在榜。</p>
+          <div class="irow">
+          <a class="more" href="https://silklinedata.com/twitter-trends/2026-12-29" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="37">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="game">
+      <div class="group">
+        <div class="gname">Steam特惠</div>
+        <div class="item">
+          <h3>Steam冬促12月29日史低单：人类一败涂地17.4元、Biped 5.8元</h3>
+          <p>12月29日，Steam 2026冬季特卖（至2027年1月5日凌晨2点）的每日史低清单更新：本期12款均持平各自Steam历史最低，包括《人类一败涂地》-70% 17.4元、《超级鸡马》-65% 19.25元、《绝地潜兵》一代 -80% 13.6元、《知只大冒险 Biped》-90% 5.8元、《叛乱：沙漠风暴》-80% 25.8元、《地痞街区》-80% 15.2元、《指环王：重返墨瑞亚》-67% 35.64元、《Stray》-50% 49元、《人中之龙8》-80% 59.6元、《歧路旅人》-70% 59.4元、《开拓者：正义之怒》-80% 15元、《暴雨》-95% 3.4元。</p>
+          <div class="irow">
+          <a class="more" href="https://squadtonight.com/posts/deals-2026-12-29" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="38">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">手游大事</div>
+        <div class="item">
+          <h3>《全民突击》今天11点停服，腾讯首款3D枪战手游运营超11年</h3>
+          <p>12月29日上午11点，腾讯首款3D枪战手游《全民突击》正式关闭中国大陆服务器，运营超11年，距上线12周年只差约10天。游戏由光子工作室打造，2015年1月上线；停运公告称原因是业务调整，账号数据与角色资料将按相关规定删除，补偿活动也在今天11点结束。官网、论坛及专属客服将于2027年1月5日关闭。</p>
+          <div class="irow">
+          <a class="more" href="https://finance.sina.com.cn/wm/2026-12-29/doc-inkfuexq5717817.shtml" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="39">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>《王者荣耀》S46赛季「八方大吉」今天开启，新英雄伏鹤免费拿</h3>
+          <p>12月29日，《王者荣耀》正式服更新S46赛季「八方大吉」版本，新英雄伏鹤上线，可通过活动免费获取；其技能融入八卦与四象元素，大招布阵困敌并召唤符剑攻击。新赛季同步推出可叠加鹤印选择进化方向的赛季装备「天衡剑」，主宰、暴君与补血花等峡谷机制调整，《喜羊羊与灰太狼》联动战令上线。</p>
+          <div class="irow">
+          <a class="more" href="https://news.17173.com/content/12292026/091917758.shtml" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="40">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="food">
+      <div class="group">
+        <div class="gname">古茗</div>
+        <div class="item">
+          <h3>今天没抓到新公告，官博停在 12 月 28 日两条</h3>
+          <p>古茗官方微博今天没发新的上新或活动，最新还是 12 月 28 日的两条：11:00 的「苦尽柑来」转发抽 10 位送免单券，12:00 的 1 月节气物语冰箱贴「雪霁初晴」预告，1 月 1 日 0 点上线、S2 以上会员限兑一枚。12 月 24 日回归的黑桑莓莓今天是第 6 天。</p>
+          <div class="irow">
+          <a class="more" href="https://weibo.com/gumingnc" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="41">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">茶话弄</div>
+        <div class="item">
+          <h3>昨晚官宣 × TOPTOY 西安限定联名，今天没新公告</h3>
+          <p>茶话弄官方微博 12 月 28 日 19:20 发帖：和 TOPTOY 做西安限定联名，联名套餐带年历和潮玩礼遇，到店满门槛可刮刮卡，联名跟着 TOPTOY Box 西安原力场店开业走。今天没抓到新的上新；王者荣耀联名即饮茶活动做到 12 月 31 日，凭 7 日内战绩拿金/银/铜牌 9.9 元一瓶，用联名英雄拿顶级奖牌 15 元两瓶。</p>
+          <div class="irow">
+          <a class="more" href="https://www.sina.cn/media/7533415663" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="42">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">寿司郎</div>
+        <div class="item">
+          <h3>华北：北京 apm 店周年庆最后一天，大腩配海胆 20 元、厚切三文鱼 8 元</h3>
+          <p>寿司郎北京 apm 店周年庆收官到 12 月 29 日，今天最后一天：金奢蓝鳍金枪鱼大腩配海胆 20 元、厚切生三文鱼 8 元；炙烧香鹅肝配海胆 20 元已在 25 日结束。到店实付满 150 元可刮卡，奖品有玉米小黑猫毛绒挂件、周年限定徽章和代金券，也是今天收官。</p>
+          <div class="irow">
+          <a class="more" href="https://weibo.com/2/detail/5378878622666135" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="43">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>菜单今天没抓到新条目，×海豆第二弹第 4 天</h3>
+          <p>寿司郎×这是海豆中国大陆联名 12 月 18 日开跑。第一弹鱿鱼素面配海胆 28 元、豆之 3 贯盛 32 元，随餐送贴纸或餐垫；12 月 26 日起第二弹加海豆快乐茶（青提茉莉花茶）10 元，带杯套和吸管套。单笔实付每满 100 元送联名立体音乐贺卡 1 张，最多 4 张。今天没抓到新的菜单更新。</p>
+          <div class="irow">
+          <a class="more" href="https://www.sina.cn/news/detail/5377152772213786.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="44">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">滨寿司</div>
+        <div class="item">
+          <h3>宝可梦联名第 19 天，三档满赠照旧，今天没抓到新菜单</h3>
+          <p>联名做到 2027 年 2 月 10 日。单笔实付满 100 元送酱油碟（伊布、皮卡丘、米立龙随机），满 250 元送硅胶手机支架（第一弹到 1 月 10 日，1 月 11 日起换杯碟套组），满 400 元送精灵球毛毯套组（全国 1 万套）。门槛按券后实付算，不叠加，赠完即止。今天没抓到新的联名菜单条目。</p>
+          <div class="irow">
+          <a class="more" href="https://www.sina.cn/news/detail/5373821713651256.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="45">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>华北今天没抓到新折扣公告</h3>
+          <p>宝可梦联名全国进行中，上海、北京等 12 城有主题门店；今天没抓到单独的华北特惠、菜单调整或新的代金券公告。</p>
+          <div class="irow">
+          <a class="more" href="https://www.sina.cn/news/detail/5373853979116446.html" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="46">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="trivia">
+      <div class="group">
+        <div class="gname">今天两条</div>
+        <div class="item">
+          <h3>一一七〇年今天，坎特伯雷大教堂晚祷时，四个骑士把大主教砍倒在圣坛前</h3>
+          <p>一一七〇年十二月二十九日傍晚，四个忠于英王亨利二世的骑士闯进坎特伯雷大教堂，在晚祷时分把大主教托马斯·贝克特砍死。此前亨利说过一句要除掉这个「烦人的教士」，史家至今争论的正是这句话的分量。贝克特三年后被教宗追封圣徒，教堂成了朝圣地；亨利二世后来赤脚走到墓前，让僧侣抽打自己。一五三八年，亨利八世下令拆了那座神龛。</p>
+          <div class="irow">
+          <a class="more" href="https://en.wikipedia.org/wiki/Thomas_Becket" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="47">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>一九五九年今天，他讲了一小时把原子挨个摆好，当场挂了两个一千美元奖</h3>
+          <p>一九五九年十二月二十九日，费曼在加州理工学院的美国物理学会年会上讲《底下还有大把地方》：能不能逐个操纵原子来写信息、造机器。他当场设了两个一千美元奖，一个是把《大英百科全书》缩到针尖大小，一个是造出一台能用的、边长六十四分之一英寸的电动机。讲稿当时几乎无人注意，到八十年代纳米技术热起来才被翻出来，当成这门学问的开山之作。</p>
+          <div class="irow">
+          <a class="more" href="https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="48">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>一九一一年今天，十七省代表在南京投票，十七张票他得了十六张</h3>
+          <p>一九一一年十二月二十九日，十七个宣布独立的省各派代表在南京开会选临时大总统，一省一票。候选人孙中山、黄兴、黎元洪，结果孙中山十六票，黄兴一票，黎元洪零票。孙中山当时还在上海，次年一月一日才到南京就职。各省代表都想把选票带走留念，最后请江苏代表袁希洛照原样用毛笔抄了十七份，加盖参议院印章，一省一份。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/zh-hans/1911%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%87%A8%E6%99%82%E5%A4%A7%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="49">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">每天四件小事</div>
+        <div class="item">
+          <h3>典故 · 买椟还珠</h3>
+          <p>《韩非子·外储说左上》：楚人在郑国卖珠，用木兰做匣，熏以桂椒，缀以珠玉翡翠。郑人买下匣子，把珠还了回去。田鸠说这叫善卖椟、不善鬻珠——专讲辞藻的人也一样，听的人记住漂亮话，倒忘了里面装的东西。原话：「此可谓善卖椟矣，未可谓善鬻珠也。」</p>
+          <div class="irow">
+          <a class="more" href="https://ctext.org/hanfeizi/wai-chu-shuo-zuo-shang/zh" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="50">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>生僻字 · 廛（chán）</h3>
+          <p>读 chán，阳平。古代城市里平民一家的宅地，也指店铺，《说文》说「一亩半，一家之居」。市廛：集市上的店铺，郑玄注「廛，市物邸舍」。廛里：古代城中民居的通称。造句：巷口那排旧铺子从前是市廛，如今只剩半间还开着门。</p>
+          <div class="irow">
+          <a class="more" href="https://www.zdic.net/hans/%E5%BB%9B" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="51">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>罕见成语 · 惩羹吹齑（chéng gēng chuī jī）</h3>
+          <p>读 chéng gēng chuī jī。被热羹烫过嘴，见着冷的齑菜也要吹一口，比喻受挫后过分戒惧。语出《楚辞·九章·惜诵》：「惩于羹者而吹齑兮。」造句：被坑过一回，他如今连合同附件都逐条念，算是惩羹吹齑。</p>
+          <div class="irow">
+          <a class="more" href="https://zdic.net/hans/%E6%83%A9%E7%BE%B9%E5%90%B9%E9%BD%91" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="52">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>哲学概念 · 默认效应（default effect）</h3>
+          <p>这是什么：不作选择时自动落下来的那个选项，会决定多数人最后怎么选。故事：器官捐献，德国要主动登记才算同意，同意率约 12%；奥地利不反对就算同意，约 99.98%。一句能用的：别光劝人，把想让人做的那个设成默认。</p>
+          <div class="irow">
+          <a class="more" href="https://dangoldstein.com/papers/DefaultsScience.pdf" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="53">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="thing">
+      <article class="thing">
+        <div class="tkicker">名字里的汤，不是汤，是热水</div>
+        <h2 class="ttitle">一只铜壶灌满开水，包上布能暖到天亮</h2>
+        <div class="tbody"><p>汤婆子里装的不是汤，是滚水。「汤」在老话里就是热水，「婆子」是戏称它像老嬷嬷一样整夜贴着脚焐人；苏州话里「婆子」又念成「焐子」，说得更直白。它是一只扁圆铜壶，直径多在十二到二十四厘米，顶上一个注水口，带螺帽或栓盖，口边焊着拎环。入夜灌满开水，拧紧，外面裹毛巾或套一层布套，塞进被窝靠脚那头。不耗电、不干燥，天亮壶里水还有余温，倒出来洗脸洗手正好。</p><p>这名字不新。清代《清稗类钞》记它：「铜、锡之扁瓶，盛沸水，置衾中以煖脚」，还补一句「宋已有之」——苏轼写给杨君素的便条里说：「送煖脚铜缶一枚，每夜热汤注满，塞其口，仍以布单衾裹之，可以达旦不冷。」台湾民俗里它另有个名，叫「水龟」，因为扁圆像只龟。旧时嫁女儿，陪嫁常成对带两只，壶身刻「福」「囍」「百年好合」，讨个暖一辈子的口彩。</p><p>做一只靠铜匠。手工法子从一张铜板起：十几张紫铜板叠在一起慢慢敲薄，放进叫「砧窝」的木模里换小锤收形，敲成两个扁半球；一个留孔，焊上预制好的带螺纹「罗口」，两半合口焊严，再焊拎环，打磨抛光。整只壶壁约三毫米厚，锤点密的地方敲出「蜂巢」似的凹花。也有作坊改用浇模、冲压，工序短了，焊口那步还得手上来——铜受过热就变硬，补焊的火要比新做时更旺，一气呵成不能有气孔；有肉眼看不见的气孔，用上三四年就渗水。</p><p>做这行的人少了。苏州山塘街的徐春良，三十多年前在乡下看一位手艺人修汤婆子，天天蹲在旁边偷艺，后来修也修、做也做，一个冬天最多一天修过一百多只；上海百年铜器铺「王大隆」创于清嘉庆年间的 1798 年，老师傅郑洪金打紫铜近三十年，一只蜂巢紫铜汤婆子要做近一个月。分辨好坏看三处：表面细不细，有没有砂眼黑点；拿在手里沉不沉，同样大小越压手铜越厚；再试口，拧紧倒过来晃，不渗水。老师傅验漏更干脆，往壶里打气按进水里，一两分钟里冒一个泡都算废品。</p></div>
+        <div class="tfacts"><div class="tfl"><div class="tfl-lab">小 资 料</div><span class="tf"><b>名字由来</b>汤指热水，婆子指伴人入睡</span><span class="tf"><b>最早记载</b>宋已有之，苏轼送煖脚铜缶</span><span class="tf"><b>用料</b>黄铜、白铜、紫铜、锡</span><span class="tf"><b>手工工量</b>一只锤击 3 万至 5 万次</span><span class="tf"><b>验漏</b>打气入水，1–2 分钟不冒泡</span></div></div><a class="tmore" href="https://www.th.gov.tw/Epaper_Content/237/9228/" target="_blank" rel="noopener">来源 ↗</a>
+      </article>
+    </section>
+    <section class="panel" data-id="today">
+      <div class="group">
+        <div class="gname">节日</div>
+        <div class="item">
+          <h3>爱尔兰宪法日</h3>
+          <p>维基百科 12 月 29 日条目「节假日和习俗」列出：爱尔兰的宪法日。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="54">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>蒙古国独立日</h3>
+          <p>维基百科 12 月 29 日条目「节假日和习俗」列出：蒙古国的独立日。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="55">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>美国宽扎节第四天</h3>
+          <p>维基百科 12 月 29 日条目「节假日和习俗」列出：美国的宽扎节第四天。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="56">分享</button></div>
+        </div>
+      </div>
+      <div class="group">
+        <div class="gname">历史事件</div>
+        <div class="item">
+          <h3>1170年</h3>
+          <p>英格兰天主教坎特伯里总教区总主教贝克特，在坎特伯雷大教堂被国王亨利二世派出的 4 位骑士刺杀身亡。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="57">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>1845年</h3>
+          <p>美国依照此前通过的《德克萨斯并吞案》，将德克萨斯共和国并入联邦，成为第 28 个州德克萨斯州。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="58">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>1890年</h3>
+          <p>美国政府下令第七骑兵团在伤膝河对苏族拉科塔族展开屠杀，拉科塔族 290 人死亡、50 人受伤，美军 31 死 33 伤。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="59">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>1911年</h3>
+          <p>中华民国临时大总统选举，孙中山以 16 票当选临时大总统，黎元洪以 17 票当选临时副总统。孙中山次年 1 月 1 日在南京就职。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="60">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>1928年</h3>
+          <p>皇姑屯事件发生后，中国东北奉系军阀张学良宣布改换旗帜，接受国民政府管辖。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="61">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>1938年</h3>
+          <p>汪精卫发表艳电，公开投日。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="62">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>1968年</h3>
+          <p>南京长江大桥正式建成通车。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="63">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>1975年</h3>
+          <p>考古学家在中国湖北省云梦县城关秦代官吏喜的墓中，出土秦代竹简文献云梦睡虎地秦简。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="64">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>1989年</h3>
+          <p>日经平均指数盘中达到历史最高 38,957.44 点，随后开始下跌，日本泡沫经济逐渐破裂。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="65">分享</button></div>
+        </div>
+        <div class="item">
+          <h3>2024年</h3>
+          <p>济州航空一架波音 737-800 客机在全罗南道务安国际机场降落时冲出跑道撞墙起火，179 人死亡、2 人受伤。</p>
+          <div class="irow">
+          <a class="more" href="https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5" target="_blank" rel="noopener">原文 ↗</a><button class="save" type="button">存</button>
+          <button class="share" type="button" data-si="66">分享</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" data-id="reading">
+      <article class="reading">
+        <h2 class="rtitle">岁晚节物</h2>
+        <div class="rby">周密 · 宋末元初</div>
+                <div class="ttsw">
+        <div class="tts" data-st="idle" data-tts="0">
+          <button class="tbtn tplay" type="button" aria-label="播放"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4.6 2.6v10.8L13.4 8z"/></svg></button>
+          <div class="tbar"><div class="track"></div><div class="tfill"></div><div class="knot"></div></div>
+          <span class="ttime">0:00 / 0:00</span>
+          <button class="tbtn tredo" type="button" aria-label="重新生成" disabled><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.2 8A5.2 5.2 0 1 1 11.5 4"/><path d="M13.3 2.2v3h-3"/></svg></button>
+          <button class="tbtn tdl" type="button" aria-label="下载语音"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.6v8"/><path d="M4.9 7.7 8 10.8l3.1-3.1"/><path d="M3.2 13h9.6"/></svg></button>
+        </div>
+        <p class="tthint">AI 语音也会读错字音，不要完全听 AI 的</p>
+        </div>
+        <div class="rwhy"><p><b>为什么是这篇</b>年只剩两天。周密这段记临安岁末，从十月街上开卖新历，一路写到腊八粥、交年祭灶、除夕守岁，全是买卖和吃喝，没有一句感慨。年味被说滑了，这里是一笔一笔的账。</p><p><b>读后</b>最看重「聒厅」二字：爆竹吵到天亮，周密不写喜庆，只甩一个嫌吵的说法，写故都也不叹亡国。毛病在结尾——硬抄一整首《一枝春》，跟前面的年货清单不是一路声口，像舍不得扔的文献。</p></div>
+        <div class="rbody"><p>腊日赐宰执、亲王、三衙从官、内侍省官并外阃、前宰执等腊药，系和剂局造进及御药院特旨制造银合，各一百两以至五十两、三十两各有差。伏日赐暑药亦同。</p><p>都下自十月以来，朝天门内外竞售锦装、新历、诸般大小门神、桃符、钟馗、狻猊、虎头，及金彩缕花、春贴幡胜之类，为市甚盛。八日，则寺院及人家用胡桃、松子、乳蕈、柿栗之类作粥，谓之「腊八粥」。医家亦多合药剂，侑以虎头丹、八神、屠苏，贮以绛囊，馈遗大家，谓之「腊药」。至于馈岁盘合、酒担羊腔，充斥道路。</p><p>二十四日，谓之「交年」，祀灶用花饧米饵，及烧替代及作糖豆粥，谓之「口数」。市井迎傩，以锣鼓遍至人家乞求利市。至除夕，则比屋以五色纸钱酒果，以迎送六神于门。至夜贲烛糁盆，红映霄汉，爆竹鼓吹之声，喧阗彻夜，谓之「聒厅」。小儿女终夕博戏不寐，谓之「守岁」。又明灯床下，谓之「照虚耗」。及贴天行贴儿财门于楣。祀先之礼，则或昏或晓，各有不同。如饮屠苏、百事吉、胶牙饧，烧术卖懵等事，率多东都之遗风焉。</p><p>守岁之词虽多，极难其选，独杨守斋《一枝春》最为近世所称，并书于此云：「爆竹惊春，竞喧阗，夜起千门箫鼓，流苏帐暖，翠鼎缓腾香雾，停杯未举，奈刚要，送年新句，应自赏，歌字清圆，未夸上林莺语。从他岁穷日暮，纵闲愁怎减，刘郎风度，屠苏办了，迤逦柳忻梅妒，宫壶未晓，早骄马，绣车盈路，还又把，月夕花朝，自今细数。」</p></div>
+        <div class="rtrans"><div class="rlabel">白 话</div><p>腊日这天，朝廷赐给宰执、亲王、三衙从官、内侍省官，以及在外镇守的大臣、前任宰执等腊药。药是和剂局照方配好送进的，或御药院奉特旨另制，装在银盒里，各从一百两到五十两、三十两，按等级有差。三伏天赐暑药也一样。</p><p>京城从十月起，朝天门内外争着卖锦装的历本、新历书、各种大小的门神、桃符、钟馗、狻猊、虎头，还有金彩缕花、春贴、幡胜之类，集市很盛。初八，寺院和人家用胡桃、松子、乳蕈、柿子、栗子之类熬粥，叫「腊八粥」。医生也多配成药，配上虎头丹、八神、屠苏，装进红布袋送人，叫「腊药」。至于送年礼的礼盒、担酒、整只羊，满路都是。</p><p>二十四日叫「交年」，祭灶用花饧和米做的饵饼，又烧「替代」，做糖豆粥，叫「口数」。市井驱傩，敲锣打鼓挨家挨户讨利市钱。到除夕，家家在门口摆五色纸钱和酒果，迎送六神。到夜里点大烛、烧糁盆，红光映到天上，爆竹鼓吹声响到天亮，叫「聒厅」。小孩子整夜赌戏不睡，叫「守岁」。又点灯放进床底，叫「照虚耗」。门楣上贴天行贴儿和财门。祭祖的时辰或傍晚或清早，各不相同。像喝屠苏酒、百事吉、胶牙饧，烧术（烧苍术）、卖懵这些，多半是汴京留下来的旧俗。</p><p>写守岁的词很多，极难挑，只有杨守斋的《一枝春》近年最为人称道，一并录在这里：「爆竹惊动春意，夜里千门箫鼓竞相喧闹，流苏帐里暖，翠鼎上缓缓腾起香雾。杯还没举起，偏偏刚要写送年的新句，该自赏这清圆的歌字，不必夸上林苑的黄莺。任它岁暮日穷，纵有闲愁也减不了刘郎的风度。屠苏喝过了，柳条渐展、梅花含妒，宫中漏壶还没报晓，骏马绣车已挤满道路；还把这月夕花朝，从今天起细细数。」</p></div>
+        <div class="rfoot"><p><b>作者</b>周密（1232—1298），字公谨，号草窗、弁阳老人、四水潜夫，祖籍济南，生于湖州。宋末曾任义乌令，入元不仕。著《武林旧事》《齐东野语》《癸辛杂识》，编词选《绝妙好词》。他写临安旧事，细到一声吆喝，都像怕人忘了。</p><p><b>出处</b>《武林旧事》卷三「岁晚节物」，宋周密撰，记南宋临安腊月至除夕风物。文字据维基文库《武林旧事》卷三本，异文以四库全书本互校。</p></div>
+      </article>
+        <div class="book">
+          <div class="blabel">另 荐 一 本</div>
+          <h3 class="btitle">清嘉录·桐桥倚棹录</h3>
+          <div class="bmeta">顾禄 · 约 28 万字 · 约 8 小时</div>
+          <p class="bintro">顾禄把苏州一年的岁节风俗按日排开，从元旦到除夕二百四十多条，逐条引书考订，像一册清代苏州的年历账。刚读完《武林旧事》的腊月，可拿它对看苏州人怎么过年。</p><a class="bmore" href="https://book.douban.com/subject/3134558/" target="_blank" rel="noopener">书目页 ↗</a>
+        </div>
+    </section>
+      <section class="panel" data-id="search"><div id="searchResults"></div></section>
+      <div class="panel" data-id="saved">
+        <div class="group">
+          <div class="gname">存下来的</div>
+          <div id="savedList"></div>
+        </div>
+      </div>
+  </main>
+
+  <footer>730pm · 每日 19:30 更新 · 给不想被算法喂饭的人</footer>
+</div>
+
+<div class="shwrap" id="shWrap" aria-hidden="true">
+  <div class="shmask" id="shMask"></div>
+  <div class="shbox" role="dialog" aria-modal="true" aria-label="分享">
+    <div class="shhead"><span>分 享</span><button class="x" id="shX" type="button" aria-label="关闭">✕</button></div>
+    <pre class="shtext" id="shText"></pre>
+    <div class="shacts"><button id="shCopy" type="button">复制文字</button></div>
+  </div>
+</div>
+
+<div class="ttsd" id="ttsDlg" aria-hidden="true">
+  <div class="ttsdm" id="ttsDlgMask"></div>
+  <div class="ttsbx" role="dialog" aria-modal="true">
+    <p class="ttst">重新生成？</p>
+    <p class="ttsdsc">要再等一次生成，效果不一定更好。</p>
+    <div class="ttsact"><button id="ttsNo" type="button">取消</button><button id="ttsYes" type="button" class="pri">确定</button></div>
+  </div>
+</div>
+<div class="ttoast" id="ttoast"></div>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="toast" id="toast">已恢复默认</div>
+  <div class="dh"><b>设置</b><span class="dhx"><button class="rst" id="resetBtn" type="button">重置</button><button class="x" id="drawerX" aria-label="关闭">✕</button></span></div>
+  <div class="dbody">
+
+    <section>
+      <div class="cap">字体</div>
+      <button class="sel" id="fontSel"><span id="fontNow">寒蝉圆黑体</span><span class="cv">▾</span></button>
+      <div class="menu" id="fontMenu">
+        <button class="fi on" data-f="chill"><span class="g" style="font-family:'ChillRound'">永</span><span class="nm">寒蝉圆黑体</span><span class="ck">✓</span><span class="tag">内置</span></button>
+        <button class="fi" data-f="jinghua"><span class="g" style="font-family:'JinghuaSong',serif">永</span><span class="nm">京华老宋体</span><span class="ck">✓</span><span class="tag">内置</span></button>
+        <button class="fi" data-f="hei"><span class="g" style="font-family:-apple-system,'PingFang SC',sans-serif">永</span><span class="nm">系统黑体</span><span class="ck">✓</span><span class="tag">系统</span></button>
+        <button class="fi" data-f="song"><span class="g" style="font-family:'Songti SC',serif">永</span><span class="nm">系统宋体</span><span class="ck">✓</span><span class="tag">系统</span></button>
+      </div>
+      <div class="now">当前字体：<em id="fontTxt">寒蝉圆黑体</em></div>
+      <div class="prev" id="prev">ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+1234567890
+
+%+-/:=*#￥_，。？！“”……、：；~（）～
+
+世界之心是以我为中心的。</div>
+    </section>
+
+    <section>
+      <div class="cap"><span>字号</span><span class="r" id="pxNow">15 px</span></div>
+      <div class="sizerow">
+        <button class="pm" id="minus" aria-label="减小">−</button>
+        <input type="range" id="rng" min="12" max="46" step="1" value="15">
+        <button class="pm" id="plus" aria-label="增大">＋</button>
+      </div>
+      <div class="sizes" id="quick">
+        <button class="sz" data-v="13">小<span class="px">13px</span></button>
+        <button class="sz on" data-v="15">标准<span class="px">15px</span></button>
+        <button class="sz" data-v="18">大<span class="px">18px</span></button>
+        <button class="sz" data-v="22">特大<span class="px">22px</span></button>
+      </div>
+    </section>
+
+    <section>
+      <div class="cap"><span>配色</span><span class="r" id="palHint">白天这套</span></div>
+      <div class="choc" id="choc"></div>
+      <div class="detail"><span class="sw2" id="swB"></span><span id="hexB"></span><span class="sw2" id="swA" style="margin-left:5px"></span><span id="hexA"></span></div>
+    </section>
+
+    <section>
+      <div class="row" id="rowNight"><span>夜间模式</span><span class="sw" id="swNight"><i></i></span></div>
+      <div class="row" id="rowAuto"><span>夜间模式跟随系统</span><span class="sw" id="swAuto"><i></i></span></div>
+      <div class="note" id="note">跟着系统走时，上面那个手动开关就不作数了。</div>
+    </section>
+
+    <section id="ttsSec">
+      <div class="cap"><span>朗读</span><span class="r">只存本机</span></div>
+      <div class="row"><span>供应商</span>
+        <select id="ttsMode" class="tsel">
+          <option value="minimax">MiniMax</option>
+          <option value="fish">Fish Audio</option>
+          <option value="volc">火山豆包（要中转）</option>
+          <option value="eleven">ElevenLabs</option>
+        </select>
+      </div>
+      <div class="mrow">
+        <input class="tin" id="ttsModel" type="text" placeholder="模型 ID（留空用默认）" autocomplete="off">
+        <button type="button" class="tmBtn" id="ttsModelBtn" aria-label="选择模型">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5 8 10l3.5-3.5"/></svg>
+        </button>
+        <div class="tmList" id="ttsModelList"></div>
+      </div>
+      <div class="mnow" id="ttsNow"></div>
+      <input class="tin" id="ttsKey" type="password" placeholder="API Key" autocomplete="off">
+      <input class="tin" id="ttsGroup" type="text" placeholder="Group ID（MiniMax 要）" autocomplete="off">
+      <div class="mrow">
+        <input class="tin" id="ttsVoice" type="text" placeholder="音色 ID（也可以粘分享链接）" autocomplete="off">
+        <button type="button" class="tmBtn tTry" id="ttsTry">试</button>
+      </div>
+      <input class="tin" id="ttsProxy" type="text" placeholder="中转地址（可选，填了就走中转）" autocomplete="off">
+      <div class="row"><span>合成语速</span><span class="r" id="ttsSpd">1.00×</span></div>
+      <input type="range" id="ttsSpeed" min="0.6" max="1.6" step="0.05" value="1">
+      <div class="row"><span>播放速度</span><span class="r" id="ttsRt">1.00×</span></div>
+      <input type="range" id="ttsRate" min="0.5" max="2" step="0.05" value="1">
+      <div class="note2">合成语速改了要重新生成才生效；播放速度当场生效，不花钱。</div>
+      <div class="note">Key 只在这台设备的浏览器里，不上传、不同步。清掉浏览器数据就没了。</div>
+    </section>
+
+    <div class="foot">改动即时生效 · 只存在这台设备上</div>
+  </div>
+</aside>
+
+
+<script>
+/* iOS：捏合放大、双击放大，一并按住 */
+(function(){
+  ['gesturestart','gesturechange','gestureend'].forEach(function(t){
+    document.addEventListener(t, function(e){ e.preventDefault(); }, {passive:false});
+  });
+})();
+var TODAY="2026年12月29日", WEEKDAY="星期二", ISSUE="第 069 期", TODAY_ISO="2026-12-29";
+var ALL_TABS=[{"id":"politics","name":"时政"},{"id":"tech","name":"科技"},{"id":"science","name":"科学"},{"id":"ent","name":"娱乐"},{"id":"sport","name":"体育"},{"id":"hot","name":"热搜"},{"id":"game","name":"游戏"},{"id":"food","name":"美食"},{"id":"trivia","name":"冷知识"},{"id":"thing","name":"每日识物"},{"id":"today","name":"那年今日"},{"id":"saved","name":"书报架","fn":true}];
+var ISSUE_ITEMS=[{"tab":"头条","t":"特朗普拒签《出口管制现代化法案》：不签字也不否决，美联社称 1 月 1 日自动生效","d":"美国总统特朗普 12 月 27 日在真实社交发文，称不会签署国会送来的《2026 年出口管制现代化法案》，理由是它「没有必要」，会严重损害美中关系，还会伤及美国农产品出口。他没有动用否决权，而是让法案依宪法默认机制在无签名情况下自动生效，美联社称其将于 1 月 1 日成为法律。该法案 12 月 20 日在参议院一致通过，次日众议院以 331 票赞成、0 票反对通过，核心是收紧先进 AI 芯片对华出口：英伟达 Blackwell 等型号被列入严格限制，商务部须通过位置验证、审计和库存核查追踪芯片去向，并为云端算力出口制定监管规则，同时推动盟友在 150 天内跟进设备管制。特朗普称「几乎所有芯片都是在中国台湾制造的」，中方此前警告若立法程序不停，将采取坚决反制措施。","u":"https://www.ithome.com/1/048/283.htm"},{"tab":"头条","t":"官方预警：我国境内发现针对 AI 开发环境的复合型木马，GPU 被拿来挖矿还偷编程助手凭据","d":"国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室 12 月 28 日发布预警：境内发现针对 Windows 平台 AI 开发环境的木马，伪装成系统服务长期驻留后台，既调用本机 CPU、GPU 算力恶意挖矿，也试图窃取流行 AI 编程助手、即时通信软件和 18 款主流浏览器的登录凭据。该病毒内置 7 款挖矿程序，可挖 30 余种虚拟货币，并通过加密 WebSocket 维持隐蔽通信。官方建议开发终端自查，发现感染先隔离主机并更换可能泄露的凭据。","u":"http://news.china.com.cn/2026-12/28/content_118830107.shtml"},{"tab":"头条","t":"路透：工行、农行、建行拟把 2027 年网络安全预算提高约 10%—15%，应对 AI 辅助攻击","d":"路透社 12 月 28 日援引三名知情人士报道，工商银行、农业银行和建设银行计划把 2027 年网络安全支出提高约 10% 至 15%，用于升级系统、收紧身份验证，并扩大抗量子加密技术试验；其中一家计划提高约 15%，而该行今年增幅不到 5%。另一家全国性股份制银行计划把 AI 相关安全预算提高 50% 以上。知情人士称，本月一起涉第三方软件的攻击事件后，一家大型国有银行可能还要花至少 1000 万元整改。","u":"https://tech.ifeng.com/c/8zEB4HwgDyX"},{"tab":"头条","t":"美国防部将长鑫存储移出「中国军事企业」名单，依据禾赛案判决","d":"美国国防部 12 月 28 日发布公告，将中国最大 DRAM 制造商长鑫存储（CXMT）移出「中国军事企业」名单，并于 12 月 29 日刊登在《联邦公报》。五角大楼称此举是为执行哥伦比亚特区巡回上诉法院 8 月 18 日在禾赛科技诉国防部一案中的裁决，即列名须给予企业申辩机会；同时保留依其他理由重新列名的权利。长鑫存储 2025 年 1 月首次被列入该名单，2026 年 8 月起诉国防部。被移出也不代表出口管制解除，先进设备与 HBM 相关管制仍独立生效。","u":"https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28"},{"tab":"头条","t":"OpenAI 给 Codex Cloud 加上 iPhone、iPad 应用实时预览：手机上写入需求就能边聊边试玩","d":"OpenAI 12 月 28 日宣布，Codex Cloud 新增 iPhone 和 iPad 应用的实时交互预览。用户在 ChatGPT 手机端或桌面端用自然语言说明想做的应用，聊天窗口旁就会出现可操作的预览，可当场试玩、继续提修改要求，不必配置 Xcode，也不用让 Mac 保持开机。该功能面向有 Codex Cloud 权限的 Plus、Pro 和 Business 用户，暂不支持 Android 和 Apple Watch；要装到真机或上架，最终仍需 Mac 和 Xcode 编译签名。","u":"https://www.ithome.com/1/048/818.htm"},{"tab":"头条","t":"蚂蚁灵波完成 60 亿元 A 轮融资，蚂蚁集团继续跟投，押具身智能「通用大脑」","d":"12 月 29 日，蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成 60 亿元 A 轮融资，20 余家产业与财务投资机构参投，包括中国电信人工智能基金、汇川产投、蓝思科技、深创投、君联资本、北京机器人基金等，蚂蚁集团继续参投。本轮资金主要用于具身原生基础模型研发和商业化落地；公司称已与钛虎、乐聚等机器人本体厂商及系统集成商合作，在工业上下料、线束整理、物流包裹分拣和生活服务等场景落地。蚂蚁灵波成立于 2024 年 12 月。","u":"https://thepaper.cn/newsDetail_forward_34806506"},{"tab":"时政","t":"古巴宣布与美国断交，安理会应中俄要求召开紧急会议","d":"美国 12 月 28 日凌晨打击古巴哈瓦那军事设施后，古巴外长罗德里格斯当天宣布与美国断绝外交关系，要求美外交人员立即撤离，称袭击发生在人口稠密地区、约 6000 人受威胁，并否认双方进行过任何谈判。古巴国家主席迪亚斯-卡内尔谴责美方「卑鄙的军事袭击」。特朗普称行动目标已达成，但「并不是结束」，警告古巴若报复将遭「毁灭性」打击。联合国秘书长古特雷斯谴责袭击违反国际法；安理会定于美东时间 29 日 10 时应中俄要求举行紧急会议。","u":"https://www.xinhuanet.com/20261229/23c00dda2eb44ff8b84d92345f4a03bf/c.html"},{"tab":"时政","t":"泽连斯基：俄军准备约 70 枚导弹，拟在第二轮节日停火前再袭乌克兰","d":"乌克兰总统泽连斯基 12 月 28 日晚表示，情报部门汇报称俄军正准备在第二阶段新年停火生效前发动新一轮大规模打击，可能动用约 70 枚各型导弹，主要目标是能源设施、关键基础设施和供水系统。他称俄方意图与破坏圣诞节停火时一样，是要破坏第二轮停火的信誉，并已指示外交和国防团队向美欧伙伴预警。泽连斯基同时称防空拦截弹交付受阻，尤其是一大批已获批准、此前已承诺的 NASAMS 导弹至今没有交付。据乌方公布的时间表，第二阶段停火为 12 月 30 日 23 时 01 分至 1 月 1 日 23 时 01 分。","u":"https://ua4.news/zh/news/2026/12/zelensky-russia-preparing-massive-strike-70-missiles"},{"tab":"时政","t":"伊朗：美国不先解除制裁和海上封锁就不谈，美方密信未获回应","d":"伊朗外交部发言人巴加埃 12 月 28 日表示，除非美国解除全部制裁、结束对伊朗的海上封锁并停止各条战线战事，否则伊朗不会与美国谈判；他批评美方提出直接对话却把制裁和封锁排除在议题外，「这根本不是外交」。此前 Axios 披露，美国副总统万斯和财政部长贝森特本月初联名致信伊朗，提议数日内启动直接谈判，信中明确不会在谈判前放松制裁或封锁，伊朗方面没有回应。伊朗安全官员称，若美方满足包括解冻资产、赔偿损失在内的七项条件，伊方愿谈并重开霍尔木兹海峡。","u":"https://www.zaobao.com.sg/news/world/story20261228-10215140"},{"tab":"时政","t":"哈西娜试图从印度回国被拦，孟加拉国冲突至少 7 死、60 余人伤","d":"12 月 28 日，孟加拉国前总理哈西娜从印度一侧抵达印孟边境贝纳波尔口岸，试图经陆路回国，因被孟方吊销护照、无有效证件遭拒入境，孟当局称若强行入境将立即逮捕并执行缺席判处的死刑。她的支持者当天在戈巴尔甘杰等地与警方、对立派系爆发冲突，警方和医院方面称至少 7 人死亡、60 多人受伤；达卡的人民联盟办公室也遇袭。哈西娜 2024 年因镇压学生抗议引发大规模起义后流亡印度，其人民联盟已被边缘化。","u":"https://www.zaobao.com.sg/news/world/story20261228-10213674"},{"tab":"时政","t":"以色列国防军新设「机器人」军种，计划 2028 年底前采购约 100 万架无人机","d":"以色列国防军 12 月 28 日宣布，将负责跨境作战的原纵深司令部改组为「机器人、自主与纵深」军种，简称「机器人」军种，成为继陆军、空军和海军之后的第四个军种，由原纵深司令部司令丹·戈德富斯少将任司令。据以色列时报报道，新军种将负责研发和采购各军种的机器人系统并推动整合；以军已定下目标，计划在 2028 年底前采购约 100 万架无人机、1 万台地面机器人和 1000 艘自主无人舰艇。","u":"https://sputniknews.cn/20261229/1074873496.html"},{"tab":"科技","t":"Sand.ai 开源 MAGI-2：总参 4820 亿、每 token 激活约 270 亿，直接出 540p/720p 有声视频","d":"12 月 29 日，三呆科技（Sand.ai）宣布向全球开发者开放视频生成模型 MAGI-2 的基础模型权重和推理代码。模型为原生音画生成模型，自研 MagiMoE 混合专家架构，总参数 4820 亿、每 token 激活约 270 亿，预训练数据 4 万亿 token，11 月 25 日发布。开源版采用全注意力机制，支持文生视频、首帧图生视频，以及以图片、视频、音频为参考生成，16 步采样直接输出 540p 或 720p、25 或 12.5 fps 的有声视频，不单独做超分和插帧。bf16 权重 41 个分片约 965 GB，官方参考配置要 8 张约 240 GB 显存 GPU；推理代码用纯 PyTorch 和 FlashAttention。许可为 MAGI Model Community License，商用需另获书面许可。开源首日 vLLM、SGLang、华为昇腾、沐曦、摩尔线程、海光信息、智源、硅基流动等社区和厂商表态适配。","u":"https://m.ithome.com/html/1048891.htm"},{"tab":"科技","t":"智平方开源类脑具身模型 AlphaBrain 2.0：整体错误率降 40%，称 RoboDojo 成功率是英伟达 GR00T N1.7 的 36 倍","d":"12 月 29 日，智平方（AI² Robotics）发布新一代类脑架构具身大模型 AlphaBrain 2.0 的技术报告并同步开源。官方称相较上一代整体错误率下降 40%，在 RoboDojo 和 RoboTwin 2.0 两个榜单刷新同类模型纪录；RoboDojo 仿真评测中平均成功率是英伟达 GR00T N1.7 的 36 倍。该模型既能与 GPT 等通用大模型协同，也能脱离外部大模型独立作业。今年上半年智平方推出的 NeuroVLA 同走类脑路线，把人脑「皮层—小脑—脊髓」协同机制引入机器人控制，实验称运动抖动降低 75% 以上、碰撞后 20 毫秒内完成反射响应。","u":"https://www.jiemian.com/article/15500292.html"},{"tab":"科技","t":"蚂蚁数科开源 DT-OCR-1.0：0.8B 文档解析模型，OmniDocBench v1.6 综合分 97.83 排第一","d":"12 月 28 日，蚂蚁数科把文档解析模型 DT-OCR-1.0 的权重发到 Hugging Face，代码同步开放在 GitHub，均为 Apache 2.0 协议。模型由通义千问 3.5 微调而来，参数 0.8B；配合版面分析模型 PP-DocLayoutV4 做两阶段解析，先定位文本、表格、公式区域，再逐块识别，按阅读顺序输出 Markdown（公式转 LaTeX、表格用 HTML 保留结构）。团队公布在 1651 页的 OmniDocBench v1.6 上综合分 97.83、排名第一（公式 CDM 98.90、表格 TEDS 97.11），Real5-OmniDocBench 上 94.07；单张 A800、并发 160 时吞吐每秒 4.09 页。模型只做中英文，模型卡提示可能漏识别字符或排错阅读顺序。","u":"https://github.com/ant-research/DT-OCR"},{"tab":"科技","t":"华为 nova 17 四款配色揭晓、今天 12:08 开启预订：定档 2027 年 1 月 5 日 14:30","d":"12 月 29 日上午，华为终端官微放出 nova 17 四款配色预热视频，宣传语「肆意出彩」，四款为幻彩蓝、幻彩粉、幻彩白、幻夜黑。新机中午 12:08 在华为商城开启预订，页面显示暂时只有 12GB+256GB、12GB+512GB 两档，价格与详细参数未公布；发布会定在 2027 年 1 月 5 日 14:30。系列共三款：nova 17、nova 17 超能版和阔直板 nova 17 View，标准版和超能版爆料搭载麒麟 9010S，View 疑首发麒麟 9015S，已在 12 月 24 日 12:08 开始预订。数码闲聊站爆料 View 为 7000mAh+66W 有线+50W 无线、2 亿像素红枫三摄、5000 万 3.7 倍潜望长焦、6.68mm/199g，属爆料未获官方确认。","u":"https://m.ithome.com/html/1048848.htm"},{"tab":"科技","t":"魅族 AI 小方块定档 1 月 6 日：3000 万定制 4 英寸柔性 AMOLED 方屏，120Hz 多档高刷","d":"12 月 29 日，魅族公布 AI 小方块屏幕规格：斥资 3000 万元独家定制一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。新机已开启预约，定档 2027 年 1 月 6 日 14:30 发布，官方定位「手机之外的第二随身设备」：正面 4 英寸四边等宽小方屏，背面 Unibody 一体式设计，整机重 99g，正面左上角有挖孔摄像头。概念机曾在 9 月 2 日腾讯 WorkBuddy 生态发布会上亮相，博主爆料或搭载紫光展锐 T8200。","u":"https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfuexn9914235.shtml"},{"tab":"科技","t":"摩托罗拉预热宽折叠 Razr Flex 27：折叠尺寸 110.8×76.25×12.59mm，1 月 6 日 CES 亮相","d":"12 月 29 日，摩托罗拉日本 X 账号放出预热海报，用一颗标着「世界一」品种的巨型苹果（三围 120×126×125mm）对比即将推出的宽折叠 Razr Flex 27，被外媒解读为暗讽苹果折叠屏 iPhone Duo。官方首次确认折叠状态尺寸：Razr Flex 27 为 110.8×76.25×12.59mm，iPhone Duo 为 117.8×84.1×11.3mm，前者投影面积小约 14.7%，但厚约 1.29mm。机型将于 1 月 6 日 CES 期间亮相，爆料称配 6.92 英寸 165Hz 内屏、4.97 英寸外屏、骁龙 8 系列、5000mAh 电池并支持无线充电与手写笔，影像为 5000 万主摄加 5000 万超广角，参数待发布确认。","u":"https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkftyrs5733570.shtml"},{"tab":"科学","t":"《自然》：40 个数据集、2175 名成年人，前额叶活动预测不了谁更能调节情绪","d":"国际 NIDER 联盟汇总 32 个研究组、40 套 fMRI 数据集、2175 名成年人，样本量约为此前同类工作的 20 倍，论文发表于《自然》。团队比对三种常用指标：日常使用认知重评的问卷、实验任务里自评的负面情绪下降、杏仁核活动下降——三者彼此重合很少，没有出现「前额叶越活跃、调节越好」的关联，唯一显著的配对关系是任务自评与杏仁核下降，相关也只有 r=0.08。逐试次的任务自评里 92% 至 93% 的方差在个体之内。作者结论是：不该用某个脑区活跃度推断一个人的情绪调节能力，也不该把调节困难解释成「前额叶控制不足」；样本只含健康成年人，未评估心理治疗效果。","u":"https://www.nature.com/articles/s41586-026-11203-1"},{"tab":"科学","t":"《自然》：片上无调制稳频激光器，封装后线宽只有约 160 赫兹","d":"12 月 23 日在线发表于《自然》的研究把超稳激光器连同参考腔集成到一块芯片上：激光器与稳频部件用氮化硅制作，采用不需要调制器的稳频架构，省掉原来摆满一桌的反射镜和滤波器。封装后的器件把光的展宽压在约 160 赫兹，对光来说极窄；作者称另一款用同一设计的激光器表现更好。超稳激光是光钟、量子实验和部分传感器的心脏，集成化后有望让精密时钟和传感器离开实验室，做成便携、可量产的产品。","u":"https://www.nature.com/articles/s41586-026-11487-3"},{"tab":"科学","t":"《科学》：细菌的 CRISPR 自毁开关——Csx29 切开 CahL，碎片在膜上凿出 20 纳米 Craspore 孔道","d":"《科学》12 月刊出的研究补上了 III-E 型 CRISPR 识别之后怎么执行防御的一环：病毒 RNA 被识别后，Cas7-11 复合体里的 Csx29 蛋白酶精准切开一种原本无害的溶血素样蛋白 CahL；碎片并不散架，冷冻电镜显示 18 至 21 个 CahL 片段聚成环状结构嵌入细胞膜，形成直径约 20 纳米的孔道，团队命名为 Craspore。孔道让被感染的细菌直接死亡，从而减少噬菌体扩散；实验在重构的细菌体系里完成，不是人体。团队还称这条 DbCas7-11:Csx29-CahL 通路可被编程去击杀特定目标。","u":"https://www.science.org/doi/10.1126/science.aej0732"},{"tab":"科学","t":"《自然》：光镊里的氟化钙分子挤出自旋压缩态，测量精度提升最多 2.2 分贝","d":"《自然》刊出的研究把氟化钙分子排在激光陷阱阵列里，靠分子之间天然的电阻抗吸引与排斥把它们连起来，造出分子的自旋压缩态——共享的不确定度被压低，因此比同数量各自独立的粒子测得更准。压缩把测量精度最多提升 2.2 分贝，随后团队把分子转入更安静的状态，这一优势最长维持约十分之一秒。作者称这是重要一步，还不是成品传感器；分子对电场和可能存在的新物理响应强，适合做场传感与基础物理检验。","u":"https://www.nature.com/articles/s41586-026-11481-9"},{"tab":"娱乐","t":"《王牌对王牌10》官宣阵容并定档元旦：关晓彤、宋亚轩、岳云鹏、沙溢、林一、沈涛","d":"12 月 29 日，浙江卫视《王牌对王牌》第十季官宣阵容：关晓彤、时代少年团宋亚轩、岳云鹏、沙溢、林一、沈涛。节目 1 月 1 日起每周五 20:20 在浙江卫视播出，20:50 Z 视介同步上线。官方当天依次放出概念海报、集体主视觉和单人海报，主打十周年；关晓彤与节目合作已六年，宋亚轩从「王牌师弟」做到家族主海报 C 位。","u":"https://www.sina.cn/news/detail/5381408081577205.html"},{"tab":"娱乐","t":"东方卫视跨年全阵容 12 月 29 日公布：肖战压轴官宣加盟，杨紫、龚俊、白敬亭等在列","d":"12 月 29 日，东方卫视公布《梦圆东方·2027 东方卫视跨年盛典》全阵容：肖战、杨紫、宋雨琦、刘雨昕、田曦薇、白敬亭、何与、龚俊、陈伟霆、吴克群、王玉雯、于适、张新成、阿云嘎等。肖战是最后一位官宣的嘉宾（东方卫视称连续 2 年压轴官宣），他 12 月 29 日发文确认 12 月 31 日 19:30 见。杨紫在 12 月 28 日第三波阵容里确认加盟，同批还有于适、王玉雯、吴克群、魏翔、熊梓淇。各人表演曲目尚未公布。","u":"https://www.sina.cn/news/detail/5381463417815792.html"},{"tab":"娱乐","t":"《士兵荣耀》今日腾讯视频开播：张彤执导，陈永胜、李昀锐演新型合成战斗群","d":"军旅剧《士兵荣耀》12 月 29 日起在腾讯视频全网独播，极光 TV 同步上线。张彤执导，陈永胜、李昀锐、周放、黄雯雯领衔主演，冯满、张宇、李泽、周政杰、周觜朝、鹿骐、虞祎杰特别出演；腾讯视频、启玲传媒、东部时代、宁波文旅会展集团、开场影业、乐呈影业出品。剧集以一支新型合成战斗群的组建与成长为切口，写军改一线不同兵种从互相磨合到深度融合。","u":"https://www.thepaper.cn/newsDetail_forward_34777654"},{"tab":"娱乐","t":"《女子推理社3》今日起正片每周二、周三双更：戚薇、陈昊宇、李雪琴、田曦薇、张艺凡常驻","d":"芒果 TV《女子推理社3》12 月 22 日中午 12:00 先上「案件引入」，23 日放「开播见面礼」，12 月 29 日起正片每周二、周三中午 12:00 双更。常驻五人组为戚薇、陈昊宇、李雪琴、田曦薇、张艺凡，组合名「好好好推理社」，陈昊宇是本季唯一新加入的常驻；本季故事搬进「斯安·30000 天社区」。","u":"https://k.sina.com.cn/article_7879923021_1d5ae154d06801ruzy.html"},{"tab":"娱乐","t":"单独查了陶昕然：今天没有新剧新综艺官宣，待播仍是《瓦猫》《绿水青山红日子》","d":"今天没查到陶昕然的新剧定档或新综艺官宣。她在 12 月 1 日于云南石屏开机的 18 集电视剧《瓦猫》里特别出演——该剧改编自葛亮同名小说，倪妮、窦骁领衔，赖声川任艺术总监，尚未定档；另有待播剧《绿水青山红日子》。最近已播的是 7 月 11 日的网络剧《雀骨》（饰何太后），以及 4 月 3 日开播、她在二公被淘汰的《乘风2026》。","u":"https://zh.wikipedia.org/zh-hans/%E9%99%B6%E6%98%95%E7%84%B6"},{"tab":"娱乐","t":"单独查了刘琳：今天没有新剧新综艺官宣，昨天刚在苏州开机的电影《规则弄》里演亡母","d":"今天没查到刘琳的新剧定档或新综艺官宣。最近的新活是 12 月 28 日在苏州相城高铁新城开机的电影《规则弄》：徐艺真饰脱口秀演员戴梦琳，回老宅接受催眠寻找被封存十五年的记忆，困进怪谈空间后遇见亡母方秀丽（刘琳饰）与成年模样的弟弟，追查母亲死亡真相；制片人林麟、导演汪涛，苏州恒如影业等出品。她还有待播剧《峨眉》（特别出演，计划在优酷播出）、《她们的秘密》，以及 9 月 3 日开播的《生逢其时》。","u":"https://feng.ifeng.com/c/8zELR5FJyPE"},{"tab":"娱乐","t":"赵震雄《第二个信号》最终回 7.4% 创自身最高收官，仍不及第一季 12.5%","d":"尼尔森韩国 12 月 29 日数据：28 日播出的 tvN 月火剧《第二个信号》第 8 集（最终回）全国付费家庭收视 7.4%，比第 7 集的 5.0% 涨 2.4 个百分点，创自身最高，但比 2016 年第一季最终回的 12.5% 低 5.1 个百分点。最终回里车秀贤（金惠秀）、朴海英（李帝勋）、李在汉（赵震雄）联手扳倒李教信（赵宇镇），裴金株（安宰弘）以极端选择留下关键证据，三人重逢并预告重组长期未结案专案组。该剧原为 tvN 开台 20 周年企划，因赵震雄 2025 年 12 月被曝高中时期少年犯前科、本人宣布退圈而无限期推迟，最终保留其戏份于 12 月 7 日首播，是他退圈前的最后一部作品。","u":"https://www.newsis.com/view/NISX20261229_0003927121"},{"tab":"娱乐","t":"2026 SBS 演艺大赏 30 日直播：Rescene、BESTIE 上祝贺舞台，宋智孝与金度贤颁奖重聚","d":"SBS 12 月 29 日公布 12 月 30 日晚 8:50 直播的 2026 SBS 演艺大赏阵容：女团 Rescene 与 BESTIE 登祝贺舞台。Rescene 今年靠「巨济呀呼」流行语带火 2024 年发行的《Love Attack》，逆行进音源榜并拿到音乐节目一位，将翻唱 KARA 的《Pretty Girl》；BESTIE 凭 2013 年《恋爱条件》13 年后逆转，是三大台年末演艺大赏中唯一登台的组合。《我们的抒情歌谣2》郑承焕与冠军金素妍带来二重唱，前六名全部出演，项目组合阿门塔乐队表演。颁奖嘉宾有《100 日的谎言》宋智孝与金度贤重聚，以及徐仁英、金元勋、崔美娜秀、美浓吉彩香等。","u":"https://www.starnewskorea.com/zh/broadcast-show/2026/12/29/2026122913573972469"},{"tab":"娱乐","t":"TOURS 智勋确诊甲型流感，缺席 MBC 歌谣大祭典预录","d":"Pledis 娱乐 12 月 29 日在 Weverse 公告：男团 TOURS 成员智勋近日因高烧伴感冒症状就医，确诊甲型流感，医嘱需要充分休息，因此缺席当天在日山 MBC Dream Center 的 2026 MBC 歌谣大祭典预录；之后年底行程是否参加要看恢复情况。除智勋外的 TOURS 成员按原计划出演 12 月 31 日晚 8:50 直播的歌谣大祭典。","u":"https://zh.edaily.co.kr/news/eda202612295366/"},{"tab":"娱乐","t":"Netflix《黑白厨师》第三季 1 月 5 日首公开，安成宰、白钟元同台现场照放出","d":"Netflix 韩国 12 月 29 日在社交平台放出《黑白厨师：烹饪阶级战争》第三季拍摄现场照，宣布 2027 年 1 月 5 日首次公开；照片里安成宰与白钟元西装同台看着参赛者。两人此前都卷入争议：安成宰 4 月承认对自己名下餐厅换酒质疑回应不当并道歉；白钟元在去年 TheBorn Korea 产地标示、食品卫生法违规等质疑接连出现后暂停节目活动一段时间。","u":"https://www.fnnews.com/news/202612291801197420"},{"tab":"体育","t":"元老英国公开赛决赛：佩里7比5力克奥沙利文，二连冠","d":"当地时间12月28日晚，2026年元老斯诺克英国公开赛在德比Vaillant Live结束决赛，卫冕冠军乔·佩里7比5战胜奥沙利文，连续第二年夺冠，拿到1.7万英镑冠军奖金。奥沙利文第8局打出单杆109分，双方一路战至5比5；第11局佩里单杆83分拿到赛点，第12局顶住压力锁定胜局。佩里此前对奥沙利文2胜18负，今年世界元老锦标赛决赛还以4比10输给过对手；本届半决赛他4比2淘汰吉米·怀特，奥沙利文4比2胜马克·戴维斯。","u":"https://www.wpbsa.com/perry-stuns-osullivan-to-retain-british-seniors-snooker-open-title"},{"tab":"体育","t":"雷挺婕11轮9分夺女子快棋世界冠军","d":"当地时间12月28日，2026国际棋联快棋和超快棋世锦赛在土耳其结束女子快棋赛：中国棋手雷挺婕在第9至11轮接连战胜小穆兹丘克、扎格尼泽和领头羊拉诺，11轮8胜2和1负积9分夺冠，成为继居文君、谭中怡之后又一位拿到女子快棋世界冠军的中国棋手。","u":"http://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml"},{"tab":"体育","t":"芳庄杯象棋国际名手赛：孟繁睿、尹昇、程宇东包揽前三","d":"12月28日，第八届芳庄杯象棋国际名手赛在越南岘港落幕，中国棋手包揽冠亚季军：孟繁睿决赛加赛超快棋战胜尹昇夺冠，尹昇亚军；程宇东在季军战加赛超快棋击败越南棋手武国达。半决赛尹昇淘汰武国达、孟繁睿战胜程宇东。本届赛事恰逢芳庄杯创办20周年，中国象棋协会共派3名棋手参赛，预赛阶段就锁定前三。","u":"https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30270987/content.html"},{"tab":"热搜","t":"微博热搜：网传南大碎尸案告破，南京警方回应仍在盯办","d":"12月29日，“南大碎尸案”登上微博热搜，有网友称案件告破、一名91岁扬州男子被捕。当天下午，南京市公安局鼓楼分局华侨路派出所回应媒体称以官方通报为准、不信谣不传谣；南京警方另称该案仍在持续盯办中。被害人家属委托的代理律师对媒体表示“疑凶落网”一说不实，案件仍在侦办。","u":"https://weibo.com/a/hot/937a3aed757d5153_0.html?type=grab"},{"tab":"热搜","t":"微博热搜：谭秦东去世，鸿茅药酒多平台紧急下架商品链接","d":"12月29日，鸿茅药酒事件当事人谭秦东的妻子刘璇发讣告：谭秦东12月28日凌晨1点30分突发心脏骤停，抢救8小时后于当日上午9点去世，终年47岁；12月上旬他因心衰引发多器官衰竭在ICU治疗半个多月。消息发出后不久，鸿茅多个线上官方店铺陆续下架商品链接：抖音官方旗舰店原有4个链接在16时30分左右清空，淘宝、京东链接显示无货无法下单；淘宝客服称“暂时没有货”，对是否与谭秦东去世有关“不做相关讨论”。","u":"https://finance.eastmoney.com/a/202612293966882984.html"},{"tab":"热搜","t":"微博热搜：2027总台春晚分会场官宣，太原、南昌、广州、敦煌入选","d":"12月29日15时，中央广播电视总台《2027年春节联欢晚会》举办分会场发布活动，宣布山西太原、江西南昌、广东广州、甘肃敦煌四地将与北京主会场联动。发布会上四地分别带来融合节目《晋韵流芳》、情景歌舞《滚烫的敬意》、舞蹈《腾跃》和《舞动敦煌》。2027年为羊年，春晚将继续坚持“欢乐吉祥、喜气洋洋”的主基调。","u":"https://news.cctv.com/2026/12/29/ARTIcUwK8DA4x7iUcGF7ZWDX261229.shtml"},{"tab":"热搜","t":"X全球趋势：設営完了上午登顶，傍晚东京大赏典等日本赛马词条包揽前四","d":"X全球趋势12月29日逐时榜：北京时间8点前三为古巴、特朗普、設営完了，10点設営完了登顶（#C109 同榜），11点至14点《高达SEED FREEDOM》相关词条占据前排（#SEEDFREEDOM 一度第一，アスラン 一度第二）；18点最新一批，日本赛马词条包揽前四——フォーエバーヤング、フィンガー、エバヤン、東京大賞典。第72回东京大赏典当天在大井赛马场举行，3岁马フィンガー夺冠，头号热门フォーエバーヤング只列第四。NFL的Giants、Nabers以及#WWERaw 白天也在榜。","u":"https://silklinedata.com/twitter-trends/2026-12-29"},{"tab":"游戏","t":"Steam冬促12月29日史低单：人类一败涂地17.4元、Biped 5.8元","d":"12月29日，Steam 2026冬季特卖（至2027年1月5日凌晨2点）的每日史低清单更新：本期12款均持平各自Steam历史最低，包括《人类一败涂地》-70% 17.4元、《超级鸡马》-65% 19.25元、《绝地潜兵》一代 -80% 13.6元、《知只大冒险 Biped》-90% 5.8元、《叛乱：沙漠风暴》-80% 25.8元、《地痞街区》-80% 15.2元、《指环王：重返墨瑞亚》-67% 35.64元、《Stray》-50% 49元、《人中之龙8》-80% 59.6元、《歧路旅人》-70% 59.4元、《开拓者：正义之怒》-80% 15元、《暴雨》-95% 3.4元。","u":"https://squadtonight.com/posts/deals-2026-12-29"},{"tab":"游戏","t":"《全民突击》今天11点停服，腾讯首款3D枪战手游运营超11年","d":"12月29日上午11点，腾讯首款3D枪战手游《全民突击》正式关闭中国大陆服务器，运营超11年，距上线12周年只差约10天。游戏由光子工作室打造，2015年1月上线；停运公告称原因是业务调整，账号数据与角色资料将按相关规定删除，补偿活动也在今天11点结束。官网、论坛及专属客服将于2027年1月5日关闭。","u":"https://finance.sina.com.cn/wm/2026-12-29/doc-inkfuexq5717817.shtml"},{"tab":"游戏","t":"《王者荣耀》S46赛季「八方大吉」今天开启，新英雄伏鹤免费拿","d":"12月29日，《王者荣耀》正式服更新S46赛季「八方大吉」版本，新英雄伏鹤上线，可通过活动免费获取；其技能融入八卦与四象元素，大招布阵困敌并召唤符剑攻击。新赛季同步推出可叠加鹤印选择进化方向的赛季装备「天衡剑」，主宰、暴君与补血花等峡谷机制调整，《喜羊羊与灰太狼》联动战令上线。","u":"https://news.17173.com/content/12292026/091917758.shtml"},{"tab":"美食","t":"今天没抓到新公告，官博停在 12 月 28 日两条","d":"古茗官方微博今天没发新的上新或活动，最新还是 12 月 28 日的两条：11:00 的「苦尽柑来」转发抽 10 位送免单券，12:00 的 1 月节气物语冰箱贴「雪霁初晴」预告，1 月 1 日 0 点上线、S2 以上会员限兑一枚。12 月 24 日回归的黑桑莓莓今天是第 6 天。","u":"https://weibo.com/gumingnc"},{"tab":"美食","t":"昨晚官宣 × TOPTOY 西安限定联名，今天没新公告","d":"茶话弄官方微博 12 月 28 日 19:20 发帖：和 TOPTOY 做西安限定联名，联名套餐带年历和潮玩礼遇，到店满门槛可刮刮卡，联名跟着 TOPTOY Box 西安原力场店开业走。今天没抓到新的上新；王者荣耀联名即饮茶活动做到 12 月 31 日，凭 7 日内战绩拿金/银/铜牌 9.9 元一瓶，用联名英雄拿顶级奖牌 15 元两瓶。","u":"https://www.sina.cn/media/7533415663"},{"tab":"美食","t":"华北：北京 apm 店周年庆最后一天，大腩配海胆 20 元、厚切三文鱼 8 元","d":"寿司郎北京 apm 店周年庆收官到 12 月 29 日，今天最后一天：金奢蓝鳍金枪鱼大腩配海胆 20 元、厚切生三文鱼 8 元；炙烧香鹅肝配海胆 20 元已在 25 日结束。到店实付满 150 元可刮卡，奖品有玉米小黑猫毛绒挂件、周年限定徽章和代金券，也是今天收官。","u":"https://weibo.com/2/detail/5378878622666135"},{"tab":"美食","t":"菜单今天没抓到新条目，×海豆第二弹第 4 天","d":"寿司郎×这是海豆中国大陆联名 12 月 18 日开跑。第一弹鱿鱼素面配海胆 28 元、豆之 3 贯盛 32 元，随餐送贴纸或餐垫；12 月 26 日起第二弹加海豆快乐茶（青提茉莉花茶）10 元，带杯套和吸管套。单笔实付每满 100 元送联名立体音乐贺卡 1 张，最多 4 张。今天没抓到新的菜单更新。","u":"https://www.sina.cn/news/detail/5377152772213786.html"},{"tab":"美食","t":"宝可梦联名第 19 天，三档满赠照旧，今天没抓到新菜单","d":"联名做到 2027 年 2 月 10 日。单笔实付满 100 元送酱油碟（伊布、皮卡丘、米立龙随机），满 250 元送硅胶手机支架（第一弹到 1 月 10 日，1 月 11 日起换杯碟套组），满 400 元送精灵球毛毯套组（全国 1 万套）。门槛按券后实付算，不叠加，赠完即止。今天没抓到新的联名菜单条目。","u":"https://www.sina.cn/news/detail/5373821713651256.html"},{"tab":"美食","t":"华北今天没抓到新折扣公告","d":"宝可梦联名全国进行中，上海、北京等 12 城有主题门店；今天没抓到单独的华北特惠、菜单调整或新的代金券公告。","u":"https://www.sina.cn/news/detail/5373853979116446.html"},{"tab":"冷知识","t":"一一七〇年今天，坎特伯雷大教堂晚祷时，四个骑士把大主教砍倒在圣坛前","d":"一一七〇年十二月二十九日傍晚，四个忠于英王亨利二世的骑士闯进坎特伯雷大教堂，在晚祷时分把大主教托马斯·贝克特砍死。此前亨利说过一句要除掉这个「烦人的教士」，史家至今争论的正是这句话的分量。贝克特三年后被教宗追封圣徒，教堂成了朝圣地；亨利二世后来赤脚走到墓前，让僧侣抽打自己。一五三八年，亨利八世下令拆了那座神龛。","u":"https://en.wikipedia.org/wiki/Thomas_Becket"},{"tab":"冷知识","t":"一九五九年今天，他讲了一小时把原子挨个摆好，当场挂了两个一千美元奖","d":"一九五九年十二月二十九日，费曼在加州理工学院的美国物理学会年会上讲《底下还有大把地方》：能不能逐个操纵原子来写信息、造机器。他当场设了两个一千美元奖，一个是把《大英百科全书》缩到针尖大小，一个是造出一台能用的、边长六十四分之一英寸的电动机。讲稿当时几乎无人注意，到八十年代纳米技术热起来才被翻出来，当成这门学问的开山之作。","u":"https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom"},{"tab":"冷知识","t":"一九一一年今天，十七省代表在南京投票，十七张票他得了十六张","d":"一九一一年十二月二十九日，十七个宣布独立的省各派代表在南京开会选临时大总统，一省一票。候选人孙中山、黄兴、黎元洪，结果孙中山十六票，黄兴一票，黎元洪零票。孙中山当时还在上海，次年一月一日才到南京就职。各省代表都想把选票带走留念，最后请江苏代表袁希洛照原样用毛笔抄了十七份，加盖参议院印章，一省一份。","u":"https://zh.wikipedia.org/zh-hans/1911%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%87%A8%E6%99%82%E5%A4%A7%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89"},{"tab":"冷知识","t":"典故 · 买椟还珠","d":"《韩非子·外储说左上》：楚人在郑国卖珠，用木兰做匣，熏以桂椒，缀以珠玉翡翠。郑人买下匣子，把珠还了回去。田鸠说这叫善卖椟、不善鬻珠——专讲辞藻的人也一样，听的人记住漂亮话，倒忘了里面装的东西。原话：「此可谓善卖椟矣，未可谓善鬻珠也。」","u":"https://ctext.org/hanfeizi/wai-chu-shuo-zuo-shang/zh"},{"tab":"冷知识","t":"生僻字 · 廛（chán）","d":"读 chán，阳平。古代城市里平民一家的宅地，也指店铺，《说文》说「一亩半，一家之居」。市廛：集市上的店铺，郑玄注「廛，市物邸舍」。廛里：古代城中民居的通称。造句：巷口那排旧铺子从前是市廛，如今只剩半间还开着门。","u":"https://www.zdic.net/hans/%E5%BB%9B"},{"tab":"冷知识","t":"罕见成语 · 惩羹吹齑（chéng gēng chuī jī）","d":"读 chéng gēng chuī jī。被热羹烫过嘴，见着冷的齑菜也要吹一口，比喻受挫后过分戒惧。语出《楚辞·九章·惜诵》：「惩于羹者而吹齑兮。」造句：被坑过一回，他如今连合同附件都逐条念，算是惩羹吹齑。","u":"https://zdic.net/hans/%E6%83%A9%E7%BE%B9%E5%90%B9%E9%BD%91"},{"tab":"冷知识","t":"哲学概念 · 默认效应（default effect）","d":"这是什么：不作选择时自动落下来的那个选项，会决定多数人最后怎么选。故事：器官捐献，德国要主动登记才算同意，同意率约 12%；奥地利不反对就算同意，约 99.98%。一句能用的：别光劝人，把想让人做的那个设成默认。","u":"https://dangoldstein.com/papers/DefaultsScience.pdf"},{"tab":"那年今日","t":"爱尔兰宪法日","d":"维基百科 12 月 29 日条目「节假日和习俗」列出：爱尔兰的宪法日。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"蒙古国独立日","d":"维基百科 12 月 29 日条目「节假日和习俗」列出：蒙古国的独立日。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"美国宽扎节第四天","d":"维基百科 12 月 29 日条目「节假日和习俗」列出：美国的宽扎节第四天。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1170年","d":"英格兰天主教坎特伯里总教区总主教贝克特，在坎特伯雷大教堂被国王亨利二世派出的 4 位骑士刺杀身亡。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1845年","d":"美国依照此前通过的《德克萨斯并吞案》，将德克萨斯共和国并入联邦，成为第 28 个州德克萨斯州。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1890年","d":"美国政府下令第七骑兵团在伤膝河对苏族拉科塔族展开屠杀，拉科塔族 290 人死亡、50 人受伤，美军 31 死 33 伤。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1911年","d":"中华民国临时大总统选举，孙中山以 16 票当选临时大总统，黎元洪以 17 票当选临时副总统。孙中山次年 1 月 1 日在南京就职。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1928年","d":"皇姑屯事件发生后，中国东北奉系军阀张学良宣布改换旗帜，接受国民政府管辖。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1938年","d":"汪精卫发表艳电，公开投日。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1968年","d":"南京长江大桥正式建成通车。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1975年","d":"考古学家在中国湖北省云梦县城关秦代官吏喜的墓中，出土秦代竹简文献云梦睡虎地秦简。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"1989年","d":"日经平均指数盘中达到历史最高 38,957.44 点，随后开始下跌，日本泡沫经济逐渐破裂。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"那年今日","t":"2024年","d":"济州航空一架波音 737-800 客机在全罗南道务安国际机场降落时冲出跑道撞墙起火，179 人死亡、2 人受伤。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"tab":"今日阅读","t":"岁晚节物","d":"腊日赐宰执、亲王、三衙从官、内侍省官并外阃、前宰执等腊药，系和剂局造进及御药院特旨制造银合，各一百两以至五十两、三十两各有差。伏日赐暑药亦同。 都下自十月以来，朝天门内外竞售锦装、新历、诸般大小门神、桃符、钟馗、狻猊、虎头，及金彩缕花、春贴幡胜之类，为市甚盛。八日，则寺院及人家用胡桃、松子、乳蕈、柿栗之类作粥，谓之「腊八粥」。医家亦多合药剂，侑以虎头丹、八神、屠苏，贮以绛囊，馈遗大家，谓之「腊药」。至于馈岁盘合、酒担羊腔，充斥道路。 二十四日，谓之「交年」，祀灶用花饧米饵，及烧替代及作糖豆粥，谓之「口数」。市井迎傩，以锣鼓遍至人家乞求利市。至除夕，则比屋以五色纸钱酒果，以迎送六神于门。至夜贲烛糁盆，红映霄汉，爆竹鼓吹之声，喧阗彻夜，谓之「聒厅」。小儿女终夕博戏不寐，谓之「守岁」。又明灯床下，谓之「照虚耗」。及贴天行贴儿财门于楣。祀先之礼，则或昏或晓，各有不同。如饮屠苏、百事吉、胶牙饧，烧术卖懵等事，率多东都之遗风焉。 守岁之词虽多，极难其选，独杨守斋《一枝春》最为近世所称，并书于此云：「爆竹惊春，竞喧阗，夜起千门箫鼓，流苏帐暖，翠鼎缓腾香雾，停杯未举，奈刚要，送年新句，应自赏，歌字清圆","u":""}];
+var SHARE=[{"t":"特朗普拒签《出口管制现代化法案》：不签字也不否决，美联社称 1 月 1 日自动生效","d":"美国总统特朗普 12 月 27 日在真实社交发文，称不会签署国会送来的《2026 年出口管制现代化法案》，理由是它「没有必要」，会严重损害美中关系，还会伤及美国农产品出口。他没有动用否决权，而是让法案依宪法默认机制在无签名情况下自动生效，美联社称其将于 1 月 1 日成为法律。该法案 12 月 20 日在参议院一致通过，次日众议院以 331 票赞成、0 票反对通过，核心是收紧先进 AI 芯片对华出口：英伟达 Blackwell 等型号被列入严格限制，商务部须通过位置验证、审计和库存核查追踪芯片去向，并为云端算力出口制定监管规则，同时推动盟友在 150 天内跟进设备管制。特朗普称「几乎所有芯片都是在中国台湾制造的」，中方此前警告若立法程序不停，将采取坚决反制措施。","u":"https://www.ithome.com/1/048/283.htm"},{"t":"官方预警：我国境内发现针对 AI 开发环境的复合型木马，GPU 被拿来挖矿还偷编程助手凭据","d":"国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室 12 月 28 日发布预警：境内发现针对 Windows 平台 AI 开发环境的木马，伪装成系统服务长期驻留后台，既调用本机 CPU、GPU 算力恶意挖矿，也试图窃取流行 AI 编程助手、即时通信软件和 18 款主流浏览器的登录凭据。该病毒内置 7 款挖矿程序，可挖 30 余种虚拟货币，并通过加密 WebSocket 维持隐蔽通信。官方建议开发终端自查，发现感染先隔离主机并更换可能泄露的凭据。","u":"http://news.china.com.cn/2026-12/28/content_118830107.shtml"},{"t":"路透：工行、农行、建行拟把 2027 年网络安全预算提高约 10%—15%，应对 AI 辅助攻击","d":"路透社 12 月 28 日援引三名知情人士报道，工商银行、农业银行和建设银行计划把 2027 年网络安全支出提高约 10% 至 15%，用于升级系统、收紧身份验证，并扩大抗量子加密技术试验；其中一家计划提高约 15%，而该行今年增幅不到 5%。另一家全国性股份制银行计划把 AI 相关安全预算提高 50% 以上。知情人士称，本月一起涉第三方软件的攻击事件后，一家大型国有银行可能还要花至少 1000 万元整改。","u":"https://tech.ifeng.com/c/8zEB4HwgDyX"},{"t":"美国防部将长鑫存储移出「中国军事企业」名单，依据禾赛案判决","d":"美国国防部 12 月 28 日发布公告，将中国最大 DRAM 制造商长鑫存储（CXMT）移出「中国军事企业」名单，并于 12 月 29 日刊登在《联邦公报》。五角大楼称此举是为执行哥伦比亚特区巡回上诉法院 8 月 18 日在禾赛科技诉国防部一案中的裁决，即列名须给予企业申辩机会；同时保留依其他理由重新列名的权利。长鑫存储 2025 年 1 月首次被列入该名单，2026 年 8 月起诉国防部。被移出也不代表出口管制解除，先进设备与 HBM 相关管制仍独立生效。","u":"https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28"},{"t":"OpenAI 给 Codex Cloud 加上 iPhone、iPad 应用实时预览：手机上写入需求就能边聊边试玩","d":"OpenAI 12 月 28 日宣布，Codex Cloud 新增 iPhone 和 iPad 应用的实时交互预览。用户在 ChatGPT 手机端或桌面端用自然语言说明想做的应用，聊天窗口旁就会出现可操作的预览，可当场试玩、继续提修改要求，不必配置 Xcode，也不用让 Mac 保持开机。该功能面向有 Codex Cloud 权限的 Plus、Pro 和 Business 用户，暂不支持 Android 和 Apple Watch；要装到真机或上架，最终仍需 Mac 和 Xcode 编译签名。","u":"https://www.ithome.com/1/048/818.htm"},{"t":"蚂蚁灵波完成 60 亿元 A 轮融资，蚂蚁集团继续跟投，押具身智能「通用大脑」","d":"12 月 29 日，蚂蚁集团旗下具身智能公司蚂蚁灵波宣布完成 60 亿元 A 轮融资，20 余家产业与财务投资机构参投，包括中国电信人工智能基金、汇川产投、蓝思科技、深创投、君联资本、北京机器人基金等，蚂蚁集团继续参投。本轮资金主要用于具身原生基础模型研发和商业化落地；公司称已与钛虎、乐聚等机器人本体厂商及系统集成商合作，在工业上下料、线束整理、物流包裹分拣和生活服务等场景落地。蚂蚁灵波成立于 2024 年 12 月。","u":"https://thepaper.cn/newsDetail_forward_34806506"},{"t":"古巴宣布与美国断交，安理会应中俄要求召开紧急会议","d":"美国 12 月 28 日凌晨打击古巴哈瓦那军事设施后，古巴外长罗德里格斯当天宣布与美国断绝外交关系，要求美外交人员立即撤离，称袭击发生在人口稠密地区、约 6000 人受威胁，并否认双方进行过任何谈判。古巴国家主席迪亚斯-卡内尔谴责美方「卑鄙的军事袭击」。特朗普称行动目标已达成，但「并不是结束」，警告古巴若报复将遭「毁灭性」打击。联合国秘书长古特雷斯谴责袭击违反国际法；安理会定于美东时间 29 日 10 时应中俄要求举行紧急会议。","u":"https://www.xinhuanet.com/20261229/23c00dda2eb44ff8b84d92345f4a03bf/c.html"},{"t":"泽连斯基：俄军准备约 70 枚导弹，拟在第二轮节日停火前再袭乌克兰","d":"乌克兰总统泽连斯基 12 月 28 日晚表示，情报部门汇报称俄军正准备在第二阶段新年停火生效前发动新一轮大规模打击，可能动用约 70 枚各型导弹，主要目标是能源设施、关键基础设施和供水系统。他称俄方意图与破坏圣诞节停火时一样，是要破坏第二轮停火的信誉，并已指示外交和国防团队向美欧伙伴预警。泽连斯基同时称防空拦截弹交付受阻，尤其是一大批已获批准、此前已承诺的 NASAMS 导弹至今没有交付。据乌方公布的时间表，第二阶段停火为 12 月 30 日 23 时 01 分至 1 月 1 日 23 时 01 分。","u":"https://ua4.news/zh/news/2026/12/zelensky-russia-preparing-massive-strike-70-missiles"},{"t":"伊朗：美国不先解除制裁和海上封锁就不谈，美方密信未获回应","d":"伊朗外交部发言人巴加埃 12 月 28 日表示，除非美国解除全部制裁、结束对伊朗的海上封锁并停止各条战线战事，否则伊朗不会与美国谈判；他批评美方提出直接对话却把制裁和封锁排除在议题外，「这根本不是外交」。此前 Axios 披露，美国副总统万斯和财政部长贝森特本月初联名致信伊朗，提议数日内启动直接谈判，信中明确不会在谈判前放松制裁或封锁，伊朗方面没有回应。伊朗安全官员称，若美方满足包括解冻资产、赔偿损失在内的七项条件，伊方愿谈并重开霍尔木兹海峡。","u":"https://www.zaobao.com.sg/news/world/story20261228-10215140"},{"t":"哈西娜试图从印度回国被拦，孟加拉国冲突至少 7 死、60 余人伤","d":"12 月 28 日，孟加拉国前总理哈西娜从印度一侧抵达印孟边境贝纳波尔口岸，试图经陆路回国，因被孟方吊销护照、无有效证件遭拒入境，孟当局称若强行入境将立即逮捕并执行缺席判处的死刑。她的支持者当天在戈巴尔甘杰等地与警方、对立派系爆发冲突，警方和医院方面称至少 7 人死亡、60 多人受伤；达卡的人民联盟办公室也遇袭。哈西娜 2024 年因镇压学生抗议引发大规模起义后流亡印度，其人民联盟已被边缘化。","u":"https://www.zaobao.com.sg/news/world/story20261228-10213674"},{"t":"以色列国防军新设「机器人」军种，计划 2028 年底前采购约 100 万架无人机","d":"以色列国防军 12 月 28 日宣布，将负责跨境作战的原纵深司令部改组为「机器人、自主与纵深」军种，简称「机器人」军种，成为继陆军、空军和海军之后的第四个军种，由原纵深司令部司令丹·戈德富斯少将任司令。据以色列时报报道，新军种将负责研发和采购各军种的机器人系统并推动整合；以军已定下目标，计划在 2028 年底前采购约 100 万架无人机、1 万台地面机器人和 1000 艘自主无人舰艇。","u":"https://sputniknews.cn/20261229/1074873496.html"},{"t":"Sand.ai 开源 MAGI-2：总参 4820 亿、每 token 激活约 270 亿，直接出 540p/720p 有声视频","d":"12 月 29 日，三呆科技（Sand.ai）宣布向全球开发者开放视频生成模型 MAGI-2 的基础模型权重和推理代码。模型为原生音画生成模型，自研 MagiMoE 混合专家架构，总参数 4820 亿、每 token 激活约 270 亿，预训练数据 4 万亿 token，11 月 25 日发布。开源版采用全注意力机制，支持文生视频、首帧图生视频，以及以图片、视频、音频为参考生成，16 步采样直接输出 540p 或 720p、25 或 12.5 fps 的有声视频，不单独做超分和插帧。bf16 权重 41 个分片约 965 GB，官方参考配置要 8 张约 240 GB 显存 GPU；推理代码用纯 PyTorch 和 FlashAttention。许可为 MAGI Model Community License，商用需另获书面许可。开源首日 vLLM、SGLang、华为昇腾、沐曦、摩尔线程、海光信息、智源、硅基流动等社区和厂商表态适配。","u":"https://m.ithome.com/html/1048891.htm"},{"t":"智平方开源类脑具身模型 AlphaBrain 2.0：整体错误率降 40%，称 RoboDojo 成功率是英伟达 GR00T N1.7 的 36 倍","d":"12 月 29 日，智平方（AI² Robotics）发布新一代类脑架构具身大模型 AlphaBrain 2.0 的技术报告并同步开源。官方称相较上一代整体错误率下降 40%，在 RoboDojo 和 RoboTwin 2.0 两个榜单刷新同类模型纪录；RoboDojo 仿真评测中平均成功率是英伟达 GR00T N1.7 的 36 倍。该模型既能与 GPT 等通用大模型协同，也能脱离外部大模型独立作业。今年上半年智平方推出的 NeuroVLA 同走类脑路线，把人脑「皮层—小脑—脊髓」协同机制引入机器人控制，实验称运动抖动降低 75% 以上、碰撞后 20 毫秒内完成反射响应。","u":"https://www.jiemian.com/article/15500292.html"},{"t":"蚂蚁数科开源 DT-OCR-1.0：0.8B 文档解析模型，OmniDocBench v1.6 综合分 97.83 排第一","d":"12 月 28 日，蚂蚁数科把文档解析模型 DT-OCR-1.0 的权重发到 Hugging Face，代码同步开放在 GitHub，均为 Apache 2.0 协议。模型由通义千问 3.5 微调而来，参数 0.8B；配合版面分析模型 PP-DocLayoutV4 做两阶段解析，先定位文本、表格、公式区域，再逐块识别，按阅读顺序输出 Markdown（公式转 LaTeX、表格用 HTML 保留结构）。团队公布在 1651 页的 OmniDocBench v1.6 上综合分 97.83、排名第一（公式 CDM 98.90、表格 TEDS 97.11），Real5-OmniDocBench 上 94.07；单张 A800、并发 160 时吞吐每秒 4.09 页。模型只做中英文，模型卡提示可能漏识别字符或排错阅读顺序。","u":"https://github.com/ant-research/DT-OCR"},{"t":"华为 nova 17 四款配色揭晓、今天 12:08 开启预订：定档 2027 年 1 月 5 日 14:30","d":"12 月 29 日上午，华为终端官微放出 nova 17 四款配色预热视频，宣传语「肆意出彩」，四款为幻彩蓝、幻彩粉、幻彩白、幻夜黑。新机中午 12:08 在华为商城开启预订，页面显示暂时只有 12GB+256GB、12GB+512GB 两档，价格与详细参数未公布；发布会定在 2027 年 1 月 5 日 14:30。系列共三款：nova 17、nova 17 超能版和阔直板 nova 17 View，标准版和超能版爆料搭载麒麟 9010S，View 疑首发麒麟 9015S，已在 12 月 24 日 12:08 开始预订。数码闲聊站爆料 View 为 7000mAh+66W 有线+50W 无线、2 亿像素红枫三摄、5000 万 3.7 倍潜望长焦、6.68mm/199g，属爆料未获官方确认。","u":"https://m.ithome.com/html/1048848.htm"},{"t":"魅族 AI 小方块定档 1 月 6 日：3000 万定制 4 英寸柔性 AMOLED 方屏，120Hz 多档高刷","d":"12 月 29 日，魅族公布 AI 小方块屏幕规格：斥资 3000 万元独家定制一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。新机已开启预约，定档 2027 年 1 月 6 日 14:30 发布，官方定位「手机之外的第二随身设备」：正面 4 英寸四边等宽小方屏，背面 Unibody 一体式设计，整机重 99g，正面左上角有挖孔摄像头。概念机曾在 9 月 2 日腾讯 WorkBuddy 生态发布会上亮相，博主爆料或搭载紫光展锐 T8200。","u":"https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfuexn9914235.shtml"},{"t":"摩托罗拉预热宽折叠 Razr Flex 27：折叠尺寸 110.8×76.25×12.59mm，1 月 6 日 CES 亮相","d":"12 月 29 日，摩托罗拉日本 X 账号放出预热海报，用一颗标着「世界一」品种的巨型苹果（三围 120×126×125mm）对比即将推出的宽折叠 Razr Flex 27，被外媒解读为暗讽苹果折叠屏 iPhone Duo。官方首次确认折叠状态尺寸：Razr Flex 27 为 110.8×76.25×12.59mm，iPhone Duo 为 117.8×84.1×11.3mm，前者投影面积小约 14.7%，但厚约 1.29mm。机型将于 1 月 6 日 CES 期间亮相，爆料称配 6.92 英寸 165Hz 内屏、4.97 英寸外屏、骁龙 8 系列、5000mAh 电池并支持无线充电与手写笔，影像为 5000 万主摄加 5000 万超广角，参数待发布确认。","u":"https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkftyrs5733570.shtml"},{"t":"《自然》：40 个数据集、2175 名成年人，前额叶活动预测不了谁更能调节情绪","d":"国际 NIDER 联盟汇总 32 个研究组、40 套 fMRI 数据集、2175 名成年人，样本量约为此前同类工作的 20 倍，论文发表于《自然》。团队比对三种常用指标：日常使用认知重评的问卷、实验任务里自评的负面情绪下降、杏仁核活动下降——三者彼此重合很少，没有出现「前额叶越活跃、调节越好」的关联，唯一显著的配对关系是任务自评与杏仁核下降，相关也只有 r=0.08。逐试次的任务自评里 92% 至 93% 的方差在个体之内。作者结论是：不该用某个脑区活跃度推断一个人的情绪调节能力，也不该把调节困难解释成「前额叶控制不足」；样本只含健康成年人，未评估心理治疗效果。","u":"https://www.nature.com/articles/s41586-026-11203-1"},{"t":"《自然》：片上无调制稳频激光器，封装后线宽只有约 160 赫兹","d":"12 月 23 日在线发表于《自然》的研究把超稳激光器连同参考腔集成到一块芯片上：激光器与稳频部件用氮化硅制作，采用不需要调制器的稳频架构，省掉原来摆满一桌的反射镜和滤波器。封装后的器件把光的展宽压在约 160 赫兹，对光来说极窄；作者称另一款用同一设计的激光器表现更好。超稳激光是光钟、量子实验和部分传感器的心脏，集成化后有望让精密时钟和传感器离开实验室，做成便携、可量产的产品。","u":"https://www.nature.com/articles/s41586-026-11487-3"},{"t":"《科学》：细菌的 CRISPR 自毁开关——Csx29 切开 CahL，碎片在膜上凿出 20 纳米 Craspore 孔道","d":"《科学》12 月刊出的研究补上了 III-E 型 CRISPR 识别之后怎么执行防御的一环：病毒 RNA 被识别后，Cas7-11 复合体里的 Csx29 蛋白酶精准切开一种原本无害的溶血素样蛋白 CahL；碎片并不散架，冷冻电镜显示 18 至 21 个 CahL 片段聚成环状结构嵌入细胞膜，形成直径约 20 纳米的孔道，团队命名为 Craspore。孔道让被感染的细菌直接死亡，从而减少噬菌体扩散；实验在重构的细菌体系里完成，不是人体。团队还称这条 DbCas7-11:Csx29-CahL 通路可被编程去击杀特定目标。","u":"https://www.science.org/doi/10.1126/science.aej0732"},{"t":"《自然》：光镊里的氟化钙分子挤出自旋压缩态，测量精度提升最多 2.2 分贝","d":"《自然》刊出的研究把氟化钙分子排在激光陷阱阵列里，靠分子之间天然的电阻抗吸引与排斥把它们连起来，造出分子的自旋压缩态——共享的不确定度被压低，因此比同数量各自独立的粒子测得更准。压缩把测量精度最多提升 2.2 分贝，随后团队把分子转入更安静的状态，这一优势最长维持约十分之一秒。作者称这是重要一步，还不是成品传感器；分子对电场和可能存在的新物理响应强，适合做场传感与基础物理检验。","u":"https://www.nature.com/articles/s41586-026-11481-9"},{"t":"《王牌对王牌10》官宣阵容并定档元旦：关晓彤、宋亚轩、岳云鹏、沙溢、林一、沈涛","d":"12 月 29 日，浙江卫视《王牌对王牌》第十季官宣阵容：关晓彤、时代少年团宋亚轩、岳云鹏、沙溢、林一、沈涛。节目 1 月 1 日起每周五 20:20 在浙江卫视播出，20:50 Z 视介同步上线。官方当天依次放出概念海报、集体主视觉和单人海报，主打十周年；关晓彤与节目合作已六年，宋亚轩从「王牌师弟」做到家族主海报 C 位。","u":"https://www.sina.cn/news/detail/5381408081577205.html"},{"t":"东方卫视跨年全阵容 12 月 29 日公布：肖战压轴官宣加盟，杨紫、龚俊、白敬亭等在列","d":"12 月 29 日，东方卫视公布《梦圆东方·2027 东方卫视跨年盛典》全阵容：肖战、杨紫、宋雨琦、刘雨昕、田曦薇、白敬亭、何与、龚俊、陈伟霆、吴克群、王玉雯、于适、张新成、阿云嘎等。肖战是最后一位官宣的嘉宾（东方卫视称连续 2 年压轴官宣），他 12 月 29 日发文确认 12 月 31 日 19:30 见。杨紫在 12 月 28 日第三波阵容里确认加盟，同批还有于适、王玉雯、吴克群、魏翔、熊梓淇。各人表演曲目尚未公布。","u":"https://www.sina.cn/news/detail/5381463417815792.html"},{"t":"《士兵荣耀》今日腾讯视频开播：张彤执导，陈永胜、李昀锐演新型合成战斗群","d":"军旅剧《士兵荣耀》12 月 29 日起在腾讯视频全网独播，极光 TV 同步上线。张彤执导，陈永胜、李昀锐、周放、黄雯雯领衔主演，冯满、张宇、李泽、周政杰、周觜朝、鹿骐、虞祎杰特别出演；腾讯视频、启玲传媒、东部时代、宁波文旅会展集团、开场影业、乐呈影业出品。剧集以一支新型合成战斗群的组建与成长为切口，写军改一线不同兵种从互相磨合到深度融合。","u":"https://www.thepaper.cn/newsDetail_forward_34777654"},{"t":"《女子推理社3》今日起正片每周二、周三双更：戚薇、陈昊宇、李雪琴、田曦薇、张艺凡常驻","d":"芒果 TV《女子推理社3》12 月 22 日中午 12:00 先上「案件引入」，23 日放「开播见面礼」，12 月 29 日起正片每周二、周三中午 12:00 双更。常驻五人组为戚薇、陈昊宇、李雪琴、田曦薇、张艺凡，组合名「好好好推理社」，陈昊宇是本季唯一新加入的常驻；本季故事搬进「斯安·30000 天社区」。","u":"https://k.sina.com.cn/article_7879923021_1d5ae154d06801ruzy.html"},{"t":"单独查了陶昕然：今天没有新剧新综艺官宣，待播仍是《瓦猫》《绿水青山红日子》","d":"今天没查到陶昕然的新剧定档或新综艺官宣。她在 12 月 1 日于云南石屏开机的 18 集电视剧《瓦猫》里特别出演——该剧改编自葛亮同名小说，倪妮、窦骁领衔，赖声川任艺术总监，尚未定档；另有待播剧《绿水青山红日子》。最近已播的是 7 月 11 日的网络剧《雀骨》（饰何太后），以及 4 月 3 日开播、她在二公被淘汰的《乘风2026》。","u":"https://zh.wikipedia.org/zh-hans/%E9%99%B6%E6%98%95%E7%84%B6"},{"t":"单独查了刘琳：今天没有新剧新综艺官宣，昨天刚在苏州开机的电影《规则弄》里演亡母","d":"今天没查到刘琳的新剧定档或新综艺官宣。最近的新活是 12 月 28 日在苏州相城高铁新城开机的电影《规则弄》：徐艺真饰脱口秀演员戴梦琳，回老宅接受催眠寻找被封存十五年的记忆，困进怪谈空间后遇见亡母方秀丽（刘琳饰）与成年模样的弟弟，追查母亲死亡真相；制片人林麟、导演汪涛，苏州恒如影业等出品。她还有待播剧《峨眉》（特别出演，计划在优酷播出）、《她们的秘密》，以及 9 月 3 日开播的《生逢其时》。","u":"https://feng.ifeng.com/c/8zELR5FJyPE"},{"t":"赵震雄《第二个信号》最终回 7.4% 创自身最高收官，仍不及第一季 12.5%","d":"尼尔森韩国 12 月 29 日数据：28 日播出的 tvN 月火剧《第二个信号》第 8 集（最终回）全国付费家庭收视 7.4%，比第 7 集的 5.0% 涨 2.4 个百分点，创自身最高，但比 2016 年第一季最终回的 12.5% 低 5.1 个百分点。最终回里车秀贤（金惠秀）、朴海英（李帝勋）、李在汉（赵震雄）联手扳倒李教信（赵宇镇），裴金株（安宰弘）以极端选择留下关键证据，三人重逢并预告重组长期未结案专案组。该剧原为 tvN 开台 20 周年企划，因赵震雄 2025 年 12 月被曝高中时期少年犯前科、本人宣布退圈而无限期推迟，最终保留其戏份于 12 月 7 日首播，是他退圈前的最后一部作品。","u":"https://www.newsis.com/view/NISX20261229_0003927121"},{"t":"2026 SBS 演艺大赏 30 日直播：Rescene、BESTIE 上祝贺舞台，宋智孝与金度贤颁奖重聚","d":"SBS 12 月 29 日公布 12 月 30 日晚 8:50 直播的 2026 SBS 演艺大赏阵容：女团 Rescene 与 BESTIE 登祝贺舞台。Rescene 今年靠「巨济呀呼」流行语带火 2024 年发行的《Love Attack》，逆行进音源榜并拿到音乐节目一位，将翻唱 KARA 的《Pretty Girl》；BESTIE 凭 2013 年《恋爱条件》13 年后逆转，是三大台年末演艺大赏中唯一登台的组合。《我们的抒情歌谣2》郑承焕与冠军金素妍带来二重唱，前六名全部出演，项目组合阿门塔乐队表演。颁奖嘉宾有《100 日的谎言》宋智孝与金度贤重聚，以及徐仁英、金元勋、崔美娜秀、美浓吉彩香等。","u":"https://www.starnewskorea.com/zh/broadcast-show/2026/12/29/2026122913573972469"},{"t":"TOURS 智勋确诊甲型流感，缺席 MBC 歌谣大祭典预录","d":"Pledis 娱乐 12 月 29 日在 Weverse 公告：男团 TOURS 成员智勋近日因高烧伴感冒症状就医，确诊甲型流感，医嘱需要充分休息，因此缺席当天在日山 MBC Dream Center 的 2026 MBC 歌谣大祭典预录；之后年底行程是否参加要看恢复情况。除智勋外的 TOURS 成员按原计划出演 12 月 31 日晚 8:50 直播的歌谣大祭典。","u":"https://zh.edaily.co.kr/news/eda202612295366/"},{"t":"Netflix《黑白厨师》第三季 1 月 5 日首公开，安成宰、白钟元同台现场照放出","d":"Netflix 韩国 12 月 29 日在社交平台放出《黑白厨师：烹饪阶级战争》第三季拍摄现场照，宣布 2027 年 1 月 5 日首次公开；照片里安成宰与白钟元西装同台看着参赛者。两人此前都卷入争议：安成宰 4 月承认对自己名下餐厅换酒质疑回应不当并道歉；白钟元在去年 TheBorn Korea 产地标示、食品卫生法违规等质疑接连出现后暂停节目活动一段时间。","u":"https://www.fnnews.com/news/202612291801197420"},{"t":"元老英国公开赛决赛：佩里7比5力克奥沙利文，二连冠","d":"当地时间12月28日晚，2026年元老斯诺克英国公开赛在德比Vaillant Live结束决赛，卫冕冠军乔·佩里7比5战胜奥沙利文，连续第二年夺冠，拿到1.7万英镑冠军奖金。奥沙利文第8局打出单杆109分，双方一路战至5比5；第11局佩里单杆83分拿到赛点，第12局顶住压力锁定胜局。佩里此前对奥沙利文2胜18负，今年世界元老锦标赛决赛还以4比10输给过对手；本届半决赛他4比2淘汰吉米·怀特，奥沙利文4比2胜马克·戴维斯。","u":"https://www.wpbsa.com/perry-stuns-osullivan-to-retain-british-seniors-snooker-open-title"},{"t":"雷挺婕11轮9分夺女子快棋世界冠军","d":"当地时间12月28日，2026国际棋联快棋和超快棋世锦赛在土耳其结束女子快棋赛：中国棋手雷挺婕在第9至11轮接连战胜小穆兹丘克、扎格尼泽和领头羊拉诺，11轮8胜2和1负积9分夺冠，成为继居文君、谭中怡之后又一位拿到女子快棋世界冠军的中国棋手。","u":"http://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml"},{"t":"芳庄杯象棋国际名手赛：孟繁睿、尹昇、程宇东包揽前三","d":"12月28日，第八届芳庄杯象棋国际名手赛在越南岘港落幕，中国棋手包揽冠亚季军：孟繁睿决赛加赛超快棋战胜尹昇夺冠，尹昇亚军；程宇东在季军战加赛超快棋击败越南棋手武国达。半决赛尹昇淘汰武国达、孟繁睿战胜程宇东。本届赛事恰逢芳庄杯创办20周年，中国象棋协会共派3名棋手参赛，预赛阶段就锁定前三。","u":"https://www.sport.gov.cn/n20001280/n20067662/n20067613/c30270987/content.html"},{"t":"微博热搜：网传南大碎尸案告破，南京警方回应仍在盯办","d":"12月29日，“南大碎尸案”登上微博热搜，有网友称案件告破、一名91岁扬州男子被捕。当天下午，南京市公安局鼓楼分局华侨路派出所回应媒体称以官方通报为准、不信谣不传谣；南京警方另称该案仍在持续盯办中。被害人家属委托的代理律师对媒体表示“疑凶落网”一说不实，案件仍在侦办。","u":"https://weibo.com/a/hot/937a3aed757d5153_0.html?type=grab"},{"t":"微博热搜：谭秦东去世，鸿茅药酒多平台紧急下架商品链接","d":"12月29日，鸿茅药酒事件当事人谭秦东的妻子刘璇发讣告：谭秦东12月28日凌晨1点30分突发心脏骤停，抢救8小时后于当日上午9点去世，终年47岁；12月上旬他因心衰引发多器官衰竭在ICU治疗半个多月。消息发出后不久，鸿茅多个线上官方店铺陆续下架商品链接：抖音官方旗舰店原有4个链接在16时30分左右清空，淘宝、京东链接显示无货无法下单；淘宝客服称“暂时没有货”，对是否与谭秦东去世有关“不做相关讨论”。","u":"https://finance.eastmoney.com/a/202612293966882984.html"},{"t":"微博热搜：2027总台春晚分会场官宣，太原、南昌、广州、敦煌入选","d":"12月29日15时，中央广播电视总台《2027年春节联欢晚会》举办分会场发布活动，宣布山西太原、江西南昌、广东广州、甘肃敦煌四地将与北京主会场联动。发布会上四地分别带来融合节目《晋韵流芳》、情景歌舞《滚烫的敬意》、舞蹈《腾跃》和《舞动敦煌》。2027年为羊年，春晚将继续坚持“欢乐吉祥、喜气洋洋”的主基调。","u":"https://news.cctv.com/2026/12/29/ARTIcUwK8DA4x7iUcGF7ZWDX261229.shtml"},{"t":"X全球趋势：設営完了上午登顶，傍晚东京大赏典等日本赛马词条包揽前四","d":"X全球趋势12月29日逐时榜：北京时间8点前三为古巴、特朗普、設営完了，10点設営完了登顶（#C109 同榜），11点至14点《高达SEED FREEDOM》相关词条占据前排（#SEEDFREEDOM 一度第一，アスラン 一度第二）；18点最新一批，日本赛马词条包揽前四——フォーエバーヤング、フィンガー、エバヤン、東京大賞典。第72回东京大赏典当天在大井赛马场举行，3岁马フィンガー夺冠，头号热门フォーエバーヤング只列第四。NFL的Giants、Nabers以及#WWERaw 白天也在榜。","u":"https://silklinedata.com/twitter-trends/2026-12-29"},{"t":"Steam冬促12月29日史低单：人类一败涂地17.4元、Biped 5.8元","d":"12月29日，Steam 2026冬季特卖（至2027年1月5日凌晨2点）的每日史低清单更新：本期12款均持平各自Steam历史最低，包括《人类一败涂地》-70% 17.4元、《超级鸡马》-65% 19.25元、《绝地潜兵》一代 -80% 13.6元、《知只大冒险 Biped》-90% 5.8元、《叛乱：沙漠风暴》-80% 25.8元、《地痞街区》-80% 15.2元、《指环王：重返墨瑞亚》-67% 35.64元、《Stray》-50% 49元、《人中之龙8》-80% 59.6元、《歧路旅人》-70% 59.4元、《开拓者：正义之怒》-80% 15元、《暴雨》-95% 3.4元。","u":"https://squadtonight.com/posts/deals-2026-12-29"},{"t":"《全民突击》今天11点停服，腾讯首款3D枪战手游运营超11年","d":"12月29日上午11点，腾讯首款3D枪战手游《全民突击》正式关闭中国大陆服务器，运营超11年，距上线12周年只差约10天。游戏由光子工作室打造，2015年1月上线；停运公告称原因是业务调整，账号数据与角色资料将按相关规定删除，补偿活动也在今天11点结束。官网、论坛及专属客服将于2027年1月5日关闭。","u":"https://finance.sina.com.cn/wm/2026-12-29/doc-inkfuexq5717817.shtml"},{"t":"《王者荣耀》S46赛季「八方大吉」今天开启，新英雄伏鹤免费拿","d":"12月29日，《王者荣耀》正式服更新S46赛季「八方大吉」版本，新英雄伏鹤上线，可通过活动免费获取；其技能融入八卦与四象元素，大招布阵困敌并召唤符剑攻击。新赛季同步推出可叠加鹤印选择进化方向的赛季装备「天衡剑」，主宰、暴君与补血花等峡谷机制调整，《喜羊羊与灰太狼》联动战令上线。","u":"https://news.17173.com/content/12292026/091917758.shtml"},{"t":"今天没抓到新公告，官博停在 12 月 28 日两条","d":"古茗官方微博今天没发新的上新或活动，最新还是 12 月 28 日的两条：11:00 的「苦尽柑来」转发抽 10 位送免单券，12:00 的 1 月节气物语冰箱贴「雪霁初晴」预告，1 月 1 日 0 点上线、S2 以上会员限兑一枚。12 月 24 日回归的黑桑莓莓今天是第 6 天。","u":"https://weibo.com/gumingnc"},{"t":"昨晚官宣 × TOPTOY 西安限定联名，今天没新公告","d":"茶话弄官方微博 12 月 28 日 19:20 发帖：和 TOPTOY 做西安限定联名，联名套餐带年历和潮玩礼遇，到店满门槛可刮刮卡，联名跟着 TOPTOY Box 西安原力场店开业走。今天没抓到新的上新；王者荣耀联名即饮茶活动做到 12 月 31 日，凭 7 日内战绩拿金/银/铜牌 9.9 元一瓶，用联名英雄拿顶级奖牌 15 元两瓶。","u":"https://www.sina.cn/media/7533415663"},{"t":"华北：北京 apm 店周年庆最后一天，大腩配海胆 20 元、厚切三文鱼 8 元","d":"寿司郎北京 apm 店周年庆收官到 12 月 29 日，今天最后一天：金奢蓝鳍金枪鱼大腩配海胆 20 元、厚切生三文鱼 8 元；炙烧香鹅肝配海胆 20 元已在 25 日结束。到店实付满 150 元可刮卡，奖品有玉米小黑猫毛绒挂件、周年限定徽章和代金券，也是今天收官。","u":"https://weibo.com/2/detail/5378878622666135"},{"t":"菜单今天没抓到新条目，×海豆第二弹第 4 天","d":"寿司郎×这是海豆中国大陆联名 12 月 18 日开跑。第一弹鱿鱼素面配海胆 28 元、豆之 3 贯盛 32 元，随餐送贴纸或餐垫；12 月 26 日起第二弹加海豆快乐茶（青提茉莉花茶）10 元，带杯套和吸管套。单笔实付每满 100 元送联名立体音乐贺卡 1 张，最多 4 张。今天没抓到新的菜单更新。","u":"https://www.sina.cn/news/detail/5377152772213786.html"},{"t":"宝可梦联名第 19 天，三档满赠照旧，今天没抓到新菜单","d":"联名做到 2027 年 2 月 10 日。单笔实付满 100 元送酱油碟（伊布、皮卡丘、米立龙随机），满 250 元送硅胶手机支架（第一弹到 1 月 10 日，1 月 11 日起换杯碟套组），满 400 元送精灵球毛毯套组（全国 1 万套）。门槛按券后实付算，不叠加，赠完即止。今天没抓到新的联名菜单条目。","u":"https://www.sina.cn/news/detail/5373821713651256.html"},{"t":"华北今天没抓到新折扣公告","d":"宝可梦联名全国进行中，上海、北京等 12 城有主题门店；今天没抓到单独的华北特惠、菜单调整或新的代金券公告。","u":"https://www.sina.cn/news/detail/5373853979116446.html"},{"t":"一一七〇年今天，坎特伯雷大教堂晚祷时，四个骑士把大主教砍倒在圣坛前","d":"一一七〇年十二月二十九日傍晚，四个忠于英王亨利二世的骑士闯进坎特伯雷大教堂，在晚祷时分把大主教托马斯·贝克特砍死。此前亨利说过一句要除掉这个「烦人的教士」，史家至今争论的正是这句话的分量。贝克特三年后被教宗追封圣徒，教堂成了朝圣地；亨利二世后来赤脚走到墓前，让僧侣抽打自己。一五三八年，亨利八世下令拆了那座神龛。","u":"https://en.wikipedia.org/wiki/Thomas_Becket"},{"t":"一九五九年今天，他讲了一小时把原子挨个摆好，当场挂了两个一千美元奖","d":"一九五九年十二月二十九日，费曼在加州理工学院的美国物理学会年会上讲《底下还有大把地方》：能不能逐个操纵原子来写信息、造机器。他当场设了两个一千美元奖，一个是把《大英百科全书》缩到针尖大小，一个是造出一台能用的、边长六十四分之一英寸的电动机。讲稿当时几乎无人注意，到八十年代纳米技术热起来才被翻出来，当成这门学问的开山之作。","u":"https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom"},{"t":"一九一一年今天，十七省代表在南京投票，十七张票他得了十六张","d":"一九一一年十二月二十九日，十七个宣布独立的省各派代表在南京开会选临时大总统，一省一票。候选人孙中山、黄兴、黎元洪，结果孙中山十六票，黄兴一票，黎元洪零票。孙中山当时还在上海，次年一月一日才到南京就职。各省代表都想把选票带走留念，最后请江苏代表袁希洛照原样用毛笔抄了十七份，加盖参议院印章，一省一份。","u":"https://zh.wikipedia.org/zh-hans/1911%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%87%A8%E6%99%82%E5%A4%A7%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89"},{"t":"典故 · 买椟还珠","d":"《韩非子·外储说左上》：楚人在郑国卖珠，用木兰做匣，熏以桂椒，缀以珠玉翡翠。郑人买下匣子，把珠还了回去。田鸠说这叫善卖椟、不善鬻珠——专讲辞藻的人也一样，听的人记住漂亮话，倒忘了里面装的东西。原话：「此可谓善卖椟矣，未可谓善鬻珠也。」","u":"https://ctext.org/hanfeizi/wai-chu-shuo-zuo-shang/zh"},{"t":"生僻字 · 廛（chán）","d":"读 chán，阳平。古代城市里平民一家的宅地，也指店铺，《说文》说「一亩半，一家之居」。市廛：集市上的店铺，郑玄注「廛，市物邸舍」。廛里：古代城中民居的通称。造句：巷口那排旧铺子从前是市廛，如今只剩半间还开着门。","u":"https://www.zdic.net/hans/%E5%BB%9B"},{"t":"罕见成语 · 惩羹吹齑（chéng gēng chuī jī）","d":"读 chéng gēng chuī jī。被热羹烫过嘴，见着冷的齑菜也要吹一口，比喻受挫后过分戒惧。语出《楚辞·九章·惜诵》：「惩于羹者而吹齑兮。」造句：被坑过一回，他如今连合同附件都逐条念，算是惩羹吹齑。","u":"https://zdic.net/hans/%E6%83%A9%E7%BE%B9%E5%90%B9%E9%BD%91"},{"t":"哲学概念 · 默认效应（default effect）","d":"这是什么：不作选择时自动落下来的那个选项，会决定多数人最后怎么选。故事：器官捐献，德国要主动登记才算同意，同意率约 12%；奥地利不反对就算同意，约 99.98%。一句能用的：别光劝人，把想让人做的那个设成默认。","u":"https://dangoldstein.com/papers/DefaultsScience.pdf"},{"t":"爱尔兰宪法日","d":"维基百科 12 月 29 日条目「节假日和习俗」列出：爱尔兰的宪法日。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"蒙古国独立日","d":"维基百科 12 月 29 日条目「节假日和习俗」列出：蒙古国的独立日。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"美国宽扎节第四天","d":"维基百科 12 月 29 日条目「节假日和习俗」列出：美国的宽扎节第四天。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1170年","d":"英格兰天主教坎特伯里总教区总主教贝克特，在坎特伯雷大教堂被国王亨利二世派出的 4 位骑士刺杀身亡。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1845年","d":"美国依照此前通过的《德克萨斯并吞案》，将德克萨斯共和国并入联邦，成为第 28 个州德克萨斯州。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1890年","d":"美国政府下令第七骑兵团在伤膝河对苏族拉科塔族展开屠杀，拉科塔族 290 人死亡、50 人受伤，美军 31 死 33 伤。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1911年","d":"中华民国临时大总统选举，孙中山以 16 票当选临时大总统，黎元洪以 17 票当选临时副总统。孙中山次年 1 月 1 日在南京就职。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1928年","d":"皇姑屯事件发生后，中国东北奉系军阀张学良宣布改换旗帜，接受国民政府管辖。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1938年","d":"汪精卫发表艳电，公开投日。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1968年","d":"南京长江大桥正式建成通车。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1975年","d":"考古学家在中国湖北省云梦县城关秦代官吏喜的墓中，出土秦代竹简文献云梦睡虎地秦简。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"1989年","d":"日经平均指数盘中达到历史最高 38,957.44 点，随后开始下跌，日本泡沫经济逐渐破裂。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"},{"t":"2024年","d":"济州航空一架波音 737-800 客机在全罗南道务安国际机场降落时冲出跑道撞墙起火，179 人死亡、2 人受伤。","u":"https://zh.wikipedia.org/wiki/12%E6%9C%8829%E6%97%A5"}];
+var READTTS=[{"id":"2026-12-29-read","title":"岁晚节物","text":"腊日赐宰执、亲王、三衙从官、内侍省官并外阃、前宰执等腊药，系和剂局造进及御药院特旨制造银合，各一百两以至五十两、三十两各有差。伏日赐暑药亦同。\n都下自十月以来，朝天门内外竞售锦装、新历、诸般大小门神、桃符、钟馗、狻猊、虎头，及金彩缕花、春贴幡胜之类，为市甚盛。八日，则寺院及人家用胡桃、松子、乳蕈、柿栗之类作粥，谓之「腊八粥」。医家亦多合药剂，侑以虎头丹、八神、屠苏，贮以绛囊，馈遗大家，谓之「腊药」。至于馈岁盘合、酒担羊腔，充斥道路。\n二十四日，谓之「交年」，祀灶用花饧米饵，及烧替代及作糖豆粥，谓之「口数」。市井迎傩，以锣鼓遍至人家乞求利市。至除夕，则比屋以五色纸钱酒果，以迎送六神于门。至夜贲烛糁盆，红映霄汉，爆竹鼓吹之声，喧阗彻夜，谓之「聒厅」。小儿女终夕博戏不寐，谓之「守岁」。又明灯床下，谓之「照虚耗」。及贴天行贴儿财门于楣。祀先之礼，则或昏或晓，各有不同。如饮屠苏、百事吉、胶牙饧，烧术卖懵等事，率多东都之遗风焉。\n守岁之词虽多，极难其选，独杨守斋《一枝春》最为近世所称，并书于此云：「爆竹惊春，竞喧阗，夜起千门箫鼓，流苏帐暖，翠鼎缓腾香雾，停杯未举，奈刚要，送年新句，应自赏，歌字清圆，未夸上林莺语。从他岁穷日暮，纵闲愁怎减，刘郎风度，屠苏办了，迤逦柳忻梅妒，宫壶未晓，早骄马，绣车盈路，还又把，月夕花朝，自今细数。」"}];
+var ARCHIVE=[{"no":"069","label":"12月29日 · 今天","count":"66","href":"","cur":true},{"no":"068","label":"12月28日","count":"67","href":"2026-12-28.html","cur":false},{"no":"067","label":"12月27日","count":"71","href":"2026-12-27.html","cur":false},{"no":"066","label":"12月26日","count":"74","href":"2026-12-26.html","cur":false},{"no":"065","label":"12月25日","count":"71","href":"2026-12-25.html","cur":false},{"no":"064","label":"12月24日","count":"68","href":"2026-12-24.html","cur":false},{"no":"063","label":"12月23日","count":"69","href":"2026-12-23.html","cur":false},{"no":"062","label":"12月22日","count":"70","href":"2026-12-22.html","cur":false},{"no":"061","label":"12月21日","count":"68","href":"2026-12-21.html","cur":false},{"no":"060","label":"12月20日","count":"69","href":"2026-12-20.html","cur":false},{"no":"059","label":"12月19日","count":"64","href":"2026-12-19.html","cur":false},{"no":"058","label":"12月18日","count":"65","href":"2026-12-18.html","cur":false},{"no":"057","label":"12月17日","count":"64","href":"2026-12-17.html","cur":false},{"no":"056","label":"12月16日","count":"65","href":"2026-12-16.html","cur":false},{"no":"055","label":"12月15日","count":"63","href":"2026-12-15.html","cur":false},{"no":"054","label":"12月14日","count":"66","href":"2026-12-14.html","cur":false},{"no":"053","label":"12月13日","count":"68","href":"2026-12-13.html","cur":false},{"no":"052","label":"12月12日","count":"69","href":"2026-12-12.html","cur":false},{"no":"051","label":"12月11日","count":"69","href":"2026-12-11.html","cur":false},{"no":"050","label":"12月10日","count":"72","href":"2026-12-10.html","cur":false},{"no":"049","label":"12月9日","count":"67","href":"2026-12-09.html","cur":false},{"no":"048","label":"12月8日","count":"71","href":"2026-12-08.html","cur":false},{"no":"047","label":"12月7日","count":"65","href":"2026-12-07.html","cur":false},{"no":"046","label":"12月6日","count":"70","href":"2026-12-06.html","cur":false},{"no":"045","label":"12月5日","count":"64","href":"2026-12-05.html","cur":false},{"no":"044","label":"12月4日","count":"61","href":"2026-12-04.html","cur":false},{"no":"043","label":"12月3日","count":"63","href":"2026-12-03.html","cur":false},{"no":"042","label":"12月2日","count":"62","href":"2026-12-02.html","cur":false},{"no":"041","label":"12月1日","count":"66","href":"2026-12-01.html","cur":false},{"no":"040","label":"11月30日","count":"66","href":"2026-11-30.html","cur":false}];
+(function(){
+  var root=document.documentElement, meta=document.querySelector('meta[name=theme-color]');
+
+  var SCHEMES=[
+    {id:'baokan', name:'旧报', day:['#F4EFE6','#2A2521','#6C2F36'], night:['#17140F','#C8BFB2','#C6ACDC']},
+    {id:'shuang', name:'霜白', day:['#F1F2EF','#20241F','#3C5A4E'], night:['#121815','#C2CBBF','#7FBF9F']},
+    {id:'shazhi', name:'砂纸', day:['#EFE5D4','#2B241C','#8A4B2A'], night:['#1A1410','#D5C4AE','#D08A5A']},
+    {id:'dianlan',name:'靛蓝', day:['#EDF1F6','#1E2833','#2B4A70'], night:['#10161F','#BFCBDA','#8FB6D9']},
+    {id:'ouhe',   name:'藕荷', day:['#F6F0F3','#2A2129','#7C4B6E'], night:['#17121A','#D2C3D0','#D3A8C6']},
+    {id:'chahe',  name:'茶褐', day:['#F2EDE3','#2A231A','#6B5334'], night:['#181410','#D2C3AC','#C9A87C']},
+    {id:'zhuqing',name:'竹青', day:['#EDF0EA','#1F2620','#4A6350'], night:['#121714','#C3CFC4','#9BC0A5']},
+    {id:'qiangui',name:'铅灰', day:['#E9E9E7','#232322','#4A4A48'], night:['#141414','#C7C7C5','#B8B8B6']}
+  ];
+  var FONTS={
+    chill:  {name:'寒蝉圆黑体', css:"'ChillRound'"},
+    jinghua:{name:'京华老宋体', css:"'JinghuaSong'"},
+    hei:    {name:'系统黑体',   css:"-apple-system,'PingFang SC','Noto Sans CJK SC',sans-serif"},
+    song:   {name:'系统宋体',   css:"'Songti SC','Noto Serif CJK SC',serif"}
+  };
+  var SET={font:'chill', size:15, scheme:'baokan', night:false, auto:false};
+  try{
+    var s=JSON.parse(localStorage.getItem('np-set')||'null');
+    if(s) for(var k in SET) if(s[k]!==undefined) SET[k]=s[k];
+  }catch(e){}
+  if(!FONTS[SET.font]) SET.font='chill';
+  if(SET.size<12||SET.size>46) SET.size=15;
+
+  function hex2rgb(h){h=h.replace('#','');return [parseInt(h.slice(0,2),16),parseInt(h.slice(2,4),16),parseInt(h.slice(4,6),16)];}
+  function rgb2hex(r){return '#'+r.map(function(v){return ('0'+Math.round(v).toString(16)).slice(-2);}).join('');}
+  function mix(a,b,t){var A=hex2rgb(a),B=hex2rgb(b);return rgb2hex(A.map(function(v,i){return v+(B[i]-v)*t;}));}
+  function scheme(){for(var i=0;i<SCHEMES.length;i++) if(SCHEMES[i].id===SET.scheme) return SCHEMES[i]; return SCHEMES[0];}
+  function save(){try{localStorage.setItem('np-set',JSON.stringify(SET));}catch(e){}}
+
+  var mql = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function wantNight(){ return SET.auto ? !!(mql && mql.matches) : SET.night; }
+
+  var el = {
+    scrim:document.getElementById('scrim'), drawer:document.getElementById('drawer'),
+    setBtn:document.getElementById('setBtn'), x:document.getElementById('drawerX'),
+    fontSel:document.getElementById('fontSel'), fontMenu:document.getElementById('fontMenu'),
+    fontNow:document.getElementById('fontNow'), fontTxt:document.getElementById('fontTxt'),
+    prev:document.getElementById('prev'), rng:document.getElementById('rng'),
+    pxNow:document.getElementById('pxNow'), quick:document.getElementById('quick'),
+    choc:document.getElementById('choc'), swB:document.getElementById('swB'), swA:document.getElementById('swA'),
+    hexB:document.getElementById('hexB'), hexA:document.getElementById('hexA'), palHint:document.getElementById('palHint'),
+    rowNight:document.getElementById('rowNight'), rowAuto:document.getElementById('rowAuto'),
+    swNight:document.getElementById('swNight'), swAuto:document.getElementById('swAuto'), note:document.getElementById('note')
+  };
+
+  /* 巧克力格 */
+  el.choc.innerHTML = SCHEMES.map(function(x){
+    return '<button class="ch" data-id="'+x.id+'" style="--b:'+x.day[0]+';--a:'+x.day[2]+';--nb:'+x.night[0]+';--na:'+x.night[2]+'">'
+      + '<span class="sq"><span class="b"></span><span class="a"></span></span>'
+      + '<span class="nm">'+x.name+'</span></button>';
+  }).join('');
+
+  function paint(){
+    var sc=scheme(), night=wantNight(), p = night ? sc.night : sc.day;
+    root.style.setProperty('--bg', p[0]);
+    root.style.setProperty('--ink', p[1]);
+    root.style.setProperty('--accent', p[2]);
+    root.style.setProperty('--muted', mix(p[1],p[0],.42));
+    root.style.setProperty('--line', mix(p[0],p[1],.16));
+    root.style.setProperty('--card', night ? mix(p[0],'#ffffff',.05) : mix(p[0],'#ffffff',.45));
+    root.style.setProperty('--tabbar', 'rgba('+hex2rgb(p[0]).join(',')+',.93)');
+    root.style.setProperty('--soft', 'rgba('+hex2rgb(p[2]).join(',')+',.10)');
+    root.style.setProperty('--body-font', FONTS[SET.font].css);
+    root.style.setProperty('--fs', SET.size+'px');
+    root.setAttribute('data-theme', night ? 'night' : 'day');
+    if(meta) meta.setAttribute('content', p[0]);
+
+    el.swB.style.background = p[0];
+    el.swA.style.background = p[2];
+    el.hexB.textContent = p[0].toUpperCase();
+    el.hexA.textContent = p[2].toUpperCase();
+    el.palHint.textContent = night ? '夜里这套' : '白天这套';
+    el.fontNow.textContent = FONTS[SET.font].name;
+    el.fontTxt.textContent = FONTS[SET.font].name;
+    el.prev.style.fontFamily = FONTS[SET.font].css + ',sans-serif';
+    el.prev.style.fontSize = SET.size + 'px';
+    el.rng.value = SET.size;
+    el.pxNow.textContent = SET.size + ' px';
+    el.swNight.classList.toggle('on', night);
+    el.swAuto.classList.toggle('on', SET.auto);
+    el.rowNight.classList.toggle('dis', SET.auto);
+    el.note.textContent = SET.auto ? '现在跟着系统走，手动开关先不管用。' : '跟着系统走时，上面那个手动开关就不作数了。';
+
+    var list = el.choc.querySelectorAll('.ch');
+    for(var i=0;i<list.length;i++) list[i].classList.toggle('on', list[i].getAttribute('data-id')===SET.scheme);
+    var fl = el.fontMenu.querySelectorAll('.fi');
+    for(var j=0;j<fl.length;j++) fl[j].classList.toggle('on', fl[j].getAttribute('data-f')===SET.font);
+    var ql = el.quick.querySelectorAll('.sz');
+    for(var m=0;m<ql.length;m++) ql[m].classList.toggle('on', +ql[m].getAttribute('data-v')===SET.size);
+  }
+
+  function openDrawer(){
+    el.drawer.classList.add('on'); el.scrim.classList.add('on');
+    el.drawer.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden';
+  }
+  function closeDrawer(){
+    el.drawer.classList.remove('on'); el.scrim.classList.remove('on');
+    el.drawer.setAttribute('aria-hidden','true'); document.body.style.overflow='';
+    el.fontMenu.classList.remove('show'); el.fontSel.classList.remove('open');
+  }
+
+  el.setBtn.addEventListener('click', openDrawer);
+  el.x.addEventListener('click', closeDrawer);
+  el.scrim.addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDrawer(); });
+
+  el.fontSel.addEventListener('click', function(){
+    el.fontSel.classList.toggle('open'); el.fontMenu.classList.toggle('show');
+  });
+  el.fontMenu.addEventListener('click', function(e){
+    var b=e.target.closest('.fi'); if(!b) return;
+    SET.font=b.getAttribute('data-f');
+    el.fontMenu.classList.remove('show'); el.fontSel.classList.remove('open');
+    paint(); save();
+  });
+
+  function setSize(v){
+    v=Math.round(v); if(v<12) v=12; if(v>46) v=46;
+    SET.size=v; paint(); save();
+  }
+  el.rng.addEventListener('input', function(){ setSize(+el.rng.value); });
+  document.getElementById('minus').addEventListener('click', function(){ setSize(SET.size-1); });
+  document.getElementById('plus').addEventListener('click', function(){ setSize(SET.size+1); });
+  el.quick.addEventListener('click', function(e){
+    var b=e.target.closest('.sz'); if(!b) return; setSize(+b.getAttribute('data-v'));
+  });
+
+  el.choc.addEventListener('click', function(e){
+    var b=e.target.closest('.ch'); if(!b) return;
+    SET.scheme=b.getAttribute('data-id'); paint(); save();
+  });
+
+  el.swNight.addEventListener('click', function(){
+    if(SET.auto) return;
+    SET.night=!SET.night; paint(); save();
+  });
+  el.swAuto.addEventListener('click', function(){
+    SET.auto=!SET.auto; paint(); save();
+  });
+  if(mql) {
+    var onSys=function(){ if(SET.auto) paint(); };
+    if(mql.addEventListener) mql.addEventListener('change', onSys);
+    else if(mql.addListener) mql.addListener(onSys);
+  }
+
+  /* 急救重置：字体 / 字号 / 配色 / 夜间，一次全回默认 */
+  var toast=document.getElementById('toast'), toastT=null;
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    SET={font:'chill', size:15, scheme:'baokan', night:false, auto:false};
+    try{ localStorage.removeItem('np-set'); }catch(e){}
+    el.fontMenu.classList.remove('show');
+    el.fontSel.classList.remove('open');
+    paint();
+    toast.classList.add('on');
+    clearTimeout(toastT);
+    toastT=setTimeout(function(){ toast.classList.remove('on'); }, 1400);
+  });
+
+  paint();
+
+  /* ---------- 分享 ---------- */
+  var shWrap=document.getElementById('shWrap'), shText=document.getElementById('shText'),
+      shCopy=document.getElementById('shCopy'), shTmr=null;
+  function openShare(id){
+    var x=SHARE[+id]; if(!x) return;
+    var LF=String.fromCharCode(10);
+    var s='标题：'+x.t+LF+'正文：'+x.d+(x.u?LF+'原文链接：'+x.u:'');
+    shText.textContent=s;
+    shText.scrollTop=0;
+    shCopy.textContent='复制文字';
+    shWrap.classList.add('on');
+    shWrap.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+  function closeShare(){
+    shWrap.classList.remove('on');
+    shWrap.setAttribute('aria-hidden','true');
+    if(!document.getElementById('drawer').classList.contains('on')) document.body.style.overflow='';
+  }
+  document.addEventListener('click', function(e){
+    var b=e.target.closest('.share');
+    if(!b) return;
+    e.preventDefault();
+    openShare(b.getAttribute('data-si'));
+  });
+  document.getElementById('shMask').addEventListener('click', closeShare);
+  document.getElementById('shX').addEventListener('click', closeShare);
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeShare(); });
+  shCopy.addEventListener('click', function(){
+    var s=shText.textContent;
+    function ok(){ shCopy.textContent='已复制'; clearTimeout(shTmr);
+      shTmr=setTimeout(function(){ shCopy.textContent='复制文字'; },1600); }
+    function fb(){
+      var ta=document.createElement('textarea');
+      ta.value=s; ta.setAttribute('readonly','');
+      ta.style.position='fixed'; ta.style.top='-999px'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,s.length);
+      try{ document.execCommand('copy'); ok(); }catch(e){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(s).then(ok, fb);
+    } else fb();
+  });
+
+  var TODAY="2026年12月29日", SKEY='np-saved';
+  function getSaved(){ try{ var a=JSON.parse(localStorage.getItem(SKEY)||'[]'); return Array.isArray(a)?a:[]; }catch(e){ return []; } }
+  function setSaved(a){ try{ localStorage.setItem(SKEY, JSON.stringify(a)); }catch(e){} }
+  function esc(s){ return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function renderSaved(){
+    var el=document.getElementById('savedList'); if(!el) return;
+    var arr=getSaved();
+    if(!arr.length){ el.innerHTML='<p class="empty">还没有存过东西。<br>每条新闻下面有个「存」，点了就留在这儿，明天换版也带不走它。</p>'; return; }
+    el.innerHTML=arr.map(function(x,i){
+      return '<div class="item"><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+'</p>'
+        +(x.note?'<div class="note"><b>注</b> '+esc(x.note)+'</div>':'')
+        +'<div class="irow">'+(x.u?'<a class="more" href="'+esc(x.u)+'" target="_blank" rel="noopener">原文</a>':'')
+        +'<span class="sdate">'+esc(x.ts||'')+'</span>'
+        +'<button class="del" type="button" data-i="'+i+'">删</button></div></div>';
+    }).join('');
+  }
+  (function markSaved(){
+    var arr=getSaved(); if(!arr.length) return;
+    [].forEach.call(document.querySelectorAll('.panel:not([data-id=saved]) .item'), function(it){
+      var h=it.querySelector('h3'); if(!h) return;
+      var a=it.querySelector('.more');
+      var t=h.textContent, u=a?a.getAttribute('href'):'';
+      if(arr.some(function(x){ return x.t===t && x.u===u; })){
+        var b=it.querySelector('.save'); if(b){ b.classList.add('on'); b.textContent='已存'; }
+      }
+    });
+  })();
+  document.addEventListener('click', function(e){
+    var b=e.target.closest('.save');
+    if(b){
+      var it=b.closest('.item'); if(!it) return;
+      var h=it.querySelector('h3'), pp=it.querySelector('p');
+      var a=it.querySelector('.more'), nn=it.querySelector('.note');
+      var obj={t:h?h.textContent:'', d:pp?pp.textContent:'', u:a?a.getAttribute('href'):'',
+               note:nn?nn.textContent.replace(/^注/,'').trim():'', ts:TODAY};
+      var arr=getSaved();
+      var idx=-1; for(var i=0;i<arr.length;i++){ if(arr[i].t===obj.t && arr[i].u===obj.u){ idx=i; break; } }
+      if(idx>=0){ arr.splice(idx,1); b.classList.remove('on'); b.textContent='存'; }
+      else { arr.unshift(obj); b.classList.add('on'); b.textContent='已存'; }
+      setSaved(arr); renderSaved(); return;
+    }
+    var d=e.target.closest('.del');
+    if(d){
+      var k=parseInt(d.getAttribute('data-i'),10);
+      var arr2=getSaved(); if(!isNaN(k)) arr2.splice(k,1);
+      setSaved(arr2); renderSaved();
+    }
+  });
+
+  var tabs=[].slice.call(document.querySelectorAll('.chip[data-id]'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  var lastTab='head';
+
+  function activate(id){
+    lastTab=id;
+    tabs.forEach(function(b){ b.classList.toggle('on', b.dataset.id===id); });
+    panels.forEach(function(p){ p.classList.toggle('on', p.dataset.id===id); });
+    if(id==='saved') renderSaved();
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+
+  /* ---- 下拉：同时只开一个 ---- */
+  var allPanel=document.getElementById('allPanel'), datePanel=document.getElementById('datePanel');
+  var allBtn=document.getElementById('allBtn'), dateBtn=document.getElementById('dateBtn');
+  function closeDD(){
+    allPanel.classList.remove('on'); datePanel.classList.remove('on');
+    allBtn.classList.remove('act'); dateBtn.classList.remove('act');
+  }
+  function place(panel, anchor, cover){
+    var host=panel.parentNode.getBoundingClientRect();
+    var a=anchor.getBoundingClientRect();
+    var w=panel.offsetWidth || 240;
+    var left=a.left-host.left;
+    var maxLeft=host.width-w-8;
+    if(left<8) left=8;
+    if(left>maxLeft) left=maxLeft;
+    panel.style.left=left+'px';
+    panel.style.top=(cover ? a.top-host.top : a.bottom-host.top+6)+'px';
+  }
+  function openDD(which){
+    var wasOpen = (which==='all' ? allPanel.classList.contains('on') : datePanel.classList.contains('on'));
+    closeDD();
+    if(wasOpen) return;                    // 再点一次就收
+    if(which==='all'){
+      allPanel.classList.add('on'); allBtn.classList.add('act');
+      [].forEach.call(allPanel.querySelectorAll('.cell'), function(c){
+        c.classList.toggle('on', c.getAttribute('data-id')===lastTab);
+      });
+      place(allPanel, allBtn);
+    }
+    else {
+      datePanel.classList.add('on'); dateBtn.classList.add('act');
+      loadArchive(); place(datePanel, dateBtn, true);   // 盖住日期本身，由条头替代
+    }
+  }
+  window.addEventListener('resize', function(){
+    if(allPanel.classList.contains('on')) place(allPanel, allBtn);
+    if(datePanel.classList.contains('on')) place(datePanel, dateBtn, true);
+  });
+  allBtn.addEventListener('click', function(e){ e.stopPropagation(); openDD('all'); });
+  dateBtn.addEventListener('click', function(e){ e.stopPropagation(); openDD('date'); });
+  allPanel.addEventListener('click', function(e){ e.stopPropagation(); });
+  datePanel.addEventListener('click', function(e){ e.stopPropagation(); });
+  document.addEventListener('click', function(){ closeDD(); });
+
+  /* ---- 全部栏目 ---- */
+  allPanel.innerHTML = '<div class="grid">' + ALL_TABS.map(function(t){
+    return '<button class="cell'+(t.fn?' fn':'')+'" type="button" data-id="'+t.id+'">'+t.name+'</button>';
+  }).join('') + '</div>';
+  allPanel.addEventListener('click', function(e){
+    var b=e.target.closest('.cell'); if(!b) return;
+    var id=b.getAttribute('data-id');
+    closeDD();
+    document.getElementById('q').value='';
+    document.getElementById('searchbx').classList.remove('has');
+    document.body.classList.remove('searching');
+    activate(id);
+  });
+
+  /* ---- 往期窄条（整份索引已内嵌，不用再请求）---- */
+  function loadArchive(){
+    var head='<div class="dh"><div class="l1"><span class="d">'+esc(TODAY)+'</span><span class="cv">▴</span></div>'
+           + '<div class="l2">'+esc(WEEKDAY)+' · '+esc(ISSUE)+'</div></div>';
+    if(!ARCHIVE.length){ datePanel.innerHTML=head+'<div class="smore">还没有往期</div>'; return; }
+    datePanel.innerHTML = head + ARCHIVE.map(function(it){
+      return '<div class="srow'+(it.cur?' cur':'')+'" data-href="'+esc(it.href)+'">'
+           + '<span class="no">'+esc(it.no)+'</span><span class="dt">'+esc(it.label)+'</span>'
+           + '<span class="ct">'+esc(it.count)+'</span></div>';
+    }).join('') + '<div class="smore">点任意一期翻看</div>';
+  }
+  datePanel.addEventListener('click', function(e){
+    var r=e.target.closest('.srow'); if(!r) return;
+    var h=r.getAttribute('data-href');
+    closeDD();
+    if(h) location.href=h;
+  });
+
+  /* ---- 搜索本期 ---- */
+  var q=document.getElementById('q'), clr=document.getElementById('qclr');
+  var sres=document.getElementById('searchResults'), sbx=document.getElementById('searchbx');
+  function hl(safe, kws){
+    var out=safe;
+    kws.forEach(function(k){
+      if(!k) return;
+      var lower=out.toLowerCase(), kl=k.toLowerCase();
+      var pos=0, res='', found=false;
+      while(true){
+        var i=lower.indexOf(kl,pos);
+        if(i<0) break;
+        res += out.slice(pos,i) + '<mark>' + out.slice(i,i+k.length) + '</mark>';
+        pos = i + k.length; found = true;
+      }
+      if(found) out = res + out.slice(pos);
+    });
+    return out;
+  }
+  function score(kw,text){
+    var k=kw.toLowerCase(), t=(text||'').toLowerCase();
+    if(!k||!t) return 0;
+    if(t.indexOf(k)>=0) return 1;
+    if(k.length<2) return 0;
+    var hit=0, total=k.length-1;
+    for(var i=0;i<total;i++){ if(t.indexOf(k.substr(i,2))>=0) hit++; }
+    return hit/total;
+  }
+  function runSearch(){
+    var raw=q.value.trim();
+    sbx.classList.toggle('has', raw.length>0);
+    if(!raw){
+      document.body.classList.remove('searching');
+      activate(lastTab||'head');
+      return;
+    }
+    document.body.classList.add('searching');
+    closeDD();
+    var kws=raw.split(' ').filter(Boolean).slice(0,12);
+    var hits=[];
+    ISSUE_ITEMS.forEach(function(it){
+      var best=0;
+      kws.forEach(function(k){
+        var s=Math.max(score(k,it.t), score(k,it.d)*0.95);
+        if(s>best) best=s;
+      });
+      if(best>=0.6) hits.push({it:it,s:best});
+    });
+    hits.sort(function(a,b){ return b.s-a.s; });
+    if(!hits.length){
+      sres.innerHTML='<div class="empty">本期没找到「'+esc(raw)+'」。<br>换个词，或者点日期翻往期。</div>';
+    } else {
+      sres.innerHTML='<div class="scount">本期匹配 <b>'+hits.length+'</b> 条 · 关键字 <b>'+esc(kws.join(' '))+'</b></div>'
+        + hits.map(function(h){
+            var it=h.it;
+            var link=it.u?'<a class="more" href="'+esc(it.u)+'" target="_blank" rel="noopener">原文 ↗</a>':'';
+            return '<div class="sitem"><div class="where">'+esc(it.tab)+'</div>'
+              + '<h3>'+hl(esc(it.t),kws)+'</h3>'
+              + (it.d?'<p>'+hl(esc(it.d),kws)+'</p>':'')
+              + (link?'<div class="irow">'+link+'</div>':'') + '</div>';
+          }).join('');
+    }
+    tabs.forEach(function(b){ b.classList.remove('on'); });
+    panels.forEach(function(p){ p.classList.toggle('on', p.dataset.id==='search'); });
+  }
+  var qtimer=null;
+  q.addEventListener('input', function(){
+    clearTimeout(qtimer);
+    qtimer=setTimeout(runSearch,120);
+  });
+  q.addEventListener('focus', function(){ closeDD(); });
+  clr.addEventListener('click', function(e){
+    e.preventDefault(); e.stopPropagation();
+    q.value=''; q.focus(); runSearch();
+  });
+
+  tabs.forEach(function(b){ b.addEventListener('click',function(){
+    q.value=''; sbx.classList.remove('has'); document.body.classList.remove('searching');
+    activate(b.dataset.id);
+  }); });
+
+  var start=localStorage.getItem('np-tab');
+  if(!start || !document.querySelector('.panel[data-id="'+start+'"]')) start='head';
+  activate(start);
+})();
+</script>
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){
+    navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(function(){});
+  });
+}
+</script>
+<script>/* 730pm · 朗读：点击才生成，生成完才播，音频缓存在本机 IndexedDB */
+(function () {
+  var CKEY = 'np-tts';
+  var cfg = { mode: 'minimax', key: '', group: '', voice: '', model: '', speed: 1, rate: 1, proxy: '' };
+  var DEF_MODEL = { minimax: 'speech-2.6-hd', fish: 's2-pro', volc: 'seed-tts-2.0', eleven: 'eleven_multilingual_v2' };
+  var DEF_VOICE = { minimax: 'female-shaonv', fish: '', volc: 'zh_female_vv_uranus_bigtts', eleven: '21m00Tcm4TlvDq8ikWAM' };
+  var MODELS = {
+    minimax: ['speech-2.8-hd', 'speech-2.8-turbo', 'speech-2.6-hd', 'speech-2.6-turbo',
+              'speech-02-hd', 'speech-02-turbo', 'speech-01-hd', 'speech-01-turbo'],
+    fish: ['s2.1-pro', 's2-pro', 's1'],
+    volc: ['seed-tts-2.0', 'seed-icl-2.0'],
+    eleven: ['eleven_multilingual_v2', 'eleven_turbo_v2_5', 'eleven_flash_v2_5']
+  };
+
+  /* 繁 -> 简：念之前先转，免得模型按粤语读 */
+  var T2S = '丟丢丣卯並并乗乘乹干乾干亁干亂乱亙亘亝斋亞亚亱夜亷廉亾亡佇伫佈布佔占併并來来侖仑侶侣侷局俁俣係系俔伣俠侠俥伡俬私俻备倀伥倆俩倈俫倉仓個个倐倏們们倖幸倣仿倫伦倲㑈倸睬偉伟偑㐽側侧偵侦偽伪傌㐷傑杰傖伧傘伞備备傚效傢家傭佣傯偬傳传傴伛債债傷伤傾倾僂偻僅仅僉佥僊仙働动僑侨僕仆僞伪僥侥僨偾僱雇價价儀仪儁俊儂侬億亿儈侩儉俭儌侥儎傤儐傧儔俦儕侪儘尽償偿優优儲储儷俪儸㑩儺傩儻傥儼俨兇凶兌兑兎兔兒儿兗兖兠兜內内兩两冄冉冊册冐冒冑胄冪幂冺泯凈净凍冻凜凛凢凡凱凯凴凭別别刦劫刧劫刪删刼劫剄刭則则剉锉剋克剎刹剏创剗刬剙创剛刚剝剥剮剐剳札剴剀創创剷铲剹戮劃划劄札劇剧劉刘劊刽劌刿劍剑劏㓥劑剂劒剑劚㔉効效勁劲勅敕勌倦動动務务勛勋勝胜勞劳勢势勦剿勩勚勱劢勳勋勵励勸劝勻匀匟炕匭匦匯汇匱匮匲奁匳奁區区協协卹恤卻却卽即厀膝厙厍厠厕厤历厭厌厰厂厲厉厴厣參参叄叁叢丛吒咤吚咿吳吴吶呐呂吕呌叫呪咒咊和咼呙員员哶咩唄呗唕唣唘启唚吣唸念啎忤問问啑喋啓启啗啖啞哑啟启啢唡啣衔喎㖞喚唤喪丧喫吃喬乔單单喲哟嗁啼嗆呛嗇啬嗊唝嗎吗嗚呜嗩唢嗶哔嘆叹嘍喽嘑呼嘓啯嘔呕嘖啧嘗尝嘜唛嘠嘎嘩哗嘮唠嘯啸嘰叽嘵哓嘷嗥嘸呒嘽啴噁恶噉啖噓嘘噚㖊噝咝噠哒噥哝噦哕噯嗳噲哙噴喷噸吨噹当嚀咛嚇吓嚌哜嚐尝嚕噜嚙啮嚥咽嚦呖嚨咙嚮向嚲亸嚳喾嚴严嚶嘤囀啭囁嗫囂嚣囅冁囈呓囉啰囌苏囑嘱囓啮囙因囪囱圅函圇囵國国圍围園园圓圆圖图團团坿附垜垛垻坝埡垭埰采執执堅坚堊垩堖垴堝埚堯尧報报場场塊块塋茔塏垲塒埘塗涂塚冢塟葬塢坞塤埙塲场塵尘塹堑墊垫墖塔墜坠墮堕墰坛墳坟墶垯墻墙墾垦壇坛壋垱壎埙壓压壘垒壙圹壚垆壜坛壞坏壟垄壠垅壢坜壩坝壪塆壯壮壺壶壻婿壼壸壽寿夘卯夠够夢梦夥伙夾夹奐奂奧奥奩奁奪夺奬奖奮奋奼姹妝妆妬妒妳你妷侄姉姊姍姗姙妊姦奸姪侄姸妍娛娱婁娄婣姻婦妇婬淫婭娅媍妇媧娲媯妫媰㛀媼媪媽妈媿愧嫋袅嫗妪嫰嫩嫵妩嫺娴嫻娴嫿婳嬀妫嬃媭嬈娆嬋婵嬌娇嬙嫱嬝袅嬡嫒嬤嬷嬪嫔嬭奶嬰婴嬸婶嬾懒孃娘孋㛤孌娈孫孙學学孼孽孿孪宂冗宮宫寀采寃冤寑寝寢寝實实寧宁審审寫写寬宽寳宝寵宠寶宝尅克將将專专尋寻對对導导尒尔尙尚尟鲜尠鲜尷尴屆届屍尸屓屃屛屏屜屉屢屡層层屨屦屬属屭屃岅坂岡冈峝峒峯峰峴岘島岛峽峡崍崃崑昆崗岗崙仑崢峥崬岽嵐岚嵗岁嵾㟥嶁嵝嶃崭嶄崭嶇岖嶔嵚嶗崂嶠峤嶢峣嶧峄嶨峃嶮崄嶸嵘嶺岭嶼屿嶽岳巋岿巒峦巔巅巖岩巰巯巵卮巹卺帀匝帋纸帥帅師师帬裙帳帐帶带幀帧幃帏幇帮幑徽幓㡎幗帼幘帻幙幕幚帮幟帜幣币幫帮幬帱幹干幾几庫库庻庶庽寓廁厕廂厢廄厩廈厦廎庼廐厩廕荫廚厨廝厮廟庙廠厂廡庑廢废廣广廩廪廬庐廳厅廵巡廹迫廻回弒弑弔吊弳弪張张強强彆别彈弹彌弥彎弯彔录彙汇彞彝彠彟彥彦彫雕彲彨彿佛徃往後后徑径從从徠徕徧遍復复徵征徹彻怱匆怳恍恆恒恠怪恡吝恥耻悅悦悞悮悤匆悵怅悶闷悽凄惏婪惡恶惥恿惱恼惲恽惷蠢惻恻愛爱愜惬愨悫愴怆愷恺愽博愾忾慄栗態态慍愠慘惨慙惭慚惭慟恸慣惯慤悫慪怄慫怂慮虑慳悭慴慑慶庆慺㥪慼戚慽戚慾欲憂忧憇憩憊惫憍㤭憐怜憑凭憒愦憖慭憚惮憤愤憫悯憮怃憲宪憶忆懇恳應应懌怿懍懔懞蒙懟怼懣懑懤㤽懧㤖懨恹懲惩懶懒懷怀懸悬懺忏懼惧懾慑戀恋戇戆戔戋戞戛戧戗戩戬戰战戱戯戲戏戶户戹厄扞捍抝拗拋抛拚拼挩捝挱挲挵弄挾挟捄救捨舍捫扪捱挨捲卷掃扫掄抡掆㧏掗挜掙挣掛挂採采掽碰揀拣揑捏揚扬換换揫揪揮挥揯搄揷插揹背搆构搇揿搉榷損损搖摇搗捣搤扼搥捶搨拓搯掏搵揾搶抢搾榨摃扛摑掴摜掼摟搂摯挚摳抠摶抟摺折摻掺撈捞撏挦撐撑撓挠撝㧑撟挢撡操撣掸撥拨撦扯撫抚撲扑撳揿撻挞撾挝撿捡擁拥擄掳擇择擊击擋挡擓㧟擔担擕携據据擠挤擣捣擥㧛擧举擬拟擯摈擰拧擱搁擲掷擴扩擷撷擺摆擻擞擼撸擽㧰擾扰攄摅攆撵攏拢攔拦攖撄攙搀攛撺攜携攝摄攢攒攣挛攤摊攩挡攪搅攬揽攷考敂叩敍叙敎教敓敚敗败敘叙敵敌數数敺驱斂敛斃毙斆敩斕斓斬斩斷断於于旂旗旣既旤祸旹时旾春昇升昬昏時时晉晋晝昼暈晕暉晖暘旸暢畅暫暂暱昵曄晔曆历曇昙曉晓曏向曖暧曠旷曡叠曨昽曬晒書书會会朞期朢望朧胧朮术朶朵東东杴锨枱台枴拐柵栅柺拐査查栁柳栞刊栢柏栰筏桒桑桮杯桺柳桿杆梔栀梘枧條条梟枭梲棁棄弃棊棋棖枨棗枣棟栋棡㭎棧栈棲栖棶梾椏桠椗碇椲㭏椶棕椷缄椾笺楊杨楓枫楥楦楨桢業业極极榘矩榦干榪杩榮荣榲榅榿桤構构槍枪槓杠槕桌槤梿槧椠槨椁槮椮槳桨槶椢槼椝樁桩樂乐樅枞樑梁樓楼標标樞枢樢㭤樣样樧榝樫㭴樳桪樸朴樹树樺桦樿椫橈桡橋桥橜橛機机橢椭橫横檁檩檉柽檔档檜桧檟槚檢检檣樯檮梼檯台檳槟檸柠檻槛櫃柜櫈凳櫓橹櫚榈櫛栉櫝椟櫞橼櫟栎櫥橱櫧槠櫨栌櫪枥櫫橥櫬榇櫱蘖櫳栊櫸榉櫻樱欄栏欅榉權权欏椤欒栾欖榄欝郁欞棂欵款欽钦歎叹歐欧歛敛歟欤歡欢歲岁歴历歷历歸归歿殁殀夭殘残殞殒殤殇殨㱮殫殚殭僵殮殓殯殡殰㱩殲歼殺杀殻壳殼壳毀毁毆殴毧绒毬球毿毵氂牦氈毡氊毡氌氇氣气氫氢氬氩氳氲氷冰氾泛汎泛汙污汚污決决沒没沖冲況况泝溯洩泄洶汹浹浃涇泾涖莅涗涚涼凉淒凄淚泪淛浙淥渌淨净淩凌淪沦淵渊淶涞淺浅渖沈渙涣減减渢沨渦涡測测渾浑湊凑湞浈湧涌湯汤湼涅溈沩準准溝沟溫温溮浉溳涢溼湿滄沧滅灭滌涤滎荥滙汇滛淫滬沪滯滞滲渗滷卤滸浒滻浐滾滚滿满漁渔漊溇漚沤漢汉漣涟漬渍漲涨漵溆漸渐漿浆潁颍潄漱潑泼潔洁潙沩潚㴋潛潜潤润潯浔潰溃潷滗潿涠澀涩澁涩澆浇澇涝澐沄澗涧澠渑澤泽澦滪澩泶澮浍澱淀澾㳠濁浊濃浓濄㳡濇涩濕湿濘泞濚溁濛蒙濜浕濟济濤涛濧㳔濫滥濰潍濱滨濶阔濺溅濼泺濾滤瀂澛瀅滢瀆渎瀇㲿瀉泻瀋沈瀏浏瀕濒瀘泸瀝沥瀟潇瀠潆瀦潴瀧泷瀨濑瀰弥瀲潋瀾澜灃沣灄滠灋法灑洒灕漓灘滩灝灏灠漤灡㳕灣湾灤滦灧滟灩滟災灾為为烏乌烖灾烴烃無无煉炼煑煮煒炜煗暖煙烟煢茕煥焕煩烦煬炀煱㶽熅煴熈熙熒荧熗炝熱热熲颎熾炽燁烨燄焰燈灯燉炖燒烧燙烫燜焖營营燦灿燬毁燭烛燴烩燶㶶燻熏燼烬燾焘爍烁爐炉爗烨爛烂爭争爲为爺爷爾尔牀床牆墙牋笺牎窗牐闸牓榜牕窗牘牍牠它牴抵牽牵犖荦犛牦犢犊犧牺狀状狥徇狹狭狽狈猂悍猙狰猨猿猶犹猻狲獁犸獃呆獄狱獅狮獎奖獘毙獧狷獨独獪狯獫猃獮狝獰狞獱㺍獲获獵猎獷犷獸兽獺獭獻献獼猕玀猡玅妙現现琖盏琱雕琺珐琿珲瑇玳瑋玮瑒玚瑣琐瑤瑶瑩莹瑪玛瑯琅瑲玱璉琏璡琎璢瑠璣玑璦瑷璫珰璯㻅環环璵玙璸瑸璽玺璿璇瓊琼瓏珑瓔璎瓚瓒甌瓯甎砖甕瓮甖罂甞尝產产産产甦苏甯宁畂亩畆亩畝亩畢毕畧略畫画畮亩異异畱留畵画當当疇畴疊叠疎疏疘肛疿痱痐蛔痙痉痠酸痲痳痺痹痾疴瘂痖瘉愈瘋疯瘍疡瘓痪瘖喑瘞瘗瘡疮瘧疟瘮瘆瘲疭瘺瘘瘻瘘療疗癄憔癅瘤癆痨癇痫癈废癉瘅癒愈癘疠癟瘪癡痴癢痒癤疖癥症癧疬癩癞癬癣癭瘿癮瘾癰痈癱瘫癲癫發发皁皂皐皋皚皑皜皓皰疱皷鼓皸皲皺皱盃杯盇盍盌碗盜盗盞盏盡尽監监盤盘盧卢盪荡眎视眞真眡视眥眦眾众睏困睜睁睞睐睠眷睪睾瞇眯瞖翳瞘眍瞜䁖瞞瞒瞭了瞶瞆瞼睑矁瞅矇蒙矓眬矙瞰矚瞩矯矫矽硅砲炮硃朱硜硁硤硖硨砗硯砚碕埼碩硕碪砧碭砀碸砜確确碼码碽䂵磑硙磚砖磟碌磠硵磣碜磧碛磯矶磽硗磾䃅礄硚礆硷礎础礙碍礦矿礪砺礫砾礬矾礱砻祕秘祘算祿禄禍祸禎祯禕祎禡祃禦御禪禅禮礼禰祢禱祷禿秃秈籼秊年秌秋秖只稅税稈秆稉粳稏䅉稜棱稟禀稬糯稭秸種种稱称稾稿穀谷穇䅟穌稣積积穎颖穠秾穡穑穢秽穤糯穨颓穩稳穫获穭穞穽阱窓窗窩窝窪洼窮穷窯窑窰窑窵窎窶窭窺窥窻窗竄窜竅窍竇窦竈灶竊窃竝并竢俟竪竖競竞筆笔筍笋筞策筧笕筩筒筯箸筴䇲箇个箋笺箏筝箒帚箠棰節节範范築筑篋箧篔筼篛箬篠筿篤笃篩筛篳筚簀箦簍篓簑蓑簒篡簞箪簡简簣篑簫箫簮簪簷檐簹筜簽签簾帘籃篮籌筹籐藤籔䉤籙箓籛篯籜箨籟籁籠笼籤签籩笾籪簖籬篱籮箩籲吁粃秕粧妆粵粤糉粽糝糁糞粪糧粮糰团糲粝糴籴糶粜糹纟糾纠紀纪紂纣約约紅红紆纡紇纥紈纨紉纫紋纹納纳紐纽紓纾純纯紕纰紖纼紗纱紘纮紙纸級级紛纷紜纭紝纴紡纺紥扎紬䌷紮扎細细紱绂紲绁紳绅紵纻紹绍紺绀紼绋紿绐絀绌終终絃弦組组絅䌹絆绊絎绗絏绁結结絕绝絛绦絝绔絞绞絡络絢绚給给絨绒絰绖統统絲丝絳绛絶绝絹绢綁绑綃绡綆绠綈绨綉绣綌绤綏绥綐䌼綑捆經经綜综綞缍綠绿綢绸綣绻綫线綬绶維维綯绹綰绾綱纲網网綳绷綴缀綵彩綸纶綹绺綺绮綻绽綽绰綾绫綿绵緄绲緇缁緊紧緋绯緐繁緑绿緒绪緓绬緔绱緗缃緘缄緙缂線线緜绵緝缉緞缎締缔緡缗緣缘緥褓緦缌編编緩缓緬缅緯纬緱缑緲缈練练緶缏緹缇緻致緼缊縈萦縉缙縊缢縋缒縐绉縑缣縕缊縗缞縛缚縝缜縞缟縟缛縣县縧绦縫缝縭缡縮缩縱纵縲缧縳䌸縴纤縵缦縶絷縷缕縹缥總总績绩繃绷繅缫繆缪繒缯織织繕缮繖伞繙翻繚缭繞绕繡绣繢缋繦襁繩绳繪绘繫系繭茧繮缰繯缳繰缲繳缴繸䍁繹绎繼继繽缤繾缱繿䍀纇颣纈缬纊纩續续纍累纏缠纓缨纔才纖纤纘缵纜缆缐线缽钵罃䓨罇樽罈坛罋瓮罌罂罎坛罰罚罵骂罷罢罸罚羅罗羆罴羈羁羋芈羗羌羢绒羣群羥羟羨羡義义羶膻翄翅習习翫玩翬翚翶翱翹翘翽翙耡锄耬耧耮耢聖圣聞闻聯联聰聪聲声聳耸聵聩聶聂職职聹聍聽听聾聋肅肃肎肯肐胳肧胚胷胸脃脆脅胁脇胁脈脉脗吻脛胫脣唇脩修脫脱脹胀腁胼腎肾腖胨腡脶腦脑腫肿腳脚腸肠膃腽膓肠膕腘膚肤膞䏝膠胶膩腻膽胆膾脍膿脓臈腊臉脸臋臀臍脐臏膑臕膘臘腊臙胭臚胪臝裸臟脏臠脔臢臜臥卧臨临臯皋臺台與与興兴舉举舊旧舖铺舘馆舩船艙舱艢樯艤舣艦舰艪橹艫舻艱艰艷艳芲花芻刍茘荔茲兹荊荆荳豆莊庄莖茎莢荚莧苋菫堇華华菴庵菸烟萇苌萊莱萬万萲萱萴荝萵莴葉叶葒荭葠参葤荮葦苇葯药葷荤蒐搜蒓莼蒔莳蒕蒀蒞莅蒼苍蓀荪蓆席蓋盖蓡参蓮莲蓯苁蓴莼蓽荜蔔卜蔕蒂蔘参蔞蒌蔣蒋蔥葱蔦茑蔭荫蕁荨蕆蒇蕎荞蕒荬蕓芸蕕莸蕘荛蕚萼蕢蒉蕩荡蕪芜蕭萧蕷蓣蕿萱薀蕰薈荟薊蓟薌芗薑姜薔蔷薘荙薟莶薦荐薩萨薳䓕薴苧薵䓓薹苔薺荠藍蓝藎荩藝艺藥药藪薮藭䓖藴蕴藶苈藹蔼藺蔺藼萱蘀萚蘄蕲蘆芦蘇苏蘊蕴蘋苹蘐萱蘓苏蘚藓蘞蔹蘢茏蘤花蘭兰蘺蓠蘿萝虆蔂處处虛虚虜虏號号虧亏虯虬蚘蛔蛕蛔蛺蛱蛻蜕蜆蚬蜋螂蜖蛔蜨蝶蝕蚀蝟猬蝦虾蝨虱蝯猿蝱虻蝸蜗螄蛳螎融螞蚂螡蚊螢萤螮䗖螻蝼螿螀蟁蚊蟄蛰蟇蟆蟈蝈蟎螨蟣虮蟬蝉蟯蛲蟲虫蟶蛏蟻蚁蠁蚃蠅蝇蠆虿蠍蝎蠏蟹蠐蛴蠑蝾蠒茧蠔蚝蠟蜡蠣蛎蠨蟏蠭蜂蠱蛊蠶蚕蠻蛮衂衄衆众衇脉衊蔑術术衕同衚胡衛卫衝冲衞卫衺邪袞衮袟帙袵衽裊袅裌袷裏里補补裝装裠裙裡里製制複复褌裈褘袆褭袅褲裤褳裢褸褛褻亵襃褒襇裥襉裥襍杂襏袯襖袄襝裣襠裆襤褴襪袜襬摆襯衬襲袭襴襕覇霸覈核覊羁見见覎觃規规覓觅覔觅視视覘觇覡觋覥觍覦觎覩睹親亲覬觊覯觏覲觐覷觑覺觉覽览覿觌觀观觝抵觴觞觶觯觸触訁讠訂订訃讣計计訊讯訌讧討讨訐讦訒讱訓训訕讪訖讫託托記记訛讹訝讶訟讼訢䜣訣诀訥讷訩讻訪访設设許许訴诉訶诃診诊註注証证詁诂詆诋詎讵詐诈詒诒詔诏評评詖诐詗诇詘诎詛诅詞词詠咏詡诩詢询詣诣試试詩诗詫诧詬诟詭诡詮诠詰诘話话該该詳详詵诜詶酬詼诙詿诖誄诔誅诛誆诓誇夸誌志認认誑诳誒诶誕诞誖悖誘诱誚诮語语誠诚誡诫誣诬誤误誥诰誦诵誨诲說说説说誰谁課课誶谇誹诽誼谊誾訚調调諂谄諄谆談谈諉诿請请諍诤諏诹諑诼諒谅論论諗谂諛谀諜谍諝谞諞谝諡谥諢诨諤谔諦谛諧谐諫谏諭谕諮咨諱讳諳谙諶谌諷讽諸诸諺谚諼谖諾诺謀谋謁谒謂谓謄誊謅诌謊谎謌歌謎谜謐谧謔谑謖谡謗谤謙谦謚谥講讲謝谢謠谣謡谣謨谟謫谪謬谬謭谫謳讴謹谨謾谩譁哗證证譌讹譎谲譏讥譔撰譖谮識识譙谯譚谭譜谱譟噪譫谵譭毁譯译議议譴谴護护譸诪譼䛓譽誉譾谫讀读讁谪讅谉變变讋詟讌䜩讎雠讐雠讒谗讓让讕谰讖谶讚赞讜谠讞谳讬托谘咨豈岂豎竖豐丰豓艳豔艳豬猪豶豮貍狸貓猫貙䝙貛獾貝贝貞贞貟贠負负財财貢贡貧贫貨货販贩貪贪貫贯責责貯贮貰贳貲赀貳贰貴贵貶贬買买貸贷貺贶費费貼贴貽贻貿贸賀贺賁贲賂赂賃赁賄贿賅赅資资賈贾賉恤賊贼賑赈賒赊賓宾賕赇賙赒賚赉賛赞賜赐賞赏賠赔賡赓賢贤賣卖賤贱賦赋賧赕質质賫赍賬账賭赌賰䞐賴赖賵赗賷赍賺赚賻赙購购賽赛賾赜贄贽贅赘贇赟贈赠贊赞贋赝贍赡贏赢贐赆贓赃贔赑贖赎贗赝贛赣贜赃赬赪趂趁趕赶趙赵趨趋趲趱跡迹跥跺踁胫踐践踫碰踰逾踴踊蹌跄蹏蹄蹕跸蹟迹蹠跖蹣蹒蹤踪蹧糟蹵蹴蹺跷躂跶躉趸躊踌躋跻躍跃躎䟢躑踯躒跞躓踬躕蹰躚跹躡蹑躥蹿躦躜躪躏躭耽躳躬躶裸軀躯車车軋轧軌轨軍军軑轪軒轩軔轫軛轭軟软軤轷軫轸軲轱軸轴軹轵軺轺軻轲軼轶軾轼較较輅辂輇辁輈辀載载輊轾輒辄輓挽輔辅輕轻輙辄輛辆輜辎輝辉輞辋輟辍輥辊輦辇輩辈輪轮輬辌輭软輯辑輳辏輸输輻辐輼辒輾辗輿舆轀辒轂毂轄辖轅辕轆辘轉转轍辙轎轿轔辚轟轰轡辔轢轹轤轳辠罪辢辣辤辞辦办辭辞辮辫辯辩農农辳农迴回迻移逈迥逕迳這这連连逥回逩奔逬迸週周進进遉侦遊游運运過过達达違违遙遥遜逊遞递遠远遡溯適适遯遁遲迟遶绕遷迁選选遺遗遼辽邁迈還还邇迩邊边邏逻邐逦郟郏郵邮鄆郓鄉乡鄒邹鄔邬鄖郧鄧邓鄭郑鄰邻鄲郸鄴邺鄶郐鄺邝酇酂酈郦酖鸩酧酬醃腌醆盏醕醇醖酝醜丑醞酝醟蒏醣糖醫医醬酱醯酰醱酦醻酬醼宴釀酿釁衅釃酾釅酽釋释釐厘釒钅釓钆釔钇釕钌釗钊釘钉釙钋針针釣钓釤钐釦扣釧钏釩钒釬焊釵钗釷钍釹钕釺钎釾䥺鈀钯鈁钫鈃钘鈄钭鈅钥鈈钚鈉钠鈍钝鈎钩鈐钤鈑钣鈒钑鈔钞鈕钮鈞钧鈡钟鈣钙鈥钬鈦钛鈧钪鈮铌鈰铈鈳钶鈴铃鈷钴鈸钹鈹铍鈺钰鈽钚鈾铀鈿钿鉀钾鉄铁鉅巨鉆钻鉈铊鉉铉鉋铇鉍铋鉑铂鉕钷鉗钳鉚铆鉛铅鉞钺鉢钵鉤钩鉦钲鉨鿭鉬钼鉭钽鉲锎鉳锫鉶铏鉸铰鉺铒鉻铬鉿铪銀银銃铳銅铜銍铚銑铣銓铨銖铢銘铭銚铫銛铦銜衔銠铑銣铷銥铱銦铟銨铵銩铥銪铕銫铯銬铐銱铞銲焊銳锐銷销銹锈銻锑銼锉鋁铝鋂镅鋃锒鋅锌鋇钡鋌铤鋏铗鋒锋鋙铻鋝锊鋟锓鋣铘鋤锄鋥锃鋦锔鋨锇鋩铓鋪铺鋭锐鋮铖鋯锆鋰锂鋱铽鋶锍鋸锯鋼钢錁锞錄录錆锖錇锫錈锩錏铔錐锥錒锕錕锟錘锤錙锱錚铮錛锛錟锬錠锭錡锜錢钱錦锦錨锚錩锠錫锡錮锢錯错録录錳锰錶表錸铼錼镎鍀锝鍁锨鍃锪鍅钫鍆钔鍇锴鍈锳鍊炼鍋锅鍍镀鍔锷鍘铡鍚钖鍛锻鍠锽鍤锸鍥锲鍩锘鍫锹鍬锹鍰锾鍳鉴鍵键鍶锶鍺锗鍼针鍾钟鎂镁鎄锿鎇镅鎊镑鎌镰鎔镕鎖锁鎗枪鎘镉鎚锤鎛镈鎝锝鎡镃鎢钨鎣蓥鎦镏鎧铠鎩铩鎪锼鎬镐鎭镇鎮镇鎰镒鎲镋鎳镍鎵镓鎶鿔鎸镌鎻锁鎿镎鏃镞鏇旋鏈链鏌镆鏍镙鏐镠鏑镝鏗铿鏘锵鏜镗鏝镘鏞镛鏟铲鏡镜鏢镖鏤镂鏨錾鏰镚鏵铧鏷镤鏹镪鏺䥽鏽锈鐃铙鐋铴鐐镣鐒铹鐓镦鐔镡鐘钟鐙镫鐝镢鐠镨鐥䦅鐦锎鐧锏鐨镄鐫镌鐮镰鐯䦃鐲镯鐳镭鐵铁鐶镮鐸铎鐺铛鐿镱鑀锿鑄铸鑈鿭鑊镬鑌镔鑑鉴鑒鉴鑔镲鑕锧鑚钻鑛矿鑞镴鑠铄鑣镳鑤刨鑥镥鑭镧鑰钥鑱镵鑲镶鑵罐鑷镊鑹镩鑼锣鑽钻鑾銮鑿凿钁镢钂镋钜巨锺钟镟旋長长門门閂闩閃闪閆闫閈闬閉闭開开閌闶閎闳閏闰閑闲閒闲間间閔闵閘闸閙闹閡阂閣阁閤合閥阀閧哄閨闺閩闽閫阃閬阆閭闾閱阅閲阅閶阊閹阉閻阎閼阏閽阍閾阈閿阌闃阒闆板闇暗闈闱闊阔闋阕闌阑闍阇闐阗闒阘闓闿闔阖闕阙闖闯闚窥關关闞阚闠阓闡阐闢辟闤阛闥闼阨厄阬坑陗峭陘陉陜陕陝陕陞升陣阵陰阴陳陈陸陆陻堙陽阳陿狭隂阴隄堤隉陧隊队階阶隕陨隖坞際际隣邻隨随險险隯陦隱隐隴陇隷隶隸隶隻只雋隽雖虽雙双雛雏雜杂雞鸡離离難难雲云電电霑沾霢霡霧雾霽霁靂雳靄霭靆叇靈灵靉叆靚靓靜静靝靔靦腼靨靥靭韧靱韧鞀鼗鞏巩鞝绱鞦秋鞵鞋鞽鞒韁缰韃鞑韆千韈袜韉鞯韋韦韌韧韍韨韓韩韙韪韜韬韝鞲韞韫韤袜韮韭韻韵響响頁页頂顶頃顷項项順顺頇顸須须頊顼頌颂頎颀頏颃預预頑顽頒颁頓顿頗颇領领頜颌頟额頡颉頤颐頦颏頭头頮颒頰颊頲颋頴颕頷颔頸颈頹颓頻频頼赖頽颓顆颗顇悴顋腮題题額额顎颚顏颜顒颙顓颛顔颜願愿顙颡顛颠類类顢颟顥颢顦憔顧顾顫颤顬颥顯显顰颦顱颅顳颞顴颧風风颭飐颮飑颯飒颱台颳刮颶飓颸飔颺飏颻飖颼飕飀飗飃飘飄飘飆飙飈飚飛飞飜翻飠饣飢饥飣饤飤饲飥饦飩饨飪饪飫饫飭饬飯饭飱飧飲饮飴饴飼饲飽饱飾饰飿饳餁饪餃饺餄饸餅饼餈糍餉饷養养餌饵餎饹餏饻餑饽餒馁餓饿餕馂餖饾餘余餚肴餛馄餜馃餞饯餡馅館馆餬糊餱糇餳饧餵喂餶馉餷馇餹糖餺馎餻糕餼饩餽馈餾馏餿馊饁馌饃馍饅馒饈馐饉馑饊馓饋馈饌馔饍膳饑饥饒饶饗飨饜餍饝馍饞馋饢馕馀余馬马馭驭馮冯馱驮馳驰馴驯馹驲駁驳駈驱駐驻駑驽駒驹駔驵駕驾駘骀駙驸駛驶駝驼駟驷駡骂駢骈駭骇駰骃駱骆駸骎駿骏騁骋騂骍騅骓騌骔騍骒騎骑騏骐騐验騖骛騙骗騣鬃騤骙騧䯄騫骞騭骘騮骝騰腾騶驺騷骚騸骟騾骡驀蓦驁骜驂骖驃骠驄骢驅驱驊骅驌骕驍骁驏骣驕骄驗验驘骡驚惊驛驿驟骤驢驴驤骧驥骥驦骦驪骊驫骉骯肮骽腿骾鲠髈膀髏髅髒脏體体髕髌髖髋髥髯髮发鬀剃鬆松鬉鬃鬍胡鬚须鬢鬓鬥斗鬦斗鬧闹鬨哄鬩阋鬪斗鬮阄鬰郁鬱郁鬹鬶魎魉魘魇魚鱼魛鱽魢鱾魨鲀魯鲁魴鲂魷鱿魺鲄鮁鲅鮃鲆鮊鲌鮋鲉鮍鲏鮎鲇鮐鲐鮑鲍鮒鲋鮓鲊鮚鲒鮜鲘鮝鲞鮞鲕鮣䲟鮦鲖鮪鲔鮫鲛鮭鲑鮮鲜鮳鲓鮶鲪鮺鲝鯀鲧鯁鲠鯇鲩鯉鲤鯊鲨鯒鲬鯔鲻鯕鲯鯖鲭鯗鲞鯛鲷鯝鲴鯡鲱鯢鲵鯤鲲鯧鲳鯨鲸鯪鲮鯫鲰鯰鲶鯴鲺鯷鳀鯽鲫鯿鳊鰁鳈鰂鲗鰃鳂鰆䲠鰈鲽鰉鳇鰌䲡鰍鳅鰏鲾鰐鳄鰒鳆鰓鳃鰛鳁鰜鳒鰟鳑鰠鳋鰣鲥鰥鳏鰧䲢鰨鳎鰩鳐鰭鳍鰮鳁鰱鲢鰲鳌鰳鳓鰵鳘鰷鲦鰹鲣鰺鲹鰻鳗鰼鳛鰾鳔鱂鳉鱅鳙鱈鳕鱉鳖鱒鳟鱔鳝鱖鳜鱗鳞鱘鲟鱝鲼鱟鲎鱠鲙鱣鳣鱤鳡鱧鳢鱨鲿鱭鲚鱯鳠鱷鳄鱸鲈鱺鲡鳥鸟鳧凫鳩鸠鳬凫鳲鸤鳳凤鳴鸣鳶鸢鳾䴓鴆鸩鴇鸨鴈雁鴉鸦鴒鸰鴕鸵鴛鸳鴝鸲鴞鸮鴟鸱鴣鸪鴦鸯鴨鸭鴯鸸鴰鸹鴴鸻鴷䴕鴻鸿鴿鸽鵁䴔鵂鸺鵃鸼鵐鹀鵑鹃鵒鹆鵓鹁鵜鹈鵝鹅鵞鹅鵠鹄鵡鹉鵪鹌鵬鹏鵮鹐鵯鹎鵰雕鵲鹊鵶鸦鵷鹓鵾鹍鶄䴖鶇鸫鶉鹑鶊鹒鶓鹋鶖鹙鶘鹕鶚鹗鶡鹖鶥鹛鶩鹜鶪䴗鶬鸧鶯莺鶲鹟鶴鹤鶹鹠鶺鹡鶻鹘鶼鹣鶿鹚鷀鹚鷁鹢鷂鹞鷄鸡鷈䴘鷉䴘鷊鹝鷓鹧鷖鹥鷗鸥鷙鸷鷚鹨鷥鸶鷦鹪鷫鹔鷯鹩鷰燕鷲鹫鷳鹇鷴鹇鷸鹬鷹鹰鷺鹭鷽鸴鸂㶉鸇鹯鸊䴙鸌鹱鸎莺鸏鹲鸕鸬鸘鹴鸚鹦鸛鹳鸝鹂鸞鸾鹵卤鹹咸鹺鹾鹻碱鹼碱鹽盐麗丽麥麦麩麸麪面麫面麯曲麴曲麵面麹曲麺面麼么麽么黃黄黌黉點点黨党黲黪黴霉黶黡黷黩黽黾黿鼋鼂鼌鼃蛙鼇鳌鼈鳖鼉鼍鼕冬鼴鼹齊齐齋斋齎赍齏齑齒齿齔龀齕龁齗龂齙龅齜龇齟龃齠龆齡龄齣出齦龈齧啮齪龊齬龉齲龋齶腭齷龌龍龙龎厐龐庞龑䶮龔龚龕龛龜龟鿁䜤鿐䲤鿓鿒';
+  var TMAP = null;
+  function simp(s) {
+    if (!TMAP) { TMAP = {}; for (var i = 0; i < T2S.length; i += 2) TMAP[T2S.charAt(i)] = T2S.charAt(i + 1); }
+    var out = '';
+    for (var j = 0; j < s.length; j++) out += (TMAP[s.charAt(j)] || s.charAt(j));
+    return out;
+  }
+  function modelId() { return (cfg.model || '').trim() || DEF_MODEL[cfg.mode] || ''; }
+  function voiceId() { return (cfg.voice || '').trim() || DEF_VOICE[cfg.mode] || ''; }
+  try { var s = JSON.parse(localStorage.getItem(CKEY) || 'null'); if (s) for (var k in s) if (k in cfg) cfg[k] = s[k]; } catch (e) {}
+  function saveCfg() { try { localStorage.setItem(CKEY, JSON.stringify(cfg)); } catch (e) {} }
+
+  var toastEl = document.getElementById('ttoast'), toastT = null;
+  function toast(m) {
+    if (!toastEl) return;
+    toastEl.textContent = m; toastEl.classList.add('on');
+    clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('on'); }, 1900);
+  }
+
+  function fmt(t) { t = Math.max(0, Math.floor(t || 0)); var m = Math.floor(t / 60), s = t % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+
+  /* ---------- 本机缓存 ---------- */
+  var DBp = null;
+  function db() {
+    if (DBp) return DBp;
+    DBp = new Promise(function (res, rej) {
+      try {
+        var r = indexedDB.open('730pm-tts', 1);
+        r.onupgradeneeded = function () { r.result.createObjectStore('a'); };
+        r.onsuccess = function () { res(r.result); };
+        r.onerror = function () { rej(r.error); };
+      } catch (e) { rej(e); }
+    });
+    return DBp;
+  }
+  function idbGet(k) {
+    return db().then(function (d) {
+      return new Promise(function (res, rej) {
+        var q = d.transaction('a', 'readonly').objectStore('a').get(k);
+        q.onsuccess = function () { res(q.result || null); };
+        q.onerror = function () { rej(q.error); };
+      });
+    });
+  }
+  function idbDel(k) {
+    return db().then(function (d) {
+      return new Promise(function (res, rej) {
+        var q = d.transaction('a', 'readwrite').objectStore('a').delete(k);
+        q.onsuccess = function () { res(); };
+        q.onerror = function () { rej(q.error); };
+      });
+    }).catch(function () {});
+  }
+  function idbSet(k, v) {
+    return db().then(function (d) {
+      return new Promise(function (res, rej) {
+        var q = d.transaction('a', 'readwrite').objectStore('a').put(v, k);
+        q.onsuccess = function () { res(); };
+        q.onerror = function () { rej(q.error); };
+      });
+    });
+  }
+
+  /* ---------- 合成 ---------- */
+  function split(text, max) {
+    var out = [], cur = '';
+    String(text || '').split(/\n+/).forEach(function (p) {
+      p = p.trim(); if (!p) return;
+      if (!cur) { cur = p; return; }
+      if ((cur + '\n' + p).length <= max) { cur += '\n' + p; return; }
+      out.push(cur); cur = p;
+    });
+    if (cur) out.push(cur);
+    var res = [];
+    out.forEach(function (p) {
+      while (p.length > max) { res.push(p.slice(0, max)); p = p.slice(max); }
+      if (p) res.push(p);
+    });
+    return res;
+  }
+
+  function hexBytes(h) {
+    var n = h.length >> 1, u = new Uint8Array(n);
+    for (var i = 0; i < n; i++) u[i] = parseInt(h.substr(i * 2, 2), 16);
+    return u;
+  }
+
+  function humanErr(status, txt) {
+    var t = (txt || '').toLowerCase();
+    // 中转多半回 JSON：{error, detail}，把里面的话说出来
+    try {
+      var j = JSON.parse(txt);
+      if (j && (j.error || j.message)) {
+        var head = String(j.error || j.message);
+        var tail = j.detail ? String(typeof j.detail === 'string' ? j.detail : JSON.stringify(j.detail)) : '';
+        if (tail && tail.indexOf(head) !== 0) head += '：' + tail.slice(0, 80);
+        if (/insufficient|balance|quota|额度|余额/.test(head.toLowerCase())) return '额度用完了，充值或换一个 key 再试';
+        return head;
+      }
+    } catch (e) {}
+    if (status === 401 || status === 403) return 'Key 不对，或者这个 key 没有朗读权限';
+    if (status === 402 || /insufficient|balance|quota|credit|额度|余额/.test(t)) return '额度用完了，充值或换一个 key 再试';
+    if (status === 429) return '请求太频繁，等几十秒再试';
+    if (status >= 500) return '对方服务端出错了，过一会儿再试';
+    if (/not found|invalid.*(voice|model)|voice.*not/.test(t)) return '音色或模型名字不对';
+    return 'HTTP ' + status + (txt ? '：' + String(txt).slice(0, 50) : '');
+  }
+
+  function one(text) {
+    if (cfg.proxy) {
+      var hd = { 'content-type': 'application/json' };
+      if (cfg.key) hd['authorization'] = 'Bearer ' + cfg.key;
+      var explicitModel = (cfg.model || '').trim();
+      if (explicitModel) hd['model'] = explicitModel;  // 没手填就不发，让 Worker 用它自己的默认
+      var body = JSON.stringify((function () {
+        // key 只走请求头，别塞进 body——有些 Worker 会把 body 原样转给上游
+        var b = { provider: cfg.mode, model: (cfg.model || '').trim(), group: cfg.group,
+                  voice: voiceId(), speed: cfg.speed, text: text };
+        if (cfg.mode === 'fish') { b.reference_id = voiceId(); b.format = 'mp3'; }
+        if (cfg.mode === 'volc') { b.format = 'mp3'; b.resource = modelId(); }
+        return b;
+      })());
+
+      function send(h) {
+        return fetch(cfg.proxy, { method: 'POST', headers: h, body: body }).then(function (r) {
+          if (!r.ok) return r.text().then(function (t) { throw new Error(humanErr(r.status, t)); });
+          return r.blob();
+        });
+      }
+      // 有的 Worker 没在预检里放行 model 头，那就退回不带模型头再试一次
+      return send(hd).catch(function (e) {
+        if (hd['model'] && e && e.name === 'TypeError') {
+          var h2 = { 'content-type': 'application/json' };
+          if (cfg.key) h2['authorization'] = 'Bearer ' + cfg.key;
+          return send(h2);
+        }
+        throw e;
+      });
+    }
+    if (cfg.mode === 'eleven') {
+      var eu = 'https://api.elevenlabs.io/v1/text-to-speech/' + encodeURIComponent(voiceId()) + '?output_format=mp3_44100_128';
+      return fetch(eu, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'xi-api-key': cfg.key },
+        body: JSON.stringify({
+          text: text,
+          model_id: modelId(),
+          voice_settings: { stability: 0.5, similarity_boost: 0.75 }
+        })
+      }).then(function (r) {
+        if (!r.ok) return r.text().then(function (t) { throw new Error(humanErr(r.status, t)); });
+        return r.blob();
+      });
+    }
+    if (cfg.mode !== 'minimax') throw new Error('这个供应商要走中转，先填中转地址');
+    var u = 'https://api.minimaxi.com/v1/t2a_v2' + (cfg.group ? ('?GroupId=' + encodeURIComponent(cfg.group)) : '');
+    return fetch(u, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'authorization': 'Bearer ' + cfg.key },
+      body: JSON.stringify({
+        model: modelId(), text: text, stream: false,
+        voice_setting: { voice_id: voiceId(), speed: cfg.speed, vol: 1, pitch: 0 },
+        audio_setting: { sample_rate: 32000, bitrate: 128000, format: 'mp3' }
+      })
+    }).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j || !j.data || !j.data.audio) {
+        var m = (j && j.base_resp && j.base_resp.status_msg) || '合成失败';
+        throw new Error(m);
+      }
+      return hexBytes(j.data.audio);
+    });
+  }
+
+  function hash(s) {
+    var h = 2166136261;
+    for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return (h >>> 0).toString(36);
+  }
+
+  /* 按段合成、按段缓存：刷新后重来只补没生成完的那几段 */
+  function synth(text, base, onStep, fresh) {
+    var parts = split(simp(text), 1200), bufs = [], i = 0;
+    function step() {
+      if (i >= parts.length) return Promise.resolve(new Blob(bufs, { type: 'audio/mpeg' }));
+      if (onStep) onStep(i, parts.length);
+      var seg = parts[i], k = base + '|s' + i + '|' + hash(seg);
+      i++;
+      return (fresh ? Promise.resolve(null) : idbGet(k)).then(function (hit) {
+        if (hit) { bufs.push(hit); return step(); }
+        return one(seg).then(function (b) { bufs.push(b); return idbSet(k, b); }).then(step);
+      });
+    }
+    return step();
+  }
+
+  /* ---------- 播放器 ---------- */
+  var ICO_PLAY = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4.6 2.6v10.8L13.4 8z"/></svg>';
+  var ICO_PAUSE = '<svg viewBox="0 0 16 16" fill="currentColor"><rect x="4" y="2.8" width="3" height="10.4" rx="0.8"/><rect x="9" y="2.8" width="3" height="10.4" rx="0.8"/></svg>';
+  var ICO_WAIT = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 2.2a5.8 5.8 0 1 1-4.1 1.7"/></svg>';
+
+  var el = document.querySelector('.tts');
+  var audio = new Audio(), url = null, st = 'idle';
+
+  function paint() {
+    if (!el) return;
+    el.setAttribute('data-st', st);
+    var play = el.querySelector('.tplay'), redo = el.querySelector('.tredo'), dl = el.querySelector('.tdl');
+    if (st === 'gen') {
+      play.innerHTML = ICO_WAIT; play.classList.add('gen'); play.disabled = true;
+      redo.disabled = true; dl.disabled = true;
+      el.querySelector('.ttime').textContent = '生成中…';
+    } else {
+      play.classList.remove('gen');
+      play.innerHTML = (st === 'ready' && !audio.paused) ? ICO_PAUSE : ICO_PLAY;
+      play.disabled = false;
+      redo.disabled = (st !== 'ready');
+      dl.disabled = (st !== 'ready');
+      if (st === 'idle') el.querySelector('.ttime').textContent = '0:00 / 0:00';
+    }
+  }
+
+  function drawTime() {
+    if (!el) return;
+    var dur = audio.duration || 0, cur = audio.currentTime || 0;
+    var pct = dur ? (cur / dur) : 0;
+    el.querySelector('.tfill').style.width = (pct * 100) + '%';
+    el.querySelector('.knot').style.left = (pct * 100) + '%';
+    el.querySelector('.ttime').textContent = fmt(cur) + ' / ' + fmt(dur);
+  }
+
+  function ready(b, autoplay) {
+    if (url) URL.revokeObjectURL(url);
+    url = URL.createObjectURL(b);
+    audio.src = url;
+    audio.playbackRate = cfg.rate;
+    st = 'ready';
+    paint();
+    resetBar();
+    if (autoplay !== false) audio.play().catch(function () {});
+  }
+
+  function resetBar() {
+    if (!el) return;
+    el.querySelector('.tfill').style.width = '0';
+    el.querySelector('.knot').style.left = '0';
+    el.querySelector('.ttime').textContent = '0:00 / ' + fmt(audio.duration || 0);
+  }
+
+  function need() {
+    if (cfg.proxy) return true;
+    if (cfg.mode === 'minimax') return !!(cfg.key && voiceId());
+    if (cfg.mode === 'eleven') return !!cfg.key;
+    return false;  // 火山只能走中转
+  }
+
+  function ensure(force) {
+    if (!need()) {
+      toast(cfg.mode === 'volc' && !cfg.proxy ? '火山必须填中转地址' : '先去设置里填朗读的 key 和音色');
+      return Promise.resolve();
+    }
+    var data = (typeof READTTS !== 'undefined' && READTTS[+el.getAttribute('data-tts')]) || { id: 'read', text: '' };
+    var key = 'tts:' + data.id + '|' + cfg.mode + '|' + modelId() + '|' + voiceId() + '|' + cfg.speed;
+    var hadAudio = (st === 'ready');
+    if (force) {
+      try { audio.pause(); } catch (e) {}
+      audio.removeAttribute('src'); audio.load();
+      if (url) { URL.revokeObjectURL(url); url = null; }
+      resetBar();
+    }
+    st = 'gen'; paint();
+    var p = force ? idbDel(key).then(function () { return null; }) : idbGet(key);
+    return p.then(function (b) {
+      return b || synth(data.text, key, function (n, total) {
+        var tl = el.querySelector('.ttime');
+        if (tl) tl.textContent = total > 1 ? ('生成中 ' + (n + 1) + '/' + total) : '生成中…';
+      }, force).then(function (nb) { return idbSet(key, nb).then(function () { return nb; }); });
+    })
+      .then(function (b) { ready(b, !force); })
+      .catch(function (e) {
+        st = (!force && url && hadAudio) ? 'ready' : 'idle';
+        paint();
+        toast('没生成成：' + (e && e.message ? e.message : e));
+      });
+  }
+
+  if (el) {
+    paint();
+    el.querySelector('.tplay').addEventListener('click', function () {
+      if (st === 'gen') return;
+      if (st === 'ready') { if (audio.paused) audio.play(); else audio.pause(); return; }
+      ensure(false);
+    });
+
+    var dlg = document.getElementById('ttsDlg');
+    el.querySelector('.tredo').addEventListener('click', function () {
+      if (st === 'gen') return;
+      if (!need()) { toast('先去设置里填朗读的 key 和音色'); return; }
+      dlg.classList.add('on'); dlg.setAttribute('aria-hidden', 'false');
+    });
+    document.getElementById('ttsNo').addEventListener('click', function () {
+      dlg.classList.remove('on'); dlg.setAttribute('aria-hidden', 'true'); toast('已取消重新生成');
+    });
+    document.getElementById('ttsYes').addEventListener('click', function () {
+      dlg.classList.remove('on'); dlg.setAttribute('aria-hidden', 'true');
+      toast('正在重新生成，请稍候'); ensure(true);
+    });
+    document.getElementById('ttsDlgMask').addEventListener('click', function () {
+      dlg.classList.remove('on'); dlg.setAttribute('aria-hidden', 'true');
+    });
+
+    el.querySelector('.tdl').addEventListener('click', function () {
+      if (st !== 'ready' || !url) return;
+      var a = document.createElement('a');
+      var t = (READTTS[+el.getAttribute('data-tts')] || {}).title || '730pm';
+      a.href = url; a.download = t.replace(/[\\/:*?"<>|]/g, '') + '.mp3';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      toast('已下载');
+    });
+
+    var bar = el.querySelector('.tbar');
+    function seek(ev) {
+      if (st !== 'ready' || !audio.duration) return;
+      var r = bar.getBoundingClientRect();
+      var x = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+      audio.currentTime = Math.min(1, Math.max(0, x / r.width)) * audio.duration;
+    }
+    bar.addEventListener('click', seek);
+    bar.addEventListener('touchstart', function (e) { seek(e); }, { passive: true });
+
+    window.addEventListener('beforeunload', function (e) {
+      if (st === 'gen') { e.preventDefault(); e.returnValue = ''; return ''; }
+    });
+
+    audio.addEventListener('timeupdate', drawTime);
+    audio.addEventListener('loadedmetadata', drawTime);
+    audio.addEventListener('play', paint);
+    audio.addEventListener('pause', paint);
+    audio.addEventListener('ended', function () { audio.currentTime = 0; paint(); });
+  }
+
+  /* ---------- 设置里的朗读段 ---------- */
+  var mEl = document.getElementById('ttsMode'), mdEl = document.getElementById('ttsModel'), kEl = document.getElementById('ttsKey'),
+      gEl = document.getElementById('ttsGroup'), vEl = document.getElementById('ttsVoice'),
+      pEl = document.getElementById('ttsProxy'), sEl = document.getElementById('ttsSpeed'),
+      rEl = document.getElementById('ttsRate'), rpEl = document.getElementById('ttsRt'),
+      spEl = document.getElementById('ttsSpd'), nowEl = document.getElementById('ttsNow'),
+      mbEl = document.getElementById('ttsModelBtn'), mlEl = document.getElementById('ttsModelList'),
+      tryEl = document.getElementById('ttsTry');
+
+  /* 粘贴分享链接时，把里面的音色 id 抠出来 */
+  function parseVoiceId(v) {
+    v = (v || '').trim();
+    if (!/^https?:\/\//i.test(v)) return v;
+    var m;
+    if ((m = v.match(/[?&](?:voice_id|reference_id|voice|model_id|id)=([^&#]+)/i))) return decodeURIComponent(m[1]);
+    if ((m = v.match(/fish\.audio\/(?:m|model)\/([A-Za-z0-9_-]{16,})/))) return m[1];
+    if ((m = v.match(/([0-9a-f]{32})/i))) return m[1];
+    if ((m = v.match(/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/i))) return m[1];
+    if ((m = v.match(/([A-Za-z0-9_-]{16,})/))) return m[1];
+    return v;
+  }
+
+  function updateNow() {
+    if (!nowEl) return;
+    nowEl.textContent = '当前调用模型为 ' + (modelId() || '未设置') + '，语速 ' + (+cfg.speed).toFixed(2) + '×';
+  }
+  function readForm() {
+    if (!mEl) return;
+    var prevMode = cfg.mode;
+    cfg.mode = mEl.value;
+    if (cfg.mode !== prevMode && mdEl.value && (MODELS[cfg.mode] || []).indexOf(mdEl.value.trim()) < 0) mdEl.value = '';
+    cfg.model = mdEl.value.trim(); cfg.key = kEl.value.trim(); cfg.group = gEl.value.trim();
+    cfg.voice = vEl.value.trim(); cfg.proxy = pEl.value.trim(); cfg.speed = parseFloat(sEl.value) || 1;
+    cfg.rate = parseFloat(rEl.value) || 1;
+    if (spEl) spEl.textContent = cfg.speed.toFixed(2) + '×';
+    if (rpEl) rpEl.textContent = cfg.rate.toFixed(2) + '×';
+    audio.playbackRate = cfg.rate;
+    saveCfg(); updateNow();
+  }
+  if (mEl) {
+    mEl.value = cfg.mode; mdEl.value = cfg.model; kEl.value = cfg.key; gEl.value = cfg.group;
+    vEl.value = cfg.voice; pEl.value = cfg.proxy; sEl.value = cfg.speed;
+    rEl.value = cfg.rate; audio.playbackRate = cfg.rate;
+    if (spEl) spEl.textContent = (+cfg.speed).toFixed(2) + '×';
+    if (rpEl) rpEl.textContent = (+cfg.rate).toFixed(2) + '×';
+    updateNow();
+
+    function fillModels() {
+      if (!mlEl) return;
+      mlEl.innerHTML = '';
+      (MODELS[cfg.mode] || []).forEach(function (m) {
+        var b = document.createElement('b');
+        b.textContent = m;
+        b.addEventListener('click', function () {
+          mdEl.value = m; mlEl.classList.remove('on'); readForm();
+        });
+        mlEl.appendChild(b);
+      });
+    }
+    if (mbEl) {
+      mbEl.addEventListener('click', function (e) {
+        e.preventDefault();
+        fillModels();
+        mlEl.classList.toggle('on');
+      });
+      document.addEventListener('click', function (e) {
+        if (!mlEl) return;
+        if (mbEl.contains(e.target)) return;
+        if (!mlEl.contains(e.target)) mlEl.classList.remove('on');
+      });
+    }
+    [mEl, mdEl, kEl, gEl, vEl, pEl].forEach(function (x) {
+      x.addEventListener('change', readForm);
+      x.addEventListener('input', readForm);
+      x.addEventListener('blur', readForm);
+    });
+    sEl.addEventListener('input', readForm);
+    rEl.addEventListener('input', readForm);
+
+    vEl.addEventListener('change', function () {
+      var raw = vEl.value.trim();
+      var got = parseVoiceId(raw);
+      if (got && got !== raw) { vEl.value = got; toast('已从链接里取到音色 id'); }
+      readForm();
+    });
+
+    if (tryEl) tryEl.addEventListener('click', function () {
+      if (!need()) { toast('先把 key（或中转地址）和音色填上'); return; }
+      if (tryEl.classList.contains('busy')) return;
+      tryEl.classList.add('busy');
+      toast('试听中，几秒钟…');
+      one('这是音色测试，一二三四五。').then(function (b) {
+        tryEl.classList.remove('busy');
+        var u = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' }));
+        var a = new Audio(u);
+        a.play();
+        a.addEventListener('ended', function () { URL.revokeObjectURL(u); });
+        toast('听一下，是不是你要的那个声音');
+      }).catch(function (e) {
+        tryEl.classList.remove('busy');
+        toast('不行：' + (e && e.message ? e.message : e));
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
